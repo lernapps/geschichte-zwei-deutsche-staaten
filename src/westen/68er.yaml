@@ -35,7 +35,7 @@ blocks:
             de: "Rudi Dutschke (rechts) bei einer Protestversammlung gegen den Vietnamkrieg in Amsterdam, Februar 1968. Er war einer der bekanntesten Köpfe der Studentenbewegung.",
             en: "Rudi Dutschke (right) at a protest meeting against the Vietnam War in Amsterdam, February 1968. He was one of the best-known faces of the student movement.",
           }
-        source: "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/adfb869a-d0b4-102d-bcf8-003048976d84"
+        source: "nationaalarchief.nl"
         author: "Fotograf unbekannt / Anefo (Nationaal Archief)"
         licence: "gemeinfrei"
       - type: table
@@ -76,7 +76,7 @@ blocks:
               },
             year: 1969,
           }
-        source: "https://dserver.bundestag.de/btp/06/06005.pdf"
+        source: "dserver.bundestag.de"
         licence: "gemeinfrei (§ 5 UrhG)"
       - type: table
         caption: { de: Quellenkärtchen zur Regierungserklärung, en: Source card for the government statement }

@@ -35,7 +35,7 @@ blocks:
             de: "Schulwandbild „Fließarbeit“ von 1952: Arbeiter montieren VW Käfer am Band in Wolfsburg.",
             en: 'School wall chart "Assembly line", 1952: workers assemble VW Beetles on the line in Wolfsburg.',
           }
-        source: "https://global.museum-digital.org/object/3117296"
+        source: "global.museum-digital.org"
         author: "Verlag Der Neue Schulmann, Stuttgart (Herausgeber); Druck Offsetdruckerei Fricke & Co.; Foto im Werk Wolfsburg, Fotograf nicht genannt"
         licence: "CC0-1.0"
       - type: table

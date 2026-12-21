@@ -35,7 +35,7 @@ blocks:
             de: "Plakatkarte der SED zum Siebenjahrplan 1959: Bauvorhaben, die bis 1965 fertig sein sollten. Die SED war die Staatspartei der DDR.",
             en: "SED poster map of the Seven-Year Plan, 1959: building projects to be finished by 1965. The SED was the ruling party of the GDR.",
           }
-        source: "https://global.museum-digital.org/object/3385695"
+        source: "global.museum-digital.org"
         author: "Parteihochschule Karl Marx; Zentralkomitee der SED, Abt. Agitation und Propaganda (Herausgeber)"
         licence: "CC-BY-4.0"
       - type: quote
@@ -58,7 +58,7 @@ blocks:
               },
             year: 1948,
           }
-        source: "https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/ghdi:document-5211"
+        source: "germanhistorydocs.org"
         licence: "Zitat nach § 51 UrhG; Rechte beim Rechteinhaber"
       - type: table
         caption:

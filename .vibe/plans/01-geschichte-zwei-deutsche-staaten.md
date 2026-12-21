@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 3
-failedChecks: { checks-pass: 3, usable-at-360px: 3 }
+prePushFailures: 4
+failedChecks: { checks-pass: 4, usable-at-360px: 4 }
 ---
 
 # Plan: geschichte-zwei-deutsche-staaten, first version
