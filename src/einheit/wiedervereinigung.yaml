@@ -217,14 +217,10 @@ blocks:
             Am 18. März 1990 fand in der DDR die erste freie Wahl zur Volkskammer statt. Am 1. Juli 1990 kam die D-Mark in die DDR. Das war die **Währungsunion**. Am 31. August 1990 schlossen beide Staaten den Einigungsvertrag. Dazu mussten auch die vier Siegermächte zustimmen, denn sie hatten seit 1945 Rechte in Deutschland. Das regelte der **Zwei-plus-Vier-Vertrag** vom 12. September 1990: Die beiden deutschen Staaten verhandelten mit USA, Sowjetunion, Großbritannien und Frankreich. Die Grenzen wurden bestätigt. Die Grenze zu Polen wurde im November 1990 in einem eigenen Vertrag festgeschrieben. Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei.
 
             **Westsicht und Ostsicht:** Im Westen feierten viele die Einheit, sorgten sich aber um Kosten. Im Osten verbanden viele die Einheit mit Freiheit und Reisen, aber auch mit Betriebsschließungen und Arbeitslosigkeit.
-
-            **Rückblick:** Die Tabelle fasst beide Staaten zusammen.
           en: |
             On 18 March 1990 the first free election of the Volkskammer took place in the GDR. On 1 July 1990 the D-Mark came to the GDR. That was the **currency union**. On 31 August 1990 both states concluded the Unification Treaty. The four victorious powers also had to agree, because they had held rights in Germany since 1945. That was settled by the **Two-Plus-Four Treaty** of 12 September 1990: the two German states negotiated with the USA, the Soviet Union, Britain and France. The borders were confirmed. The border with Poland was fixed in November 1990 in a treaty of its own. On 3 October 1990 the GDR joined the Federal Republic.
 
             **Western view and eastern view:** In the west many celebrated unity but worried about costs. In the east many linked unity with freedom and travel, but also with closing firms and unemployment.
-
-            **Looking back:** The table sums up both states.
       - type: definition
         term: { de: Zwei-plus-Vier-Vertrag, en: Two-Plus-Four Treaty }
         explanation:
@@ -413,9 +409,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**: lebendig, aber persönlich. Eine gute Frage ist offen und gibt die Antwort nicht vor. Veröffentlichte Gespräche findest du zum Beispiel im Zeitzeugenportal des Hauses der Geschichte. Sprich auch mit Menschen in deiner Umgebung, die 1989 erlebt haben. Frage vorher, ob du ihre Antworten aufschreiben darfst.
+            **Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**: lebendig, aber persönlich. Eine gute Frage ist offen und gibt die Antwort nicht vor. Veröffentlichte Gespräche findest du im Zeitzeugenportal. Frage vor einem eigenen Gespräch, ob du mitschreiben darfst.
           en: |
-            **Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**: vivid, but personal. A good question is open and does not steer the answer. You can find published interviews, for example, in the eyewitness portal of the Haus der Geschichte. Also talk to people around you who lived through 1989. Ask first whether you may write down their answers.
+            **Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**: vivid, but personal. A good question is open and does not steer the answer. You can find published interviews in the eyewitness portal. Before your own conversation, ask whether you may take notes.
       - type: multiple-choice
         id: fragen
         text:
@@ -530,6 +526,6 @@ blocks:
       - type: text
         text:
           de: |
-            Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. An der Bernauer Straße in Berlin erinnert die Gedenkstätte Berliner Mauer an die Teilung und an die Menschen, die dabei starben. Das Stasi-Unterlagen-Archiv bewahrt die Akten der Stasi, und Betroffene können sie einsehen. Das Grundgesetz sichert in Artikel 1 die Würde jedes Menschen und in Artikel 5 die Meinungsfreiheit. In der DDR wurde Kritik an der SED faktisch nicht geduldet.
+            Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. Die Gedenkstätte Berliner Mauer an der Bernauer Straße erinnert an die Teilung. Betroffene können ihre Stasi-Akten im Stasi-Unterlagen-Archiv einsehen. Das Grundgesetz sichert in Artikel 1 die Würde jedes Menschen und in Artikel 5 die Meinungsfreiheit. In der DDR wurde Kritik an der SED faktisch nicht geduldet.
           en: |
-            **3 October** is the Day of German Unity, a public holiday. On Bernauer Straße in Berlin the Berlin Wall Memorial recalls the division and the people who died in it. The Stasi Records Archive keeps the Stasi files, and those affected can look at them. The Basic Law secures in Article 1 the dignity of every person and in Article 5 freedom of opinion. In the GDR criticism of the SED was in practice not tolerated.
+            **3 October** is the Day of German Unity, a public holiday. The Berlin Wall Memorial on Bernauer Straße recalls the division. Those affected can look at their Stasi files in the Stasi Records Archive. The Basic Law secures in Article 1 the dignity of every person and in Article 5 freedom of opinion. In the GDR criticism of the SED was in practice not tolerated.
