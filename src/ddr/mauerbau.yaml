@@ -1,0 +1,450 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Der Mauerbau 1961, en: The building of the Wall in 1961 }
+description:
+  de: "Erklären, warum die DDR 1961 die Mauer baute und was das für die Menschen bedeutete, mit Karte und drei Quellen."
+  en: "Explain why the GDR built the Wall in 1961 and what it meant for people, with a map and three sources."
+competencies: [mauerbau-1961]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Tante Ruth in West-Berlin", en: "Aunt Ruth in West Berlin" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum baute die DDR 1961 die Mauer, und was bedeutete sie für die Menschen?**
+
+            Ankes Tante Ruth (erfunden) wohnt in West-Berlin. Am Sonntag, dem 13. August 1961, wollte sie Anke in Ost-Berlin besuchen. Am Bahnhof sagt ein Soldat: „Heute geht hier niemand mehr durch.“
+          en: |
+            **Key question: Why did the GDR build the Wall in 1961, and what did it mean for people?**
+
+            Anke's Aunt Ruth (invented) lives in West Berlin. On Sunday, 13 August 1961, she wanted to visit Anke in East Berlin. At the station a soldier says: "Nobody goes through here today."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: deutschland-grundkarte }
+          gebiete: { data: deutschland-staaten }
+          orte: { data: deutschland-orte }
+          start: zwei-staaten
+          staende:
+            - id: zwei-staaten
+              name: { de: "Zwei Staaten", en: "Two states" }
+              gebiete: [brd, ddr]
+              orte: [berlin, bonn, leipzig]
+              satz:
+                de: "Seit 1949 gibt es die Bundesrepublik im Westen und die DDR im Osten. Berlin liegt mitten in der DDR."
+                en: "Since 1949 there has been the Federal Republic in the west and the GDR in the east. Berlin lies in the middle of the GDR."
+            - id: berlin
+              name: { de: "Berlin", en: "Berlin" }
+              gebiete: [ddr]
+              orte: [berlin]
+              satz:
+                de: "Ausschnitt um Berlin: West-Berlin war eine Insel im Gebiet der DDR. Ab dem 13. August 1961 sperrte die DDR die Grenze ab."
+                en: "Section around Berlin: West Berlin was an island inside GDR territory. From 13 August 1961 the GDR sealed the border."
+              ausschnitt: { west: 11.5, ost: 15.5, sued: 51.5, nord: 53.5 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte:
+              {
+                de: "Karte von Deutschland mit Bundesrepublik und DDR.",
+                en: "Map of Germany with the Federal Republic and the GDR.",
+              }
+        nojs:
+          de: "Karte von Deutschland: Im Westen liegt die Bundesrepublik mit Bonn, im Osten die DDR mit Leipzig. Berlin liegt mitten in der DDR; der Westteil war von DDR-Gebiet umgeben."
+          en: "Map of Germany: in the west lies the Federal Republic with Bonn, in the east the GDR with Leipzig. Berlin lies in the middle of the GDR; the western part was surrounded by GDR territory."
+  - type: section
+    id: quelle
+    title: { de: "Vier Quellen, zwei Sichten", en: "Four sources, two views" }
+    blocks:
+      - type: quote
+        text:
+          {
+            de: "Ich verstehe Ihre Frage so, daß es in Westdeutschland Menschen gibt, die wünschen, daß wir die Bauarbeiter der Hauptstadt der DDR dazu mobilisieren, eine Mauer aufzurichten. Mir ist nicht bekannt, daß eine solche Absicht besteht. Die Bauarbeiter unserer Hauptstadt beschäftigen sich hauptsächlich mit Wohnungsbau, und ihre Arbeitskraft wird dafür voll eingesetzt. Niemand hat die Absicht, eine Mauer zu errichten.",
+            en: '"I understand your question to mean that in West Germany there are people who wish that we mobilise the building workers of the capital of the GDR to put up a wall. I am not aware of any such intention. [...] Nobody has the intention of building a wall." (own translation)',
+          }
+        origin:
+          {
+            author:
+              {
+                de: "Walter Ulbricht (Vorsitzender des DDR-Staatsrats)",
+                en: "Walter Ulbricht (chairman of the GDR Council of State)",
+              },
+            work:
+              {
+                de: "Pressekonferenz in Ost-Berlin, 15. Juni 1961",
+                en: "Press conference in East Berlin, 15 June 1961",
+              },
+            year: 1961,
+          }
+        source: { de: "chronik-der-mauer.de", en: "chronik-der-mauer.de" }
+        licence: "Zitat (§ 51 UrhG)"
+      - type: table
+        caption:
+          {
+            de: "Quellenkärtchen zu Ulbrichts Antwort (SED-Quelle)",
+            en: "Source card for Ulbricht's answer (SED source)",
+          }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Antwort auf die Frage einer Journalistin", en: "Answer to a journalist's question" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Walter Ulbricht, Staatsratsvorsitzender und Parteichef",
+                en: "Walter Ulbricht, chairman of the Council of State and party leader",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "15. Juni 1961, zwei Monate vor dem Mauerbau", en: "15 June 1961, two months before the Wall" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Journalisten und die Weltöffentlichkeit", en: "For journalists and the world public" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte Fluchtangst vermeiden und die Pläne verbergen",
+                en: "He wanted to avoid fear of escape and hide the plans",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Überrest aus der Zeit, aber Sicht der Macht",
+                en: "A relic of its time, but the view of those in power",
+              }
+      - type: quote
+        text:
+          {
+            de: "Es ist an den Westberliner Grenzen eine verläßliche Bewachung und eine wirksame Kontrolle zu gewährleisten, um der Wühltätigkeit den Weg zu verlegen. Diese Grenzen dürfen von Bürgern der Deutschen Demokratischen Republik nur noch mit besonderer Genehmigung passiert werden.",
+            en: '"At the Berlin borders with the western sectors reliable guarding and effective control are to be ensured, in order to block the way for subversive activity. These borders may only be crossed by citizens of the German Democratic Republic with special permission." (own translation)',
+          }
+        origin:
+          {
+            author: { de: "Ministerrat der DDR", en: "Council of Ministers of the GDR" },
+            work:
+              {
+                de: "Beschluss des DDR-Ministerrats, 12. August 1961",
+                en: "Decision of the GDR Council of Ministers, 12 August 1961",
+              },
+            year: 1961,
+          }
+        source: { de: "germanhistorydocs.org", en: "germanhistorydocs.org" }
+        licence: "gemeinfrei"
+      - type: table
+        caption:
+          {
+            de: "Quellenkärtchen zum Ministerratsbeschluss (SED-Quelle)",
+            en: "Source card for the Council of Ministers decision (SED source)",
+          }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein amtlicher Beschluss mit Grenzregeln", en: "An official decision with border rules" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Der Ministerrat der DDR, also die Regierung",
+                en: "The GDR Council of Ministers, that is the government",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "12. August 1961, veröffentlicht am 13. August", en: "12 August 1961, published on 13 August" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für die Bevölkerung und die Grenzbehörden", en: "For the population and the border authorities" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er begründete die Sperrung als Schutz vor dem Westen",
+                en: "It justified the closing as protection against the west",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Überrest aus der Zeit, aber Rechtfertigung der Regierung",
+                en: "A relic of its time, but the government's justification",
+              }
+      - type: figure
+        image: images/mauerbau-stacheldraht-potsdamer-platz-1961.jpg
+        alt:
+          {
+            de: "Soldaten stehen an einem Stacheldrahtzaun auf einer Straße mit Straßenbahngleisen, im Hintergrund Bäume und ein Lastwagen.",
+            en: "Soldiers stand at a barbed-wire fence on a street with tram rails, trees and a lorry in the background.",
+          }
+        caption:
+          {
+            de: "Grenzsoldaten errichten im August 1961 am Potsdamer Platz einen Stacheldrahtzaun. Auf der Straße liegen noch Straßenbahngleise.",
+            en: "Border guards put up a barbed-wire fence at Potsdamer Platz in August 1961. Tram rails are still visible in the street.",
+          }
+        source: { de: "sammlung.stiftung-berliner-mauer.de", en: "sammlung.stiftung-berliner-mauer.de" }
+        author: "Hans-Joachim Grimm (Foto)"
+        licence: "CC-BY-SA-4.0"
+      - type: table
+        caption: { de: "Quellenkärtchen zum Foto", en: "Source card for the photo" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Foto vom Zaunbau am Potsdamer Platz",
+                en: "A photo of the fence being built at Potsdamer Platz",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Hans-Joachim Grimm, Fotograf", en: "Hans-Joachim Grimm, photographer" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "August 1961", en: "August 1961" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Als Foto im Archiv der Stiftung Berliner Mauer",
+                en: "As a photo in the archive of the Berlin Wall Foundation",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Es hält den Beginn der Absperrung fest", en: "It records the start of the sealing off" }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - { de: "Überrest aus der Zeit", en: "A relic of its time" }
+      - type: quote
+        text:
+          {
+            de: "ich hab hier oft gestanden, vor allen Dingen am 16. August 1961, kann ich mich erinnern, da haben wir unsern Zorn, unsere Ohnmacht hinausgeschrien.",
+            en: '"I stood here often, above all on 16 August 1961, I remember, when we cried out our anger, our powerlessness." (own translation)',
+          }
+        origin:
+          {
+            author:
+              {
+                de: "Willy Brandt (1961 Regierender Bürgermeister von Berlin)",
+                en: "Willy Brandt (in 1961 Governing Mayor of Berlin)",
+              },
+            work:
+              {
+                de: "Interview des SFB am 10. November 1989",
+                en: "Interview with the broadcaster SFB, 10 November 1989",
+              },
+            year: 1989,
+          }
+        source: { de: "willy-brandt-biografie.de", en: "willy-brandt-biografie.de" }
+        licence: "Zitat (§ 51 UrhG)"
+      - type: table
+        caption:
+          {
+            de: "Quellenkärtchen zu Brandts Rückblick (Westsicht)",
+            en: "Source card for Brandt's look back (western view)",
+          }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Satz aus einem Fernsehinterview", en: "A sentence from a television interview" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Willy Brandt, 1961 Regierender Bürgermeister von West-Berlin",
+                en: "Willy Brandt, in 1961 Governing Mayor of West Berlin",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "10. November 1989, nach 28 Jahren", en: "10 November 1989, after 28 years" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für das Fernsehpublikum", en: "For the television audience" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Er erinnerte an die Wut von 1961", en: "He recalled the anger of 1961" }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - { de: "Tradition: spätere Erinnerung an 1961", en: "Tradition: a later memory of 1961" }
+  - type: section
+    id: erklaerung
+    title: { de: "Warum die Mauer, und was dann?", en: "Why the Wall, and then what?" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR, die meisten über das offene Berlin. Es fehlten Fachkräfte und Arbeitskräfte. Die SED sah ihre Macht in Gefahr. In der Nacht zum 13. August 1961 sperrte die DDR die Grenze ab, zuerst mit Stacheldraht, dann mit einer Mauer.
+
+            **Ostsicht:** Die SED nannte die Mauer „Schutzwall“. Sie behauptete, sie schütze die DDR vor dem Westen. **Westsicht:** Im Westen sprach man von der „Mauer“, die ein Volk einsperrte. Die Menschen im Osten bezahlten mit dem Verlust von Reisefreiheit und Kontakt zu Verwandten. Wer fliehen wollte, riskierte sein Leben: Die Forschung nennt für die Berliner Mauer mindestens 140 Todesopfer.
+
+            **Merke:** Eine Regierung kann öffentlich etwas anderes sagen als das, was sie plant. Das Zitat vom 15. Juni und der Beschluss vom 12. August sind dafür das Beispiel.
+          en: |
+            Between 1949 and 1961 about 2.7 million people left the GDR, most of them through open Berlin. Skilled workers and workers were missing. The SED saw its power in danger. In the night to 13 August 1961 the GDR sealed the border, first with barbed wire, then with a wall.
+
+            **Eastern view:** The SED called the Wall a "protective wall". It claimed it protected the GDR from the west. **Western view:** In the west people spoke of "the Wall" that locked up a people. People in the east paid with the loss of freedom to travel and contact with relatives. Whoever wanted to flee risked their life: research counts at least 140 deaths at the Berlin Wall.
+
+            **Note:** A government can say in public something other than what it plans. The quotation of 15 June and the decision of 12 August are the example.
+      - type: definition
+        term: { de: Mauerbau, en: Building of the Wall }
+        explanation:
+          de: "Die Absperrung der Grenze zwischen Ost- und West-Berlin und der DDR ab dem 13. August 1961."
+          en: "The sealing off of the border between East and West Berlin and around the GDR from 13 August 1961."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: ulbricht-beschluss
+        text:
+          de: "Ulbricht sagte am 15. Juni 1961: „Niemand hat die Absicht, eine Mauer zu errichten.“ Der Ministerrat beschloss am 12. August die Grenzsperre. Was zeigt der Vergleich?"
+          en: 'On 15 June 1961 Ulbricht said: "Nobody has the intention of building a wall." On 12 August the Council of Ministers decided to seal the border. What does the comparison show?'
+        options:
+          - text:
+              {
+                de: "Die DDR-Führung sagte öffentlich etwas anderes, als zwei Monate später geschah.",
+                en: "The GDR leadership said in public something other than what happened two months later.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Quellen stammen von 15. Juni und 12. August und widersprechen sich.",
+                en: "The sources date from 15 June and 12 August and contradict each other.",
+              }
+          - text:
+              {
+                de: "Die DDR-Führung hatte ihre Pläne zwischen Juni und August nicht geändert, sondern angekündigt.",
+                en: "The GDR leadership had announced its plans, not changed them between June and August.",
+              }
+            correct: false
+            info:
+              {
+                de: "Im Juni bestritt Ulbricht den Plan ausdrücklich.",
+                en: "In June Ulbricht explicitly denied the plan.",
+              }
+          - text:
+              {
+                de: "Die Bundesregierung hatte die Mauer gefordert und die DDR gab nach.",
+                en: "The federal government had demanded the Wall and the GDR gave in.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Quellen sprechen vom Gegenteil: Der Westen hatte keinen Mauerbau gewollt.",
+                en: "The sources say the opposite: the west had not wanted a wall.",
+              }
+          - text:
+              {
+                de: "Der Beschluss war eine Antwort auf Ulbrichts Äußerung aus dem Juni.",
+                en: "The decision was an answer to Ulbricht's statement from June.",
+              }
+            correct: false
+            info: { de: "Beide stammen von der DDR-Führung selbst.", en: "Both come from the GDR leadership itself." }
+        explanation:
+          {
+            de: "Bei SED-Quellen fragst du auch: Was verschweigt die Quelle?",
+            en: "With SED sources you also ask: what does the source leave unsaid?",
+          }
+      - type: multiple-choice
+        id: gruende
+        text:
+          de: "Welche Gründe führten zum Mauerbau 1961? Wähle alle richtigen."
+          en: "Which reasons led to the building of the Wall in 1961? Choose all correct ones."
+        options:
+          - text:
+              {
+                de: "Viele Menschen verließen die DDR über das offene Berlin.",
+                en: "Many people left the GDR through open Berlin.",
+              }
+            correct: true
+            info: { de: "Rund 2,7 Millionen zwischen 1949 und 1961.", en: "About 2.7 million between 1949 and 1961." }
+          - text:
+              {
+                de: "Der DDR fehlten Fachkräfte, die in den Westen gingen.",
+                en: "The GDR lacked skilled workers who went west.",
+              }
+            correct: true
+            info: { de: "Das schwächte die Wirtschaft.", en: "That weakened the economy." }
+          - text:
+              {
+                de: "Die westlichen Truppen hatten West-Berlin besetzt und bedrohten die DDR.",
+                en: "Western troops had occupied West Berlin and threatened the GDR.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das war die Begründung der SED, nicht der Grund.",
+                en: "That was the SED's justification, not the reason.",
+              }
+          - text: { de: "Die SED wollte ihre Macht sichern.", en: "The SED wanted to secure its power." }
+            correct: true
+            info:
+              {
+                de: "Ohne Abwanderung blieb die Partei an der Macht.",
+                en: "Without emigration the party stayed in power.",
+              }
+          - text:
+              {
+                de: "Der Aufstand vom 17. Juni 1953 hatte die Grenze geöffnet.",
+                en: "The uprising of 17 June 1953 had opened the border.",
+              }
+            correct: false
+            info:
+              { de: "Die Grenze in Berlin war schon vorher offen.", en: "The border in Berlin was open before then." }
+        explanation:
+          {
+            de: "Abwanderung, fehlende Fachkräfte und die Sorge um die Macht hingen zusammen.",
+            en: "Emigration, missing skilled workers and concern for power were connected.",
+          }
+      - type: number
+        id: fluechtlinge-pro-jahr
+        text:
+          de: "Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR, in zwölf Jahren. Rechne grob: Wie viele waren es im Durchschnitt pro Jahr?"
+          en: "Between 1949 and 1961 about 2.7 million people left the GDR, over twelve years. Estimate roughly: how many was that per year on average?"
+        answer: 225000
+        tolerance: 25000
+        unit: { de: Menschen, en: people }
+        explanation:
+          {
+            de: "2,7 Millionen geteilt durch 12 Jahre sind etwa 225 000 Menschen im Jahr.",
+            en: "2.7 million divided by 12 years is about 225,000 people a year.",
+          }
+      - type: matching
+        id: aussagen
+        text:
+          de: "Ordne jede Aussage der Quelle zu, aus der sie stammt."
+          en: "Match each statement to the source it comes from."
+        pairs:
+          - left:
+              {
+                de: "Niemand hat die Absicht, eine Mauer zu errichten",
+                en: "Nobody has the intention of building a wall",
+              }
+            right: { de: "Ulbricht im Juni 1961", en: "Ulbricht in June 1961" }
+          - left:
+              {
+                de: "Grenzübertritt nur mit besonderer Genehmigung",
+                en: "Border crossing only with special permission",
+              }
+            right:
+              { de: "Beschluss des Ministerrats im August 1961", en: "Council of Ministers decision in August 1961" }
+          - left: { de: "Wir haben unsere Ohnmacht hinausgeschrien", en: "We cried out our powerlessness" }
+            right: { de: "Brandt, 1989 zurückblickend", en: "Brandt, looking back in 1989" }
+        explanation:
+          {
+            de: "Zwei Quellen sind SED-Quellen von 1961, eine ist eine Erinnerung aus dem Westen von 1989.",
+            en: "Two sources are SED sources from 1961, one is a memory from the west of 1989.",
+          }
+      - type: ordering
+        id: ablauf
+        text:
+          de: "Bring die Schritte zur Teilung Berlins in die richtige Reihenfolge."
+          en: "Put the steps to the division of Berlin in the right order."
+        items:
+          - {
+              de: "Immer mehr Menschen fliehen über Berlin in den Westen",
+              en: "More and more people flee west via Berlin",
+            }
+          - { de: "Ulbricht bestreitet einen Mauerbau", en: "Ulbricht denies any plan to build a wall" }
+          - {
+              de: "Der Ministerrat beschließt die Grenzkontrolle",
+              en: "The Council of Ministers decides on border control",
+            }
+          - {
+              de: "Soldaten ziehen Stacheldraht entlang der Grenze",
+              en: "Soldiers string barbed wire along the border",
+            }
+          - { de: "Eine Betonmauer ersetzt den Zaun", en: "A concrete wall replaces the fence" }
+        explanation:
+          {
+            de: "Von der Flucht über die Absperrung zum festen Bauwerk.",
+            en: "From flight via sealing off to a permanent structure.",
+          }

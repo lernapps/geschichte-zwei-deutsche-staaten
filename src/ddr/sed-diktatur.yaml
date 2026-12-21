@@ -1,0 +1,323 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Die SED-Diktatur, en: The SED dictatorship }
+description:
+  de: "Merkmale der SED-Diktatur beschreiben, zum Beispiel die Überwachung durch die Staatssicherheit."
+  en: "Describe features of the SED dictatorship, for example surveillance by the state security service."
+competencies: [sed-diktatur]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Ankes Wahlzettel", en: "Anke's ballot paper" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer herrschte in der DDR, und wie sicherte die Partei ihre Macht?**
+
+            Anke (erfunden) darf 1967 mit 17 nicht wählen, aber ihre Eltern gehen zur Wahl. Auf dem Zettel steht eine Liste. Wer sie nicht ändern will, faltet den Zettel und wirft ihn ein. Ankes Vater sagt: „Wer in die Kabine geht, fällt auf.“ Die Szene ist erfunden, die Praxis ist belegt.
+          en: |
+            **Key question: Who ruled in the GDR, and how did the party secure its power?**
+
+            Anke (invented) is 17 in 1967 and may not vote, but her parents go to the polls. The ballot paper carries one list. Whoever does not want to change it folds the paper and drops it in. Anke's father says: "Anyone who goes into the booth stands out." The scene is invented, the practice is documented.
+  - type: section
+    id: quelle
+    title: { de: Ein Foto aus einem Staatsbetrieb, en: A photo from a state firm }
+    blocks:
+      - type: figure
+        image: images/ulbricht-rede-hf-oberschoeneweide-1954.jpg
+        alt:
+          {
+            de: "Ein Mann in dunklem Anzug spricht an einem Rednerpult in einer Werkhalle, hinter ihm steht ein weiterer Mann, vorn sitzen Zuhörer.",
+            en: "A man in a dark suit speaks at a lectern in a factory hall, another man stands behind him, listeners sit in front.",
+          }
+        caption:
+          {
+            de: "Walter Ulbricht spricht 1954 im Werk für Fernmeldewesen in Berlin-Oberschöneweide. Er führte die SED und die DDR.",
+            en: "Walter Ulbricht speaks in 1954 at the telecommunications works in Berlin-Oberschöneweide. He led the SED and the GDR.",
+          }
+        source: { de: "global.museum-digital.org", en: "global.museum-digital.org" }
+        author: "Fotograf unbekannt (Werk für Fernmeldewesen, Auftraggeber)"
+        licence: "CC-BY-SA-4.0"
+      - type: table
+        caption:
+          {
+            de: "Quellenkärtchen zum Ulbricht-Foto (SED-Umfeld)",
+            en: "Source card for the Ulbricht photo (SED setting)",
+          }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Foto einer Rede im Betrieb", en: "A photo of a speech in a factory" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Unbekannter Fotograf im Auftrag des staatlichen Werkes",
+                en: "Unknown photographer commissioned by the state-owned works",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Januar 1954", en: "January 1954" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für das Werk und die Öffentlichkeit der DDR", en: "For the works and the public of the GDR" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Es zeigt den Parteiführer nah an den Arbeitern",
+                en: "It shows the party leader close to the workers",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Überrest aus der Zeit, aber vom Staat gewollt",
+                en: "A relic of its time, but wanted by the state",
+              }
+  - type: section
+    id: erklaerung
+    title: { de: "Partei, Wahlen, Stasi", en: "Party, elections, Stasi" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **SED** (Sozialistische Einheitspartei Deutschlands) entstand 1946 aus dem Zusammenschluss von KPD und SPD in der sowjetischen Zone. Sie beanspruchte die Führung in Staat und Gesellschaft, seit 1968 sogar in der Verfassung.
+
+            - **Wahlen:** Es gab eine **Einheitsliste** der „Nationalen Front“. Die Sitze waren vorher verteilt. Echte Wahl zwischen Parteien gab es nicht.
+            - **Zensur:** Zeitungen, Rundfunk und Fernsehen folgten der Parteilinie.
+            - **Stasi:** Das Ministerium für Staatssicherheit gab es seit 1950. Es nannte sich „Schild und Schwert der Partei“. Es hatte zehntausende hauptamtliche und mehr als hunderttausend **inoffizielle Mitarbeiter (IM)**: Menschen, die ihre Nachbarn, Kollegen oder Freunde heimlich meldeten. Die Stasi legte über Menschen dicke Akten an. Heute kann jeder seine Akte beim Stasi-Unterlagen-Archiv beantragen.
+
+            **Ostsicht und Westsicht:** Die SED nannte die DDR eine „Demokratie des Volkes“. Westliche Beobachter und viele Menschen in der DDR sprachen von einer Diktatur. Der Grund: Man konnte die Partei nicht abwählen.
+
+            **Merke:** Eine Stasi-Akte zeigt, wie die Stasi eine Person sah, nicht, wie die Person war.
+          en: |
+            The **SED** (Socialist Unity Party of Germany) came into being in 1946 from the merger of the KPD and SPD in the Soviet zone. It claimed leadership in state and society, from 1968 even in the constitution.
+
+            - **Elections:** There was a **single list** of the "National Front". The seats were distributed beforehand. There was no real choice between parties.
+            - **Censorship:** Newspapers, radio and television followed the party line.
+            - **Stasi:** The Ministry for State Security existed from 1950. It called itself the "shield and sword of the party". It had tens of thousands of full-time staff and more than a hundred thousand **unofficial collaborators (IM)**: people who secretly reported on their neighbours, colleagues or friends. The Stasi kept thick files on people. Today anyone can apply for their file at the Stasi Records Archive.
+
+            **Eastern view and western view:** The SED called the GDR a "democracy of the people". Western observers and many people in the GDR spoke of a dictatorship. The reason: the party could not be voted out.
+
+            **Note:** A Stasi file shows how the Stasi saw a person, not what the person was like.
+      - type: definition
+        term: { de: Stasi, en: Stasi }
+        explanation:
+          de: "Das Ministerium für Staatssicherheit der DDR: Geheimpolizei und Nachrichtendienst der SED."
+          en: "The GDR's Ministry for State Security: secret police and intelligence service of the SED."
+      - type: definition
+        term: { de: Inoffizieller Mitarbeiter (IM), en: Unofficial collaborator (IM) }
+        explanation:
+          de: "Ein Mensch, der heimlich für die Stasi über andere berichtete, ohne dort angestellt zu sein."
+          en: "A person who secretly reported on others for the Stasi without being employed there."
+      - type: table
+        caption: { de: "Vergleichstabelle Ost – West: Politik", en: "Comparison table east – west: politics" }
+        header:
+          - { de: Merkmal, en: Feature }
+          - { de: Westen, en: West }
+          - { de: Osten, en: East }
+        rowHeaders: true
+        rows:
+          - - { de: Wahlen, en: Elections }
+            - { de: "Mehrere Parteien", en: "Several parties" }
+            - { de: "Einheitsliste", en: "Single list" }
+          - - { de: Presse, en: Press }
+            - { de: "Frei, mit Grenzen", en: "Free, with limits" }
+            - { de: "Parteilinie", en: "Party line" }
+          - - { de: Überwachung, en: Surveillance }
+            - { de: "Durch Gesetz begrenzt", en: "Limited by law" }
+            - { de: "Stasi und IM", en: "Stasi and IMs" }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: merkmale
+        text:
+          de: "Welche Merkmale der SED-Diktatur lassen sich belegen? Wähle alle richtigen."
+          en: "Which features of the SED dictatorship can be documented? Choose all correct ones."
+        options:
+          - text:
+              {
+                de: "Die Wählenden konnten nicht zwischen konkurrierenden Parteien entscheiden.",
+                en: "Voters could not decide between competing parties.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Einheitsliste legte die Sitze vorher fest.",
+                en: "The single list fixed the seats beforehand.",
+              }
+          - text:
+              {
+                de: "Gerichte und Presse konnten der Partei frei widersprechen.",
+                en: "Courts and press could freely contradict the party.",
+              }
+            correct: false
+            info:
+              {
+                de: "Presse und Rundfunk folgten der Parteilinie.",
+                en: "Press and broadcasting followed the party line.",
+              }
+          - text:
+              {
+                de: "Die Stasi sammelte mit Hilfe von Mitbürgern Informationen über Menschen.",
+                en: "The Stasi gathered information on people with the help of fellow citizens.",
+              }
+            correct: true
+            info: { de: "Das waren die inoffiziellen Mitarbeiter.", en: "These were the unofficial collaborators." }
+          - text:
+              {
+                de: "Die Regierung konnte durch Wahlen der Opposition abgelöst werden.",
+                en: "The government could be replaced by the opposition through elections.",
+              }
+            correct: false
+            info: { de: "Die SED ließ sich nicht abwählen.", en: "The SED could not be voted out." }
+          - text:
+              {
+                de: "Die SED beanspruchte die Führung in Staat und Gesellschaft.",
+                en: "The SED claimed leadership in state and society.",
+              }
+            correct: true
+            info:
+              { de: "Seit 1968 stand das sogar in der Verfassung.", en: "From 1968 this was even in the constitution." }
+        explanation:
+          {
+            de: "Wer Macht nicht abgeben muss und Kritik überwacht, regiert als Diktatur.",
+            en: "Whoever need not give up power and monitors criticism rules as a dictatorship.",
+          }
+      - type: single-choice
+        id: akte-lesen
+        text:
+          de: "Du liest in einer Stasi-Akte, dass ein Nachbar „unzuverlässig“ sei. Was weißt du dadurch?"
+          en: 'In a Stasi file you read that a neighbour is "unreliable". What do you know from that?'
+        options:
+          - text:
+              {
+                de: "Wie die Stasi den Nachbarn sah und was sie über ihn wissen wollte",
+                en: "How the Stasi saw the neighbour and what it wanted to know about him",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Akte ist eine Quelle für die Sicht der Stasi.",
+                en: "The file is a source for the Stasi's view.",
+              }
+          - text:
+              {
+                de: "Dass der Nachbar tatsächlich gegen den Staat gearbeitet hat",
+                en: "That the neighbour really had worked against the state",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Stasi bewertete oft Haltungen, nicht Taten.",
+                en: "The Stasi often judged attitudes, not deeds.",
+              }
+          - text:
+              {
+                de: "Wie die Mehrheit der Menschen in der DDR über ihn dachte",
+                en: "What the majority of people in the GDR thought of him",
+              }
+            correct: false
+            info:
+              {
+                de: "Eine Akte zeigt die Sicht einzelner Berichtender.",
+                en: "A file shows the view of individual reporters.",
+              }
+          - text:
+              {
+                de: "Dass ein Gericht den Nachbarn schuldig gesprochen hatte",
+                en: "That a court had found the neighbour guilty",
+              }
+            correct: false
+            info: { de: "Eine Akte ist kein Urteil.", en: "A file is not a verdict." }
+        explanation:
+          {
+            de: "Eine Quelle der Stasi sagt zuerst etwas über die Stasi.",
+            en: "A Stasi source tells you first about the Stasi.",
+          }
+      - type: matching
+        id: begriffe
+        text:
+          de: "Ordne jedem Begriff die passende Erklärung zu."
+          en: "Match each term to the fitting explanation."
+        pairs:
+          - left: { de: SED, en: SED }
+            right: { de: "Staatspartei, die die Führung beanspruchte", en: "Ruling party that claimed leadership" }
+          - left: { de: Stasi, en: Stasi }
+            right: { de: "Geheimpolizei, die Menschen überwachte", en: "Secret police that monitored people" }
+          - left: { de: IM, en: IM }
+            right: { de: "Mensch, der heimlich über andere berichtete", en: "Person who secretly reported on others" }
+          - left: { de: Einheitsliste, en: Single list }
+            right: { de: "Wahlzettel mit vorher verteilten Sitzen", en: "Ballot with seats distributed beforehand" }
+        explanation:
+          {
+            de: "Die vier Begriffe beschreiben zusammen, wie die Macht gesichert wurde.",
+            en: "The four terms together describe how power was secured.",
+          }
+      - type: ordering
+        id: aufbau
+        text:
+          de: "Bring die Schritte, mit denen die SED ihre Macht ausbaute, in die richtige Reihenfolge."
+          en: "Put the steps by which the SED built up its power in the right order."
+        items:
+          - { de: "KPD und SPD werden zur SED vereinigt", en: "KPD and SPD are merged into the SED" }
+          - { de: "Die DDR wird gegründet", en: "The GDR is founded" }
+          - { de: "Das Ministerium für Staatssicherheit entsteht", en: "The Ministry for State Security is created" }
+          - {
+              de: "Die Führungsrolle der SED steht in der Verfassung",
+              en: "The leading role of the SED is written into the constitution",
+            }
+        explanation:
+          {
+            de: "1946 Vereinigung, 1949 Staatsgründung, 1950 Stasi, 1968 Verfassung.",
+            en: "1946 merger, 1949 founding of the state, 1950 Stasi, 1968 constitution.",
+          }
+      - type: single-choice
+        id: sichten
+        text:
+          de: "Die SED nannte die DDR eine Demokratie, westliche Politiker nannten sie eine Diktatur. Welche Tatsache stützt die westliche Sicht am besten?"
+          en: "The SED called the GDR a democracy, western politicians called it a dictatorship. Which fact supports the western view best?"
+        options:
+          - text:
+              {
+                de: "Die Partei ließ sich durch keine Wahl abwählen.",
+                en: "The party could not be voted out by any election.",
+              }
+            correct: true
+            info: { de: "Das ist das Kernmerkmal einer Diktatur.", en: "That is the core feature of a dictatorship." }
+          - text:
+              {
+                de: "Der Staat gab Wohnungen und Kinderkrippenplätze zu niedrigen Preisen aus.",
+                en: "The state provided homes and nursery places at low prices.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist eine soziale Leistung, kein Merkmal einer Diktatur.",
+                en: "That is a social benefit, not a feature of a dictatorship.",
+              }
+          - text:
+              {
+                de: "Die großen Betriebe gehörten dem Staat und folgten einem Plan.",
+                en: "The big firms belonged to the state and followed a plan.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das beschreibt die Wirtschaft, nicht die Herrschaft.",
+                en: "That describes the economy, not the rule.",
+              }
+          - text:
+              {
+                de: "Der Staat hatte seine Hauptstadt in Ost-Berlin und einen Parteichef.",
+                en: "The state had its capital in East Berlin and a party leader.",
+              }
+            correct: false
+            info:
+              {
+                de: "Hauptstadt und Parteichef gibt es auch in Demokratien.",
+                en: "Capitals and party leaders exist in democracies too.",
+              }
+        explanation:
+          {
+            de: "Eine Diktatur erkennst du daran, wie Macht vergeben und kontrolliert wird.",
+            en: "You recognise a dictatorship by how power is given and controlled.",
+          }

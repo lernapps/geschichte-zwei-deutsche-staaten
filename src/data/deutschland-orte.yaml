@@ -1,0 +1,37 @@
+# Orte der Karte Deutschland (Lage nach Längen- und Breitengrad).
+- id: berlin
+  name:
+    de: Berlin
+    en: Berlin
+  x: 445
+  y: 312.9
+- id: bonn
+  name:
+    de: Bonn
+    en: Bonn
+  x: 130
+  y: 453.6
+- id: leipzig
+  name:
+    de: Leipzig
+    en: Leipzig
+  x: 393.5
+  y: 405.6
+- id: dresden
+  name:
+    de: Dresden
+    en: Dresden
+  x: 462
+  y: 428.4
+- id: hamburg
+  name:
+    de: Hamburg
+    en: Hamburg
+  x: 274.5
+  y: 231.9
+- id: muenchen
+  name:
+    de: München
+    en: Munich
+  x: 354
+  y: 657.2

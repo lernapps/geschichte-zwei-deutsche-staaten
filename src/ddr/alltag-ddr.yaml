@@ -1,0 +1,307 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Alltag in der DDR, en: Everyday life in the GDR }
+description:
+  de: "Das Alltagsleben in der DDR beschreiben: Schule, Freizeit, Arbeit und Konsum, mit Ost- und Westsicht."
+  en: "Describe daily life in the GDR: school, leisure, work and shopping, with eastern and western views."
+competencies: [alltag-in-der-ddr]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Ankes Jugendweihe", en: "Anke's Jugendweihe" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie sah das Leben von Kindern und Erwachsenen in der DDR aus, und was war dabei nicht frei?**
+
+            Anke (erfunden) ist 14. Im Frühjahr 1964 nimmt sie an der **Jugendweihe** teil, einer staatlichen Feier, die in der DDR an die Stelle der Konfirmation trat. Ihre Eltern sind nicht begeistert, aber sie wollen keinen Ärger. Anke war Jungpionierin und ist nun in der FDJ. Ihre Eltern sind beide berufstätig, und die Kinderkrippe hat sie schon als Baby gekannt.
+          en: |
+            **Key question: What was life like for children and adults in the GDR, and what was not free about it?**
+
+            Anke (invented) is 14. In spring 1964 she takes part in the **Jugendweihe**, a state ceremony that took the place of confirmation in the GDR. Her parents are not thrilled, but they want no trouble. Anke was a Young Pioneer and is now in the FDJ. Both her parents work, and she knew the nursery from babyhood.
+  - type: section
+    id: quelle
+    title: { de: Ein Werksfoto, en: A factory photo }
+    blocks:
+      - type: figure
+        image: images/ddr-fernseher-hf-1954.jpg
+        alt:
+          {
+            de: "Zwei junge Männer, ein Mann und eine Frau sitzen auf Stühlen und schauen auf ein Fernsehgerät in einem Gehäuse.",
+            en: "Two young men, a man and a woman sit on chairs and look at a television in a cabinet.",
+          }
+        caption:
+          {
+            de: "Vier Personen vor einem im Werk gebauten Fernseher, DDR 1953/54.",
+            en: "Four people in front of a television built in the factory, GDR 1953/54.",
+          }
+        source: { de: "global.museum-digital.org", en: "global.museum-digital.org" }
+        author: "Fotograf unbekannt (Werk für Fernmeldewesen)"
+        licence: "CC-BY-SA-4.0"
+      - type: table
+        caption: { de: "Quellenkärtchen zum Werksfoto", en: "Source card for the factory photo" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Foto von Personen vor einem DDR-Fernseher",
+                en: "A photo of people in front of a GDR television",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Unbekannter Fotograf des Werks für Fernmeldewesen",
+                en: "Unknown photographer of the telecommunications works",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1953/54", en: "1953/54" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für den Betrieb, als Werksdokumentation", en: "For the firm, as factory documentation" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Es zeigt ein Produkt des Werks", en: "It shows a product of the works" }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Überrest aus der Zeit, aber ein gestelltes Werksfoto",
+                en: "A relic of its time, but a staged factory photo",
+              }
+  - type: section
+    id: erklaerung
+    title: { de: "Schule, Arbeit, Konsum", en: "School, work, shopping" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Schule und Jugend:** Alle Kinder gingen zehn Jahre in dieselbe Schule. Es gab die Kinderorganisation der **Jungpioniere** und danach die Jugendorganisation **FDJ**. Das Fach Staatsbürgerkunde lehrte die Sicht der SED. Wer sich verweigerte, konnte Nachteile bei Studium und Beruf haben.
+
+            **Arbeit:** Fast alle hatten Arbeit, auch die meisten Frauen. Betriebe boten oft Kinderkrippen und Ferienplätze. Das war eine soziale Sicherheit.
+
+            **Wohnen und Konsum:** Mieten und Grundnahrungsmittel waren billig. Dafür fehlten Wohnungen, Autos und vieles aus dem Alltag. Auf ein Auto wie den Trabant wartete man viele Jahre. In Gegenden mit West-Empfang schauten viele Westfernsehen. Man hatte Nischen, etwa den Schrebergarten, wo man unter sich war.
+
+            **Ostsicht und Westsicht:** Die SED sprach von sozialer Sicherheit und Gemeinschaft. Im Westen wurde vor allem der Mangel an Freiheit und Auswahl gesehen. Viele Menschen in der DDR erlebten beides.
+          en: |
+            **School and youth:** All children went to the same school for ten years. There was the children's organisation of the **Young Pioneers** and then the youth organisation **FDJ**. The subject civics taught the SED's view. Those who refused could face disadvantages at university and at work.
+
+            **Work:** Almost everyone had a job, most women too. Firms often offered nurseries and holiday places. That was social security.
+
+            **Housing and shopping:** Rents and basic foods were cheap. But homes, cars and much of everyday life were lacking. For a car like the Trabant people waited many years. In areas with western reception many watched western television. People had niches, such as the allotment garden, where they were among themselves.
+
+            **Eastern view and western view:** The SED spoke of social security and community. In the west people mainly saw the lack of freedom and choice. Many people in the GDR experienced both.
+      - type: definition
+        term: { de: Jugendweihe, en: Jugendweihe }
+        explanation:
+          de: "Eine staatliche Feier für 14-Jährige in der DDR, die an die Stelle der Konfirmation trat."
+          en: "A state ceremony for 14-year-olds in the GDR that took the place of confirmation."
+      - type: table
+        caption:
+          {
+            de: "Vergleichstabelle Ost – West: Alltag und Jugend",
+            en: "Comparison table east – west: daily life and youth",
+          }
+        header:
+          - { de: Merkmal, en: Feature }
+          - { de: Westen, en: West }
+          - { de: Osten, en: East }
+        rowHeaders: true
+        rows:
+          - - { de: Jugend, en: Youth }
+            - { de: "Vereine, Kirchen, Freizeit", en: "Clubs, churches, leisure" }
+            - { de: "Pioniere und FDJ", en: "Pioneers and FDJ" }
+          - - { de: Arbeit, en: Work }
+            - { de: "Arbeitsmarkt", en: "Job market" }
+            - { de: "Arbeit für fast alle", en: "Work for almost all" }
+          - - { de: Konsum, en: Shopping }
+            - { de: "Viel Auswahl", en: "Wide choice" }
+            - { de: "Oft Mangel", en: "Often shortages" }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: matching
+        id: einrichtungen
+        text:
+          de: "Ordne jede Einrichtung der DDR ihrer Aufgabe zu."
+          en: "Match each GDR institution to its task."
+        pairs:
+          - left: { de: Jungpioniere, en: Young Pioneers }
+            right:
+              { de: "Kinderorganisation der Partei in der Schule", en: "The party's children's organisation at school" }
+          - left: { de: FDJ, en: FDJ }
+            right:
+              {
+                de: "Jugendorganisation, in der viele ab 14 mitmachten",
+                en: "Youth organisation that many joined from 14",
+              }
+          - left: { de: Jugendweihe, en: Jugendweihe }
+            right: { de: "Staatliche Feier an Stelle der Konfirmation", en: "State ceremony in place of confirmation" }
+          - left: { de: Staatsbürgerkunde, en: Civics }
+            right: { de: "Unterrichtsfach mit der Sicht der SED", en: "School subject with the SED's view" }
+        distractors:
+          - { de: "Eine Kirche, die Jugendliche aufnahm", en: "A church that took in young people" }
+        explanation:
+          {
+            de: "Alle vier Einrichtungen banden Kinder früh an den Staat.",
+            en: "All four institutions tied children early to the state.",
+          }
+      - type: multiple-choice
+        id: sicherheit-und-mangel
+        text:
+          de: "Was gehörte zum Alltag in der DDR? Wähle alle richtigen."
+          en: "What was part of daily life in the GDR? Choose all correct ones."
+        options:
+          - text:
+              {
+                de: "Fast alle Erwachsenen, auch die meisten Frauen, hatten Arbeit.",
+                en: "Almost all adults, most women too, had work.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das war eine Sicherheit, die viele später vermissten.",
+                en: "That was a security many later missed.",
+              }
+          - text:
+              {
+                de: "Man konnte auf Wunsch jederzeit ein Auto im Laden kaufen.",
+                en: "You could buy a car in a shop at any time on request.",
+              }
+            correct: false
+            info: { de: "Auf einen Trabant wartete man viele Jahre.", en: "People waited many years for a Trabant." }
+          - text: { de: "Miete und Grundnahrungsmittel waren billig.", en: "Rent and basic foods were cheap." }
+            correct: true
+            info: { de: "Der Staat legte diese Preise fest.", en: "The state fixed these prices." }
+          - text:
+              {
+                de: "Wer die Jugendweihe verweigerte, konnte Nachteile erleben.",
+                en: "Whoever refused the Jugendweihe could face disadvantages.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das zeigt, wie stark der Staat in den Alltag eingriff.",
+                en: "That shows how much the state intervened in daily life.",
+              }
+          - text:
+              {
+                de: "Die Schule ließ die Sicht der Partei bewusst aus dem Unterricht heraus.",
+                en: "School deliberately left the party's view out of lessons.",
+              }
+            correct: false
+            info: { de: "Staatsbürgerkunde lehrte die Sicht der SED.", en: "Civics taught the SED's view." }
+        explanation:
+          {
+            de: "Soziale Sicherheit und Zwang gehörten zusammen.",
+            en: "Social security and pressure belonged together.",
+          }
+      - type: ordering
+        id: lebensweg
+        text:
+          de: "Bring Ankes Weg durch die Einrichtungen der DDR in die richtige Reihenfolge."
+          en: "Put Anke's path through the institutions of the GDR in the right order."
+        items:
+          - { de: "Kinderkrippe", en: "Nursery" }
+          - { de: "Jungpionierin in der Schule", en: "Young Pioneer at school" }
+          - { de: "Jugendweihe", en: "Jugendweihe" }
+          - { de: "Mitglied der FDJ", en: "Member of the FDJ" }
+          - { de: "Arbeit im Betrieb", en: "Work in a firm" }
+        explanation:
+          {
+            de: "Der Staat begleitete das Leben von der Krippe bis zum Betrieb.",
+            en: "The state accompanied life from the nursery to the firm.",
+          }
+      - type: single-choice
+        id: werksfoto
+        text:
+          de: "Das Werksfoto zeigt Menschen vor einem DDR-Fernseher. Was kannst du aus dem Foto allein über den Alltag in der DDR schließen?"
+          en: "The factory photo shows people in front of a GDR television. What can you conclude from the photo alone about daily life in the GDR?"
+        options:
+          - text:
+              {
+                de: "Dass das Werk Fernseher baute und gestellte Fotos dazu machte",
+                en: "That the works built televisions and took staged photos of them",
+              }
+            correct: true
+            info:
+              {
+                de: "Das Kärtchen nennt: Werksdokumentation, gestellt.",
+                en: "The card says: factory documentation, staged.",
+              }
+          - text:
+              {
+                de: "Dass jede Familie in der DDR 1954 einen Fernseher besaß",
+                en: "That every family in the GDR owned a television in 1954",
+              }
+            correct: false
+            info:
+              {
+                de: "Ein Foto eines Werks zeigt kein Vorkommen im ganzen Land.",
+                en: "A works photo does not show how common something was in the whole country.",
+              }
+          - text:
+              {
+                de: "Dass die Menschen in der DDR ihren Alltag frei gestalten konnten",
+                en: "That people in the GDR could shape their daily lives freely",
+              }
+            correct: false
+            info: { de: "Das Foto sagt dazu nichts.", en: "The photo says nothing about that." }
+          - text:
+              {
+                de: "Dass das Fernsehen in der DDR nur aus dem Westen kam",
+                en: "That television in the GDR came only from the west",
+              }
+            correct: false
+            info: { de: "Das Gerät wurde in der DDR gebaut.", en: "The set was built in the GDR." }
+        explanation:
+          {
+            de: "Ein Foto belegt genau das, was es zeigt, und nicht den ganzen Alltag.",
+            en: "A photo proves exactly what it shows, not the whole of daily life.",
+          }
+      - type: single-choice
+        id: sichten
+        text:
+          de: "Die SED sprach von sozialer Sicherheit, westliche Beobachter vom Mangel an Freiheit. Welche Aussage wird beiden Sichten gerecht?"
+          en: "The SED spoke of social security, western observers of a lack of freedom. Which statement does justice to both views?"
+        options:
+          - text:
+              {
+                de: "Viele erlebten Sicherheit bei Arbeit und Miete und zugleich Druck und Mangel.",
+                en: "Many experienced security in work and rent and at the same time pressure and shortages.",
+              }
+            correct: true
+            info:
+              {
+                de: "Beides gehört zum Alltag und zu den Erinnerungen vieler.",
+                en: "Both belong to daily life and to many memories.",
+              }
+          - text:
+              {
+                de: "Alle Menschen in der DDR waren glücklich, weil der Staat alles regelte.",
+                en: "All people in the GDR were happy because the state arranged everything.",
+              }
+            correct: false
+            info: { de: "Das übernimmt nur die Sicht der SED.", en: "That takes over only the SED's view." }
+          - text:
+              {
+                de: "Das Leben war wie im Westen, nur mit anderen Namen für die Einrichtungen.",
+                en: "Life was like in the west, only with other names for the institutions.",
+              }
+            correct: false
+            info:
+              { de: "Es gab keine freie Wahl der Organisationen.", en: "There was no free choice of organisations." }
+          - text:
+              {
+                de: "Alle Menschen in der DDR litten ständig unter Hunger und Angst.",
+                en: "All people in the GDR suffered constantly from hunger and fear.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das übernimmt nur eine Sicht und passt nicht zu allen Berichten.",
+                en: "That takes over only one view and does not fit all accounts.",
+              }
+        explanation:
+          {
+            de: "Ein begründetes Urteil lässt beide Erfahrungen gelten.",
+            en: "A reasoned judgement lets both experiences stand.",
+          }

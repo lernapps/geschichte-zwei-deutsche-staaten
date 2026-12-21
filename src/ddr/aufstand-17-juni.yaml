@@ -1,0 +1,345 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Der Aufstand vom 17. Juni 1953, en: The uprising of 17 June 1953 }
+description:
+  de: "Beschreiben, was beim Aufstand am 17. Juni 1953 in der DDR geschah, mit zwei Quellen und zwei Sichten."
+  en: "Describe what happened in the uprising of 17 June 1953 in the GDR, with two sources and two views."
+competencies: [aufstand-17-juni-1953]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Onkel Karl auf der Baustelle", en: "Uncle Karl on the building site" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum erhoben sich 1953 Menschen in der DDR, und warum endete der Aufstand?**
+
+            Ankes Onkel Karl (erfunden) ist Maurer in Ost-Berlin. Im Juni 1953 soll er für denselben Lohn mehr arbeiten. Am Abend sagt er zu seiner Frau: „Das machen wir nicht mit.“ Anke ist drei Jahre alt. Später erzählen ihr die Eltern davon. Zwei Quellen zeigen dir, was damals geschah.
+          en: |
+            **Key question: Why did people rise up in the GDR in 1953, and why did the uprising end?**
+
+            Anke's Uncle Karl (invented) is a bricklayer in East Berlin. In June 1953 he is supposed to work more for the same wage. In the evening he says to his wife: "We won't put up with this." Anke is three years old. Her parents tell her about it later. Two sources show you what happened.
+  - type: section
+    id: quelle
+    title: { de: Zwei Quellen von Bauarbeitern, en: Two sources by building workers }
+    blocks:
+      - type: quote
+        text:
+          {
+            de: "Unsere Belegschaft ist der Meinung, daß die 10 %ige Normenerhöhung für uns eine große Härte ist. Wir fordern, daß von dieser Normenerhöhung auf unserer Baustelle Abstand genommen wird.",
+            en: '"Our workforce is of the opinion that the 10 per cent increase of work norms is a great hardship for us. We demand that this increase of norms be dropped on our building site." (own translation)',
+          }
+        origin:
+          {
+            author:
+              {
+                de: "Belegschaft der Großbaustelle Krankenhaus Friedrichshain",
+                en: "Workforce of the Friedrichshain hospital building site",
+              },
+            work:
+              {
+                de: "Resolution der Belegschaft einer Baustelle in Berlin, 15. Juni 1953",
+                en: "Resolution of the workforce of a building site in Berlin, 15 June 1953",
+              },
+            year: 1953,
+          }
+        source: { de: "17juni53.de", en: "17juni53.de" }
+        licence: "Zitat (§ 51 UrhG)"
+      - type: table
+        caption: { de: "Quellenkärtchen zur Resolution", en: "Source card for the resolution" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Brief der Belegschaft an den Ministerpräsidenten",
+                en: "A letter from the workforce to the prime minister",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Bauarbeiter einer Großbaustelle in Ost-Berlin",
+                en: "Building workers of a large site in East Berlin",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "15. Juni 1953, zwei Tage vor dem Aufstand", en: "15 June 1953, two days before the uprising" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für die Regierung der DDR", en: "For the government of the GDR" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Sie wollten die Erhöhung der Arbeitsnormen verhindern",
+                en: "They wanted to stop the increase of work norms",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - { de: "Überrest aus der Zeit", en: "A relic of its time" }
+      - type: quote
+        text:
+          {
+            de: 'Dort waren wir gegen Mittag angekommen. Inzwischen waren es zehntausende von Menschen. Die aufgebrachte Menge schrie Parolen wie: "Von Pieck und Grotewohl haben wir die Schnauze voll" und auch "Es hat keinen Zweck, die Regierung muss weg" und viele andere.',
+            en: '"We had arrived there around noon. By now there were tens of thousands of people. The angry crowd shouted slogans such as: ''We are fed up with Pieck and Grotewohl'' and also ''It''s no use, the government must go'', and many others." (own translation)',
+          }
+        origin:
+          {
+            author:
+              {
+                de: "Berthold Falkenthal (1953 Maurer in Ost-Berlin)",
+                en: "Berthold Falkenthal (in 1953 a bricklayer in East Berlin)",
+              },
+            work:
+              {
+                de: "Bericht eines Bauarbeiters über den 16. Juni 1953, veröffentlicht 2004",
+                en: "Account of a building worker about 16 June 1953, published 2004",
+              },
+            year: 2004,
+          }
+        source: { de: "17juni53.de", en: "17juni53.de" }
+        licence: "Zitat (§ 51 UrhG)"
+      - type: table
+        caption: { de: "Quellenkärtchen zum Zeitzeugenbericht", en: "Source card for the eyewitness account" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Bericht über einen Protestmarsch", en: "An account of a protest march" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Berthold Falkenthal, damals Maurer, dabei gewesen",
+                en: "Berthold Falkenthal, then a bricklayer, who was there",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Über den 16. Juni 1953, veröffentlicht 2004", en: "About 16 June 1953, published 2004" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Leserinnen und Leser eines Sammelbandes", en: "For readers of a collected volume" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Erinnerung an einen Tag festhalten", en: "To record the memory of a day" }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Tradition: später aufgeschrieben, aus der Erinnerung",
+                en: "Tradition: written down later, from memory",
+              }
+  - type: section
+    id: erklaerung
+    title: { de: "Von der Norm zum Aufstand", en: "From work norms to uprising" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die DDR-Regierung verlangte 1953 von den Arbeitern, die **Arbeitsnormen** um zehn Prozent zu erhöhen. Eine Norm sagt, wie viel Arbeit für einen Lohn zu leisten ist. Am 16. Juni zogen Bauarbeiter durch Ost-Berlin zum Regierungsgebäude. Am 17. Juni wurde daraus ein **Aufstand** in vielen Orten der DDR. Die Forderungen gingen weiter: Die Menschen riefen nach Rücktritt der Regierung und freien Wahlen.
+
+            Sowjetische Truppen und Panzer beendeten den Aufstand noch am 17. Juni. Die Forschung nennt mindestens 55 belegte Todesopfer. Viele wurden verhaftet.
+
+            **Ostsicht:** Die SED nannte den Aufstand einen „faschistischen Putschversuch“, den der Westen gesteuert habe.
+
+            **Westsicht:** In der Bundesrepublik wurde der 17. Juni ein Feiertag, der **Tag der deutschen Einheit**. Heute sieht die Forschung einen Aufstand von Arbeitern, der aus Protest gegen Normen zu einer Forderung nach Freiheit wurde.
+
+            **Merke:** Die Resolution stammt von vor dem Aufstand, der Bericht erst von später.
+          en: |
+            In 1953 the GDR government demanded that workers raise their **work norms** by ten per cent. A norm says how much work must be done for a wage. On 16 June building workers marched through East Berlin to the government building. On 17 June this became an **uprising** in many places in the GDR. The demands went further: people called for the government to resign and for free elections.
+
+            Soviet troops and tanks ended the uprising on 17 June itself. Research names at least 55 documented deaths. Many were arrested.
+
+            **Eastern view:** The SED called the uprising a "fascist coup attempt" steered by the west.
+
+            **Western view:** In the Federal Republic 17 June became a public holiday, the **Day of German Unity**. Today research sees an uprising of workers that grew from a protest against norms into a demand for freedom.
+
+            **Note:** The resolution dates from before the uprising, the account only from later.
+      - type: definition
+        term: { de: Arbeitsnorm, en: Work norm }
+        explanation:
+          de: "Die Menge an Arbeit, die ein Arbeiter für seinen Lohn leisten muss."
+          en: "The amount of work a worker has to do for his wage."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: ordering
+        id: ablauf
+        text:
+          de: "Bring die Ereignisse in die richtige Reihenfolge."
+          en: "Put the events in the right order."
+        items:
+          - { de: "Die Regierung verlangt höhere Arbeitsnormen", en: "The government demands higher work norms" }
+          - { de: "Bauarbeiter ziehen zum Regierungsgebäude", en: "Building workers march to the government building" }
+          - {
+              de: "Der Protest wird zum Aufstand in vielen Orten",
+              en: "The protest becomes an uprising in many places",
+            }
+          - { de: "Sowjetische Panzer beenden den Aufstand", en: "Soviet tanks end the uprising" }
+        explanation:
+          {
+            de: "Von der Norm im Mai über den 16. Juni zum Aufstand am 17. Juni.",
+            en: "From the norm in May via 16 June to the uprising on 17 June.",
+          }
+      - type: single-choice
+        id: quellen-vergleich
+        text:
+          de: "Die Resolution und der Bericht von Falkenthal sind beides Quellen zum 17. Juni. Was unterscheidet sie?"
+          en: "The resolution and Falkenthal's account are both sources on 17 June. What sets them apart?"
+        options:
+          - text:
+              {
+                de: "Die Resolution entstand vor dem Aufstand, der Bericht wurde erst 2004 veröffentlicht und beruht auf Erinnerung.",
+                en: "The resolution was written before the uprising, the account was only published in 2004 and rests on memory.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das Kärtchen nennt: Überrest der Zeit gegen später aufgeschrieben.",
+                en: "The card says: a relic of the time against something written later.",
+              }
+          - text:
+              {
+                de: "Die Resolution ist eine spätere Darstellung, der Bericht stammt vom Juni 1953.",
+                en: "The resolution is a later account, the report dates from June 1953.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist vertauscht: Die Resolution trägt das Datum 15. Juni 1953.",
+                en: "That is reversed: the resolution carries the date 15 June 1953.",
+              }
+          - text:
+              {
+                de: "Beide sind Berichte der SED, die den Aufstand rechtfertigen sollten.",
+                en: "Both are SED reports meant to justify the crackdown.",
+              }
+            correct: false
+            info:
+              {
+                de: "Beide stammen von Bauarbeitern, nicht von der SED.",
+                en: "Both come from building workers, not the SED.",
+              }
+          - text:
+              {
+                de: "Beide stammen von westlichen Journalisten, die den Aufstand beobachteten.",
+                en: "Both come from western journalists who observed the uprising.",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Bericht stammt von einem Maurer, der selbst dabei war.",
+                en: "The account comes from a bricklayer who was there himself.",
+              }
+        explanation:
+          {
+            de: "Wann und wie eine Quelle entstand, entscheidet, wofür du sie nutzen kannst.",
+            en: "When and how a source came about decides what you can use it for.",
+          }
+      - type: multiple-choice
+        id: forderungen
+        text:
+          de: "Was forderten die Protestierenden im Juni 1953? Wähle alle richtigen."
+          en: "What did the protesters demand in June 1953? Choose all correct ones."
+        options:
+          - text:
+              {
+                de: "Die zehnprozentige Erhöhung der Arbeitsnormen soll zurückgenommen werden.",
+                en: "The ten per cent rise in work norms should be withdrawn.",
+              }
+            correct: true
+            info: { de: "So steht es in der Resolution.", en: "That is what the resolution says." }
+          - text: { de: "Die Regierung soll zurücktreten.", en: "The government should resign." }
+            correct: true
+            info: { de: "Das zeigen die Parolen im Bericht.", en: "The slogans in the account show this." }
+          - text:
+              {
+                de: "Die Grenze zur Bundesrepublik soll geschlossen werden.",
+                en: "The border with the Federal Republic should be closed.",
+              }
+            correct: false
+            info:
+              { de: "Die Menschen wollten mehr Freiheit, nicht weniger.", en: "People wanted more freedom, not less." }
+          - text: { de: "Es soll freie Wahlen geben.", en: "There should be free elections." }
+            correct: true
+            info: { de: "Die Forderung ging über die Arbeit hinaus.", en: "The demand went beyond work." }
+          - text:
+              {
+                de: "Die Betriebe sollen in Privatbesitz zurückgegeben werden.",
+                en: "The firms should be returned to private ownership.",
+              }
+            correct: false
+            info: { de: "Davon ist in den Quellen keine Rede.", en: "The sources do not mention that." }
+        explanation:
+          {
+            de: "Aus dem Streit um Normen wurde eine politische Forderung.",
+            en: "A dispute about norms became a political demand.",
+          }
+      - type: matching
+        id: sichten-17-juni
+        text:
+          de: "Ordne jede Deutung dem zu, der sie vertrat."
+          en: "Match each interpretation to whoever held it."
+        pairs:
+          - left:
+              {
+                de: "Ein faschistischer Putschversuch, gelenkt vom Westen",
+                en: "A fascist coup attempt steered by the west",
+              }
+            right: { de: "Die Deutung der SED", en: "The SED's reading" }
+          - left: { de: "Ein Feiertag zur Erinnerung an die Einheit", en: "A holiday in memory of unity" }
+            right: { de: "Der Umgang der Bundesrepublik", en: "The Federal Republic's way of remembering" }
+          - left:
+              {
+                de: "Ein Arbeiteraufstand, der zur Freiheitsforderung wurde",
+                en: "A workers' uprising that became a demand for freedom",
+              }
+            right: { de: "Der heutige Stand der Forschung", en: "The current state of research" }
+        explanation:
+          {
+            de: "Ost- und Westsicht stehen nebeneinander, und die Forschung prüft beide.",
+            en: "Eastern and western views stand side by side, and research checks both.",
+          }
+      - type: single-choice
+        id: ende
+        text:
+          de: "Warum endete der Aufstand schon am 17. Juni?"
+          en: "Why did the uprising end on 17 June itself?"
+        options:
+          - text:
+              {
+                de: "Sowjetisches Militär griff ein und schlug ihn nieder.",
+                en: "Soviet military intervened and put it down.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die DDR-Regierung allein hätte ihn nicht beenden können.",
+                en: "The GDR government alone could not have ended it.",
+              }
+          - text:
+              {
+                de: "Die Regierung erfüllte alle Forderungen der Streikenden.",
+                en: "The government met all demands of the strikers.",
+              }
+            correct: false
+            info: { de: "Sie nahm nur die Normenerhöhung zurück.", en: "It only withdrew the increase of norms." }
+          - text:
+              {
+                de: "Die Streikenden zogen sich freiwillig und ohne Druck zurück.",
+                en: "The strikers withdrew voluntarily and without pressure.",
+              }
+            correct: false
+            info:
+              {
+                de: "Panzer und Ausnahmezustand erzwangen das Ende.",
+                en: "Tanks and the state of emergency forced the end.",
+              }
+          - text:
+              {
+                de: "Die Truppen der Bundesrepublik griffen auf Seiten der Regierung ein.",
+                en: "Troops of the Federal Republic intervened on the government's side.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Bundesrepublik griff nicht militärisch ein.",
+                en: "The Federal Republic did not intervene militarily.",
+              }
+        explanation:
+          {
+            de: "Die Macht der SED hing von der sowjetischen Armee ab. Das prägte die DDR bis 1989.",
+            en: "The SED's power depended on the Soviet army. That shaped the GDR until 1989.",
+          }

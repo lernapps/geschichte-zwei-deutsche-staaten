@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Die DDR", en: "The GDR" }
+summary:
+  de: Anke wächst im Osten auf. Du liest Quellen der SED und von Zeitzeugen und erfährst, wie die Mauer entstand.
+  en: Anke grows up in the east. You read sources from the SED and from eyewitnesses and find out how the Wall came about.
+pages: [das-brauchst-du, sed-diktatur, aufstand-17-juni, mauerbau, alltag-ddr]
