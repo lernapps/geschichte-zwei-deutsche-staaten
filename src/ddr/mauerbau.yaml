@@ -81,7 +81,6 @@ blocks:
                 de: "Pressekonferenz in Ost-Berlin, 15. Juni 1961",
                 en: "Press conference in East Berlin, 15 June 1961",
               },
-            year: 1961,
           }
         source: { de: "chronik-der-mauer.de", en: "chronik-der-mauer.de" }
         licence: "Zitat (§ 51 UrhG)"
@@ -131,7 +130,6 @@ blocks:
                 de: "Beschluss des DDR-Ministerrats, 12. August 1961",
                 en: "Decision of the GDR Council of Ministers, 12 August 1961",
               },
-            year: 1961,
           }
         source: { de: "germanhistorydocs.org", en: "germanhistorydocs.org" }
         licence: "gemeinfrei"
@@ -225,7 +223,6 @@ blocks:
                 de: "Interview des SFB am 10. November 1989",
                 en: "Interview with the broadcaster SFB, 10 November 1989",
               },
-            year: 1989,
           }
         source: { de: "willy-brandt-biografie.de", en: "willy-brandt-biografie.de" }
         licence: "Zitat (§ 51 UrhG)"

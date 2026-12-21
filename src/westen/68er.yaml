@@ -74,7 +74,6 @@ blocks:
                 de: "Regierungserklärung im Deutschen Bundestag, 1969",
                 en: "Government statement in the Bundestag, 1969",
               },
-            year: 1969,
           }
         source: { de: "dserver.bundestag.de", en: "dserver.bundestag.de" }
         licence: "gemeinfrei"

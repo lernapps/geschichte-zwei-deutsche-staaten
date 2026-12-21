@@ -41,7 +41,6 @@ blocks:
                 de: "Resolution der Belegschaft einer Baustelle in Berlin, 15. Juni 1953",
                 en: "Resolution of the workforce of a building site in Berlin, 15 June 1953",
               },
-            year: 1953,
           }
         source: { de: "17juni53.de", en: "17juni53.de" }
         licence: "Zitat (§ 51 UrhG)"
@@ -91,7 +90,6 @@ blocks:
                 de: "Bericht eines Bauarbeiters über den 16. Juni 1953, veröffentlicht 2004",
                 en: "Account of a building worker about 16 June 1953, published 2004",
               },
-            year: 2004,
           }
         source: { de: "17juni53.de", en: "17juni53.de" }
         licence: "Zitat (§ 51 UrhG)"

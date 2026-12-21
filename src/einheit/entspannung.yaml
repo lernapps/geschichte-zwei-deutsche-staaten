@@ -27,7 +27,7 @@ blocks:
             - { de: Annäherung, en: Rapprochement }
             - { de: Misstrauen, en: Distrust }
             - { de: Krise, en: Crisis }
-            - { de: Atomkriegsgefahr, en: Risk of nuclear war }
+            - { de: Atomkrieg, en: Nuclear war }
           punkte:
             - { jahr: 1961, name: { de: Mauerbau, en: Building of the Wall }, stufe: 4 }
             - { jahr: 1962, name: { de: Kubakrise, en: Cuban Missile Crisis }, stufe: 5 }
@@ -41,13 +41,13 @@ blocks:
                 en: "How tense was the relationship between east and west? (an assessment)",
               }
             satz:
-              de: "Kurve von 1961 bis 1972: 1961 Krise, 1962 Atomkriegsgefahr, 1970 Annäherung, 1972 Entspannung."
-              en: "Curve from 1961 to 1972: 1961 crisis, 1962 risk of nuclear war, 1970 rapprochement, 1972 détente."
+              de: "Kurve von 1961 bis 1972: 1961 Krise, 1962 Atomkrieg, 1970 Annäherung, 1972 Entspannung."
+              en: "Curve from 1961 to 1972: 1961 crisis, 1962 nuclear war, 1970 rapprochement, 1972 détente."
             offen: { de: "Dein Urteil fehlt noch:", en: "Your judgement is still missing:" }
             figuren: { de: "Marken:", en: "Marks:" }
         nojs:
-          de: "Kurve der Spannung zwischen Ost und West: 1961 Mauerbau (Krise), 1962 Kubakrise (Atomkriegsgefahr), 1970 Ostverträge (Annäherung), 1972 Grundlagenvertrag (Entspannung). Offen: 1979 NATO-Doppelbeschluss."
-          en: "Curve of the tension between east and west: 1961 Wall (crisis), 1962 Cuban Missile Crisis (risk of nuclear war), 1970 Eastern treaties (rapprochement), 1972 Basic Treaty (détente). Open: 1979 NATO Double-Track Decision."
+          de: "Kurve der Spannung zwischen Ost und West: 1961 Mauerbau (Krise), 1962 Kubakrise (Atomkrieg), 1970 Ostverträge (Annäherung), 1972 Grundlagenvertrag (Entspannung). Offen: 1979 NATO-Doppelbeschluss."
+          en: "Curve of the tension between east and west: 1961 Wall (crisis), 1962 Cuban Missile Crisis (nuclear war), 1970 Eastern treaties (rapprochement), 1972 Basic Treaty (détente). Open: 1979 NATO Double-Track Decision."
   - type: section
     id: quelle
     title: { de: "Ein Vertragstext und ein Foto", en: "A treaty text and a photo" }
@@ -66,7 +66,6 @@ blocks:
                 de: "Grundlagenvertrag, Artikel 1, 21. Dezember 1972",
                 en: "Basic Treaty, Article 1, 21 December 1972",
               },
-            year: 1972,
           }
         source: { de: "documentarchiv.de", en: "documentarchiv.de" }
         licence: "gemeinfrei"
@@ -211,7 +210,7 @@ blocks:
                 de: "Man kann das als neue Krise deuten: Raketen standen sich bald wieder gegenüber.",
                 en: "It can be read as a new crisis: missiles soon faced each other again.",
               }
-          - text: { de: "Atomkriegsgefahr", en: "Risk of nuclear war" }
+          - text: { de: "Atomkrieg", en: "Nuclear war" }
             correct: false
             info:
               {

@@ -41,7 +41,6 @@ blocks:
                 de: "Aufruf der „Leipziger Sechs“, 9. Oktober 1989",
                 en: 'Appeal of the "Leipzig Six", 9 October 1989',
               },
-            year: 1989,
           }
         source: { de: "germanhistorydocs.org", en: "germanhistorydocs.org" }
         licence: "Zitat (§ 51 UrhG)"
@@ -121,7 +120,6 @@ blocks:
                 de: "Pressekonferenz in Ost-Berlin, 9. November 1989",
                 en: "Press conference in East Berlin, 9 November 1989",
               },
-            year: 1989,
           }
         source: { de: "bundesregierung.de", en: "bundesregierung.de" }
         licence: "Zitat (§ 51 UrhG)"

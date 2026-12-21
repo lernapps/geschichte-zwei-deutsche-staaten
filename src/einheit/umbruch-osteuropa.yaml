@@ -34,6 +34,7 @@ blocks:
               satz:
                 de: "Juni 1989: In Polen gibt es eine teilweise freie Wahl."
                 en: "June 1989: Poland holds a partly free election."
+              ausschnitt: { west: 8, ost: 30, sued: 42, nord: 56 }
             - id: sommer
               name: { de: "Sommer 1989", en: "Summer 1989" }
               gebiete: [polen, ungarn]
@@ -41,6 +42,7 @@ blocks:
               satz:
                 de: "Sommer 1989: Ungarn öffnet seine Grenze zu Österreich, im September auch für DDR-Bürger."
                 en: "Summer 1989: Hungary opens its border to Austria, in September also for GDR citizens."
+              ausschnitt: { west: 8, ost: 30, sued: 42, nord: 56 }
             - id: herbst
               name: { de: "Herbst 1989", en: "Autumn 1989" }
               gebiete: [polen, ungarn, ddr-eu]
@@ -48,6 +50,7 @@ blocks:
               satz:
                 de: "Herbst 1989: In der DDR demonstrieren Hunderttausende, am 9. November fällt die Mauer."
                 en: "Autumn 1989: Hundreds of thousands demonstrate in the GDR, the Wall falls on 9 November."
+              ausschnitt: { west: 8, ost: 30, sued: 42, nord: 56 }
             - id: winter
               name: { de: "Ende 1989", en: "End of 1989" }
               gebiete: [polen, ungarn, ddr-eu, tschechoslowakei, bulgarien, rumaenien]
@@ -55,6 +58,7 @@ blocks:
               satz:
                 de: "Ende 1989: Die Tschechoslowakei, Bulgarien und Rumänien folgen, Rumänien mit Gewalt."
                 en: "End of 1989: Czechoslovakia, Bulgaria and Romania follow, Romania with violence."
+              ausschnitt: { west: 8, ost: 30, sued: 42, nord: 56 }
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Gebiete:", en: "Areas:" }
@@ -90,7 +94,6 @@ blocks:
                 de: "Rede vor der UN-Vollversammlung, 7. Dezember 1988",
                 en: "Address to the UN General Assembly, 7 December 1988",
               },
-            year: 1988,
           }
         source: { de: "en.wikisource.org", en: "en.wikisource.org" }
         licence: "Zitat (§ 51 UrhG)"

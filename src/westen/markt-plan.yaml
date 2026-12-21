@@ -56,7 +56,6 @@ blocks:
                 de: "Rede 1948, gedruckt in „Wohlstand für alle“ (1957)",
                 en: 'Speech 1948, printed in "Prosperity for All" (1957)',
               },
-            year: 1948,
           }
         source: { de: "germanhistorydocs.org", en: "germanhistorydocs.org" }
         licence: "Zitat (§ 51 UrhG)"
