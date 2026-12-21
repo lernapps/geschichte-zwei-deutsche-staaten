@@ -1,0 +1,283 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Der Umbruch in Osteuropa, en: Upheaval in Eastern Europe }
+description:
+  de: "Erklären, wie die Reformen Gorbatschows den Umbruch in Osteuropa ab 1989 möglich machten, mit einer Karte in vier Ständen."
+  en: "Explain how Gorbachev's reforms made the upheaval in Eastern Europe from 1989 possible, with a map in four stages."
+competencies: [umbruch-in-osteuropa]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Anke hört Nachrichten", en: "Anke listens to the news" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum konnte 1989 in Osteuropa geschehen, was vorher mit Panzern beendet worden war?**
+
+            Im Sommer 1989 hört Anke (erfunden) mit ihrem Mann abends West-Radio. Sie erfahren, dass Ungarn seine Grenze zu Österreich öffnet. Ihr Nachbar ist schon weg. Wie kann das sein? Die Sowjetunion hat doch 1953 Panzer geschickt.
+          en: |
+            **Key question: Why could in 1989 in Eastern Europe happen what had been ended with tanks before?**
+
+            In the summer of 1989 Anke (invented) listens to western radio in the evening with her husband. They learn that Hungary is opening its border to Austria. Their neighbour is already gone. How can that be? The Soviet Union sent tanks in 1953.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: osteuropa-gebiete }
+          orte: { data: osteuropa-orte }
+          start: juni
+          staende:
+            - id: juni
+              name: { de: "Juni 1989", en: "June 1989" }
+              gebiete: [polen]
+              orte: [warschau]
+              satz:
+                de: "Juni 1989: In Polen gibt es eine teilweise freie Wahl."
+                en: "June 1989: Poland holds a partly free election."
+            - id: sommer
+              name: { de: "Sommer 1989", en: "Summer 1989" }
+              gebiete: [polen, ungarn]
+              orte: [warschau, budapest]
+              satz:
+                de: "Sommer 1989: Ungarn öffnet seine Grenze zu Österreich, im September auch für DDR-Bürger."
+                en: "Summer 1989: Hungary opens its border to Austria, in September also for GDR citizens."
+            - id: herbst
+              name: { de: "Herbst 1989", en: "Autumn 1989" }
+              gebiete: [polen, ungarn, ddr-eu]
+              orte: [warschau, budapest, berlin-eu]
+              satz:
+                de: "Herbst 1989: In der DDR demonstrieren Hunderttausende, am 9. November fällt die Mauer."
+                en: "Autumn 1989: Hundreds of thousands demonstrate in the GDR, the Wall falls on 9 November."
+            - id: winter
+              name: { de: "Ende 1989", en: "End of 1989" }
+              gebiete: [polen, ungarn, ddr-eu, tschechoslowakei, bulgarien, rumaenien]
+              orte: [warschau, budapest, berlin-eu, prag, bukarest]
+              satz:
+                de: "Ende 1989: Die Tschechoslowakei, Bulgarien und Rumänien folgen, Rumänien mit Gewalt."
+                en: "End of 1989: Czechoslovakia, Bulgaria and Romania follow, Romania with violence."
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
+              en: "The letters are in the map, the names in the list."
+            karte: { de: "Karte von Osteuropa 1989.", en: "Map of Eastern Europe in 1989." }
+        nojs:
+          de: "Karte von Osteuropa 1989 in vier Ständen: Juni Polen (teilfreie Wahl), Sommer dazu Ungarn (Grenzöffnung), Herbst dazu die DDR (Mauerfall), Ende 1989 dazu Tschechoslowakei, Bulgarien und Rumänien."
+          en: "Map of Eastern Europe in 1989 in four stages: June Poland (partly free election), summer Hungary added (border opening), autumn the GDR added (fall of the Wall), end of 1989 Czechoslovakia, Bulgaria and Romania added."
+  - type: section
+    id: quelle
+    title: { de: "Eine Rede vor den Vereinten Nationen", en: "A speech at the United Nations" }
+    blocks:
+      - type: quote
+        text:
+          {
+            de: "„Die Wahlfreiheit ist ein allgemeines Prinzip, und es darf keine Ausnahmen geben.“ (eigene Übersetzung aus dem englischen UN-Text)",
+            en: "Freedom of choice is a universal principle and there should be no exceptions.",
+          }
+        origin:
+          {
+            author:
+              {
+                de: "Michail Gorbatschow (Generalsekretär der KPdSU)",
+                en: "Mikhail Gorbachev (General Secretary of the CPSU)",
+              },
+            work:
+              {
+                de: "Rede vor der UN-Vollversammlung, 7. Dezember 1988",
+                en: "Address to the UN General Assembly, 7 December 1988",
+              },
+            year: 1988,
+          }
+        source: { de: "en.wikisource.org", en: "en.wikisource.org" }
+        licence: "Zitat (§ 51 UrhG)"
+      - type: table
+        caption: { de: "Quellenkärtchen zu Gorbatschows Rede", en: "Source card for Gorbachev's speech" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Satz aus einer Rede", en: "A sentence from a speech" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Michail Gorbatschow, Chef der Sowjetunion", en: "Mikhail Gorbachev, leader of the Soviet Union" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "7. Dezember 1988", en: "7 December 1988" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für die Staaten der Welt und für die eigenen Verbündeten",
+                en: "For the states of the world and for his own allies",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er kündigte an, dass die Sowjetunion andere Wege nicht mehr erzwingen würde",
+                en: "He announced that the Soviet Union would no longer force other paths",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - { de: "Überrest aus der Zeit, ein amtlicher UN-Text", en: "A relic of its time, an official UN text" }
+  - type: section
+    id: erklaerung
+    title: { de: "Reformen von oben, Druck von unten", en: "Reforms from above, pressure from below" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Seit 1985 führte **Michail Gorbatschow** die Sowjetunion. Er wollte das Land mit **Glasnost** (Offenheit) und **Perestroika** (Umbau) erneuern, weil die Wirtschaft schwach war. 1988 sagte er vor der UNO, jedes Volk habe Wahlfreiheit. Das hieß: Die Sowjetunion würde keine Panzer mehr schicken, um andere Staaten des Ostblocks zu zwingen.
+
+            In **Polen** hatte die Gewerkschaft Solidarność jahrelang Druck gemacht. Im Juni 1989 gab es eine teilweise freie Wahl, die sie gewann. In **Ungarn** begann der Abbau der Grenzanlagen; im September 1989 durften DDR-Bürger nach Österreich ausreisen. In der **Tschechoslowakei** stürzte im November 1989 die „Samtene Revolution“ die Regierung ohne Gewalt. In **Rumänien** endete die Diktatur im Dezember 1989 mit Gewalt.
+
+            **Ostsicht und Westsicht:** Die SED-Führung lehnte Reformen ab. Viele im Westen hielten die Entwicklung lange für unmöglich.
+
+            **Merke:** Die Reformen von oben machten den Umbruch möglich. Die Menschen auf der Straße setzten ihn durch.
+          en: |
+            From 1985 **Mikhail Gorbachev** led the Soviet Union. He wanted to renew the country with **glasnost** (openness) and **perestroika** (restructuring), because the economy was weak. In 1988 he told the UN that every people had freedom of choice. That meant: the Soviet Union would no longer send tanks to force other states of the eastern bloc.
+
+            In **Poland** the trade union Solidarność had put pressure on for years. In June 1989 there was a partly free election, which it won. In **Hungary** the dismantling of the border installations began; in September 1989 GDR citizens were allowed to leave for Austria. In **Czechoslovakia** the "Velvet Revolution" toppled the government in November 1989 without violence. In **Romania** the dictatorship ended in December 1989 with violence.
+
+            **Eastern view and western view:** The SED leadership rejected reforms. Many in the west had long thought such a development impossible.
+
+            **Note:** Reforms from above made the upheaval possible. People in the streets pushed it through.
+      - type: definition
+        term: { de: Glasnost und Perestroika, en: Glasnost and perestroika }
+        explanation:
+          de: "Gorbatschows Politik der Offenheit (Glasnost) und des Umbaus (Perestroika) in der Sowjetunion."
+          en: "Gorbachev's policy of openness (glasnost) and restructuring (perestroika) in the Soviet Union."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: wahlfreiheit
+        text:
+          de: "Gorbatschow sagte 1988 vor der UNO: „Die Wahlfreiheit ist ein allgemeines Prinzip, und es darf keine Ausnahmen geben.“ Was bedeutete das für die Staaten des Ostblocks?"
+          en: 'In 1988 Gorbachev told the UN: "Freedom of choice is a universal principle and there should be no exceptions." What did that mean for the states of the eastern bloc?'
+        options:
+          - text:
+              {
+                de: "Die Sowjetunion würde ihren Weg nicht mehr mit Gewalt erzwingen.",
+                en: "The Soviet Union would no longer force its path by violence.",
+              }
+            correct: true
+            info:
+              {
+                de: "So konnten sich Reformen ohne sowjetische Panzer durchsetzen.",
+                en: "So reforms could go ahead without Soviet tanks.",
+              }
+          - text:
+              {
+                de: "Die Staaten sollten dem Westen beitreten und die NATO verlassen.",
+                en: "The states were to join the west and leave NATO.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Rede sprach von Wahlfreiheit, nicht von Beitritten.",
+                en: "The speech spoke of freedom of choice, not of joining.",
+              }
+          - text:
+              {
+                de: "Die Sowjetunion würde ihre Atomwaffen sofort abgeben.",
+                en: "The Soviet Union would hand over its nuclear weapons at once.",
+              }
+            correct: false
+            info: { de: "Davon war in dem Satz keine Rede.", en: "The sentence did not mention that." }
+          - text:
+              {
+                de: "Die Staaten des Ostblocks mussten ihre Politik jetzt mehr abstimmen.",
+                en: "The states of the eastern bloc now had to coordinate their policies more.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das Gegenteil war gemeint: mehr eigene Entscheidung.",
+                en: "The opposite was meant: more decisions of their own.",
+              }
+        explanation:
+          {
+            de: "Der Satz zeigt eine Änderung der sowjetischen Politik, die den Umbruch möglich machte.",
+            en: "The sentence shows a change in Soviet policy that made the upheaval possible.",
+          }
+      - type: matching
+        id: laender
+        text:
+          de: "Ordne jedem Land sein Ereignis von 1989 zu."
+          en: "Match each country to its event of 1989."
+        pairs:
+          - left: { de: Polen, en: Poland }
+            right: { de: "Teilweise freie Wahl im Juni", en: "Partly free election in June" }
+          - left: { de: Ungarn, en: Hungary }
+            right: { de: "Grenzöffnung nach Österreich", en: "Border opening to Austria" }
+          - left: { de: Tschechoslowakei, en: Czechoslovakia }
+            right: { de: "Samtene Revolution ohne Gewalt", en: "Velvet Revolution without violence" }
+          - left: { de: Rumänien, en: Romania }
+            right: { de: "Gewaltsamer Sturz der Diktatur", en: "Violent fall of the dictatorship" }
+        explanation:
+          { de: "Der Umbruch verlief in jedem Land anders.", en: "The upheaval went differently in each country." }
+      - type: ordering
+        id: reihenfolge
+        text:
+          de: "Bring die Ereignisse des Umbruchs in die richtige Reihenfolge."
+          en: "Put the events of the upheaval in the right order."
+        items:
+          - {
+              de: "Gorbatschow kündigt Wahlfreiheit vor der UNO an",
+              en: "Gorbachev announces freedom of choice at the UN",
+            }
+          - { de: "In Polen wird teilweise frei gewählt", en: "Poland holds a partly free election" }
+          - {
+              de: "Ungarn öffnet die Grenze zu Österreich für DDR-Bürger",
+              en: "Hungary opens the border to Austria for GDR citizens",
+            }
+          - { de: "In der Tschechoslowakei stürzt die Regierung", en: "In Czechoslovakia the government falls" }
+          - { de: "Die rumänische Diktatur endet mit Gewalt", en: "The Romanian dictatorship ends with violence" }
+        explanation: { de: "Von Dezember 1988 bis Dezember 1989.", en: "From December 1988 to December 1989." }
+      - type: true-false
+        id: panzer
+        text:
+          de: "1989 schickte die Sowjetunion wie 1953 Panzer, um Aufstände in Osteuropa niederzuschlagen."
+          en: "In 1989 the Soviet Union sent tanks, as in 1953, to put down uprisings in Eastern Europe."
+        answer: false
+        explanation:
+          {
+            de: "Gorbatschow hatte Wahlfreiheit angekündigt, und die Sowjetunion griff nicht ein.",
+            en: "Gorbachev had announced freedom of choice, and the Soviet Union did not intervene.",
+          }
+      - type: multiple-choice
+        id: voraussetzungen
+        text:
+          de: "Was machte den Umbruch von 1989 möglich? Wähle alle richtigen."
+          en: "What made the upheaval of 1989 possible? Choose all correct ones."
+        options:
+          - text:
+              {
+                de: "Die Sowjetunion zwang andere Staaten nicht mehr mit Gewalt.",
+                en: "The Soviet Union no longer forced other states by violence.",
+              }
+            correct: true
+            info: { de: "Das war die Voraussetzung von oben.", en: "That was the precondition from above." }
+          - text:
+              { de: "Menschen demonstrierten und forderten Reformen.", en: "People demonstrated and demanded reforms." }
+            correct: true
+            info: { de: "Der Druck von unten war nötig.", en: "Pressure from below was necessary." }
+          - text: { de: "Die NATO marschierte in den Ostblock ein.", en: "NATO marched into the eastern bloc." }
+            correct: false
+            info: { de: "Es gab keinen militärischen Einmarsch.", en: "There was no military invasion." }
+          - text: { de: "Die Wirtschaft des Ostblocks war schwach.", en: "The economy of the eastern bloc was weak." }
+            correct: true
+            info: { de: "Das trieb Gorbatschow zu Reformen.", en: "That drove Gorbachev to reforms." }
+          - text:
+              {
+                de: "Die Staaten des Ostblocks traten freiwillig dem Westen bei.",
+                en: "The states of the eastern bloc joined the west voluntarily.",
+              }
+            correct: false
+            info: { de: "Das geschah erst später und nicht sofort.", en: "That happened later and not at once." }
+        explanation:
+          {
+            de: "Schwäche, Reformen von oben und Protest von unten kamen zusammen.",
+            en: "Weakness, reforms from above and protest from below came together.",
+          }

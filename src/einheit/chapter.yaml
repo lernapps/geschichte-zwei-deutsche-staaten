@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Annäherung und Einheit", en: "Rapprochement and unity" }
+summary:
+  de: Die Cousinen begegnen sich nach dem Mauerfall. Du erfährst, wie 1989 und 1990 zur Einheit führten.
+  en: The cousins meet after the fall of the Wall. You find out how 1989 and 1990 led to unity.
+pages: [das-brauchst-du, entspannung, umbruch-osteuropa, friedliche-revolution, wiedervereinigung]

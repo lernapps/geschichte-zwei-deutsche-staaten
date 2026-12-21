@@ -10,7 +10,7 @@ intro:
   en: |
     From 1949 to 1990 there were two German states: the Federal Republic in the west and the GDR in the east. You get to know them through two **invented** cousins: **Katrin** grows up in the west, **Anke** in the east. Their stories rest on sources, but the two of them did not really exist. Real people appear only with words from sources. A table that grows from chapter to chapter compares the two states. At the end you learn how to question eyewitnesses.
 languages: [de, en]
-chapters: [westen, ddr]
+chapters: [westen, ddr, einheit]
 sources:
   - title: { de: "Chronik der Mauer", en: "Chronicle of the Wall" }
     url: https://www.chronik-der-mauer.de/
