@@ -76,20 +76,20 @@ blocks:
             Man nennt den Aufstieg der 1950er-Jahre das **Wirtschaftswunder**. Die Industrie wuchs jedes Jahr stark, und bald hatten fast alle Arbeit. Ein Wunder war es nicht. Mehrere Dinge kamen zusammen:
 
             - **Neues Geld und Markt:** Seit der Währungsreform 1948 lohnte es sich wieder, Waren herzustellen.
-            - **Hilfe von außen:** Die USA gaben mit dem Marshallplan Kredite und Waren.
+            - **Hilfe von außen:** Die USA gaben mit dem Marshallplan, der im April 1948 begann, Kredite und Waren.
             - **Arbeitskräfte:** Millionen **Vertriebene** und Flüchtlinge aus dem Osten, die nach 1945 im Westen lebten, suchten Arbeit. Ab 1955 warb die Bundesrepublik zusätzlich **„Gastarbeiter“** an, zuerst in Italien, später in Spanien, Griechenland und der Türkei. Ihre Zahl wuchs vor allem in den 1960er-Jahren. „Gast“ hieß: Man dachte, sie gingen wieder. Viele blieben.
             - **Nachholbedarf:** Nach dem Krieg fehlte fast alles, von Wohnungen bis zu Möbeln.
-            - **Flüchtlinge aus der DDR:** Bis 1961 kamen rund 2,7 Millionen Menschen aus der DDR in den Westen.
+            - **Flüchtlinge aus der DDR:** Bis 1961 kamen nach Schätzungen rund 2,7 Millionen Menschen aus der DDR in den Westen.
 
             **Merke:** Nicht jeder profitierte gleich. Gastarbeiter bekamen oft die schwersten Arbeiten.
           en: |
             The rise of the 1950s is called the **economic miracle**. Industry grew strongly every year, and soon almost everyone had work. It was no miracle. Several things came together:
 
             - **New money and the market:** since the currency reform of 1948 it paid off again to make goods.
-            - **Help from outside:** the USA gave loans and goods through the Marshall Plan.
+            - **Help from outside:** the USA gave loans and goods through the Marshall Plan, which began in April 1948.
             - **Workers:** millions of **expellees** and refugees from the east who lived in the west after 1945 were looking for work. From 1955 the Federal Republic also recruited **"guest workers"**, first in Italy, later in Spain, Greece and Turkey. Their numbers grew above all in the 1960s. "Guest" meant: people thought they would go home again. Many stayed.
             - **Catching up:** after the war almost everything was missing, from homes to furniture.
-            - **Refugees from the GDR:** until 1961 about 2.7 million people came from the GDR to the west.
+            - **Refugees from the GDR:** until 1961 an estimated 2.7 million people came from the GDR to the west.
 
             **Note:** not everyone gained equally. Guest workers were often given the hardest jobs.
       - type: definition
@@ -184,24 +184,20 @@ blocks:
       - type: ordering
         id: weg-zum-wunder
         text:
-          de: "Bring die Schritte in die Reihenfolge, in der sie zum Wirtschaftswunder führten."
-          en: "Put the steps in the order in which they led to the economic miracle."
+          de: "Bring die Ereignisse in die richtige Reihenfolge."
+          en: "Put the events in the right order."
         items:
+          - { de: "Der Marshallplan der USA beginnt", en: "The US Marshall Plan begins" }
           - { de: "Neues Geld in den Westzonen", en: "New money in the western zones" }
-          - { de: "Waren kommen wieder in die Läden", en: "Goods come back into the shops" }
-          - { de: "Die Industrie wächst und braucht Arbeitskräfte", en: "Industry grows and needs workers" }
+          - { de: "Die Bundesrepublik wird gegründet", en: "The Federal Republic is founded" }
           - {
-              de: "Die Bundesrepublik wirbt Arbeitskräfte im Ausland an",
-              en: "The Federal Republic recruits workers abroad",
-            }
-          - {
-              de: "Fernseher und Kühlschrank werden für viele bezahlbar",
-              en: "Televisions and fridges become affordable for many",
+              de: "Die Bundesrepublik wirbt Arbeitskräfte in Italien an",
+              en: "The Federal Republic recruits workers in Italy",
             }
         explanation:
           {
-            de: "Die Währungsreform 1948 stand am Anfang; die Anwerbung begann 1955; der Massenkonsum kam in den späten 1950er-Jahren.",
-            en: "The currency reform of 1948 came first; recruitment began in 1955; mass consumption arrived in the late 1950s.",
+            de: "Der Marshallplan begann im April 1948, die Währungsreform folgte im Juni 1948, die Bundesrepublik entstand 1949, die Anwerbung in Italien begann 1955.",
+            en: "The Marshall Plan began in April 1948, the currency reform followed in June 1948, the Federal Republic arose in 1949, recruitment in Italy began in 1955.",
           }
       - type: matching
         id: gruppen

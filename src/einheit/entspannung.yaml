@@ -257,6 +257,11 @@ blocks:
                 de: "Erklärung über Grenzen und Menschenrechte in Europa",
                 en: "Declaration on borders and human rights in Europe",
               }
+        distractors:
+          - {
+              de: "Wirtschaftshilfe der USA für das zerstörte Europa",
+              en: "Economic aid from the USA for destroyed Europe",
+            }
         explanation:
           {
             de: "Alle vier Schritte senkten Spannungen, jeder auf einem anderen Gebiet.",

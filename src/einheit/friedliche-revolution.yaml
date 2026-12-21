@@ -171,7 +171,7 @@ blocks:
       - type: text
         text:
           de: |
-            Im Spätsommer und Herbst 1989 verließen Zehntausende die DDR über Ungarn und über die Botschaften in Prag und Warschau. Wer blieb, forderte Reformen. In Leipzig trafen sich Menschen montags nach den Friedensgebeten in der Nikolaikirche zu **Montagsdemonstrationen**. Am 9. Oktober gingen nach Schätzungen etwa 70 000 durch die Stadt. Der Aufruf der Sechs bat um Besonnenheit. Die Sicherheitskräfte griffen nicht ein. Das war der Durchbruch der **Friedlichen Revolution**. Im Oktober trat Erich Honecker, der Staats- und Parteichef, zurück. Am 4. November demonstrierten nach Schätzungen mehrere Hunderttausend in Ost-Berlin.
+            Im Spätsommer und Herbst 1989 verließen Zehntausende die DDR über Ungarn und über die Botschaften in Prag und Warschau. Wer blieb, forderte Reformen. In Leipzig trafen sich Menschen montags nach den Friedensgebeten in der Nikolaikirche zu **Montagsdemonstrationen**. Am 9. Oktober gingen nach Schätzungen etwa 70 000 durch die Stadt (die Angaben reichen bis etwa 100 000). Der Aufruf der Sechs bat um Besonnenheit. Die Sicherheitskräfte griffen nicht ein. Das war der Durchbruch der **Friedlichen Revolution**. Im Oktober trat Erich Honecker, der Staats- und Parteichef, zurück. Am 4. November demonstrierten nach Schätzungen mehrere Hunderttausend in Ost-Berlin.
 
             Am Abend des 9. November gab Günter Schabowski auf einer Pressekonferenz eine neue Reiseregelung bekannt. Auf die Frage, ab wann sie gelte, antwortete er unsicher: „sofort, unverzüglich“. Tausende gingen zu den Grenzübergängen. Schließlich öffneten die Grenzsoldaten die Schlagbäume. Die Mauer war gefallen.
 
@@ -179,7 +179,7 @@ blocks:
 
             **Merke:** Historiker deuten Schabowskis Satz als Versehen: Die Regel sollte erst am nächsten Tag gelten.
           en: |
-            In late summer and autumn of 1989 tens of thousands left the GDR via Hungary and via the embassies in Prague and Warsaw. Those who stayed demanded reforms. In Leipzig people met on Mondays after the peace prayers in the Nikolai church for **Monday demonstrations**. On 9 October an estimated 70,000 walked through the city. The appeal of the Six asked for calm. The security forces did not intervene. That was the breakthrough of the **Peaceful Revolution**. In October Erich Honecker, the head of state and party, resigned. On 4 November an estimated several hundred thousand demonstrated in East Berlin.
+            In late summer and autumn of 1989 tens of thousands left the GDR via Hungary and via the embassies in Prague and Warsaw. Those who stayed demanded reforms. In Leipzig people met on Mondays after the peace prayers in the Nikolai church for **Monday demonstrations**. On 9 October an estimated 70,000 walked through the city (estimates go up to about 100,000). The appeal of the Six asked for calm. The security forces did not intervene. That was the breakthrough of the **Peaceful Revolution**. In October Erich Honecker, the head of state and party, resigned. On 4 November an estimated several hundred thousand demonstrated in East Berlin.
 
             On the evening of 9 November Günter Schabowski announced a new travel rule at a press conference. Asked from when it applied, he answered uncertainly: "immediately, without delay". Thousands went to the border crossings. In the end the border guards opened the barriers. The Wall had fallen.
 
@@ -203,8 +203,8 @@ blocks:
         items:
           - { de: "DDR-Bürger fliehen über Ungarn in den Westen", en: "GDR citizens flee west via Hungary" }
           - {
-              de: "Tausende Menschen ziehen friedlich durch Leipzig",
-              en: "Thousands of people march peacefully through Leipzig",
+              de: "Zehntausende Menschen ziehen friedlich durch Leipzig",
+              en: "Tens of thousands of people march peacefully through Leipzig",
             }
           - {
               de: "Honecker tritt als Staats- und Parteichef zurück",

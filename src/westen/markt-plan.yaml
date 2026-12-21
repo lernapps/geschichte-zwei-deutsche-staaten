@@ -294,27 +294,52 @@ blocks:
             de: "In der DDR entschied der Staat vorher über Mengen und viele Preise.",
             en: "In the GDR the state decided beforehand on quantities and many prices.",
           }
-      - type: ordering
+      - type: single-choice
         id: weg-des-plans
         text:
-          de: "Bring die Schritte der Planwirtschaft in die Reihenfolge, in der sie ablaufen."
-          en: "Put the steps of the planned economy in the order in which they happen."
-        items:
-          - {
-              de: "Die Plankommission legt Mengen und Preise fest",
-              en: "The planning commission fixes quantities and prices",
-            }
-          - {
-              de: "Die volkseigenen Betriebe erhalten ihre Vorgaben",
-              en: "The people-owned firms receive their targets",
-            }
-          - { de: "Die Betriebe stellen die geplanten Waren her", en: "The firms make the planned goods" }
-          - { de: "Die Waren kommen in die Läden", en: "The goods come into the shops" }
-          - { de: "Waren, die nicht im Plan standen, fehlen", en: "Goods that were not in the plan are missing" }
+          de: "Ein Betrieb der DDR stellt mehr Fernseher her, als der Plan vorsieht. Die Kundschaft sucht aber Kühlschränke. Was folgt am wahrscheinlichsten?"
+          en: "A GDR firm makes more televisions than the plan provides for. But customers are looking for fridges. What is most likely to follow?"
+        options:
+          - text:
+              {
+                de: "Fernseher bleiben liegen, und Kühlschränke fehlen weiter.",
+                en: "Televisions stay unsold, and fridges stay in short supply.",
+              }
+            correct: true
+            info:
+              {
+                de: "Der Plan reagiert nicht von selbst auf die Nachfrage.",
+                en: "The plan does not react to demand by itself.",
+              }
+          - text:
+              {
+                de: "Der Staat ändert den Plan sofort, und die Läden füllen sich mit Kühlschränken.",
+                en: "The state changes the plan at once, and the shops fill with fridges.",
+              }
+            correct: false
+            info:
+              {
+                de: "Pläne wurden nur langsam und von oben geändert.",
+                en: "Plans were changed only slowly and from above.",
+              }
+          - text:
+              {
+                de: "Der Betrieb darf die Fernseher billiger anbieten, bis sie verkauft sind.",
+                en: "The firm may offer the televisions cheaper until they are sold.",
+              }
+            correct: false
+            info: { de: "Viele Preise legte der Staat fest.", en: "The state fixed many prices." }
+          - text:
+              {
+                de: "Kühlschränke werden aus dem Westen eingeführt und billig verteilt.",
+                en: "Fridges are imported from the west and distributed cheaply.",
+              }
+            correct: false
+            info: { de: "Dafür fehlte der DDR das Geld.", en: "The GDR lacked the money for that." }
         explanation:
           {
-            de: "Der Plan stand am Anfang. Was nicht eingeplant war, fehlte am Ende.",
-            en: "The plan came first. What was not planned for was missing at the end.",
+            de: "Ein starrer Plan kann Angebot und Nachfrage nicht gut abgleichen.",
+            en: "A rigid plan cannot match supply and demand well.",
           }
       - type: matching
         id: begriffe-zuordnen

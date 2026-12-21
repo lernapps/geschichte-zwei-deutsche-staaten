@@ -90,6 +90,11 @@ blocks:
           - left: { de: Antifaschismus der DDR, en: Anti-fascism of the GDR }
             right:
               { de: "Staatslehre, die Schuld beim Westen sah", en: "State doctrine that saw the guilt in the west" }
+        distractors:
+          - {
+              de: "Ein Gesetz, das alle Täter ohne Prozess freiließ",
+              en: "A law that released all perpetrators without trial",
+            }
         explanation:
           {
             de: "Drei Vorgänge gehören zum Westen, einer zur Staatslehre des Ostens.",

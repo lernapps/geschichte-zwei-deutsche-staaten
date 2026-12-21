@@ -254,6 +254,11 @@ blocks:
             right: { de: "Mensch, der heimlich über andere berichtete", en: "Person who secretly reported on others" }
           - left: { de: Einheitsliste, en: Single list }
             right: { de: "Wahlzettel mit vorher verteilten Sitzen", en: "Ballot with seats distributed beforehand" }
+        distractors:
+          - {
+              de: "Eine Partei, die in der DDR frei neben der SED gegründet werden konnte",
+              en: "A party that could be freely founded in the GDR alongside the SED",
+            }
         explanation:
           {
             de: "Die vier Begriffe beschreiben zusammen, wie die Macht gesichert wurde.",

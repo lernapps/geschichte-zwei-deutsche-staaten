@@ -271,15 +271,15 @@ blocks:
       - type: text
         text:
           de: |
-            Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR, die meisten über das offene Berlin. Es fehlten Fachkräfte und Arbeitskräfte. Die SED sah ihre Macht in Gefahr. In der Nacht zum 13. August 1961 sperrte die DDR die Grenze um West-Berlin ab, zuerst mit Stacheldraht, dann mit einer Mauer. Die Sowjetunion und der Warschauer Pakt hatten zugestimmt.
+            Zwischen 1949 und 1961 verließen nach Schätzungen der Forschung rund 2,7 Millionen Menschen die DDR (je nach Zählung etwa 2,6 bis 2,8 Millionen), die meisten über das offene Berlin. Es fehlten Fachkräfte und Arbeitskräfte. Die SED sah ihre Macht in Gefahr. In der Nacht zum 13. August 1961 sperrte die DDR die Grenze um West-Berlin ab, zuerst mit Stacheldraht, dann mit einer Mauer. Die Sowjetunion und der Warschauer Pakt hatten zugestimmt.
 
-            **Ostsicht:** Die SED nannte die Mauer „Schutzwall“. Sie behauptete, sie schütze die DDR vor dem Westen. **Westsicht:** Im Westen sprach man von der „Mauer“, die ein Volk einsperrte. Die Menschen im Osten bezahlten mit dem Verlust von Reisefreiheit und Kontakt zu Verwandten. Wer fliehen wollte, riskierte sein Leben: Nach Forschung der Stiftung Berliner Mauer starben mindestens 140 Menschen im Zusammenhang mit dem Grenzregime an der Berliner Mauer, die meisten beim Fluchtversuch.
+            **Ostsicht:** Die SED nannte die Mauer „Schutzwall“. Sie behauptete, sie schütze die DDR vor dem Westen. **Westsicht:** Im Westen sprach man von der „Mauer“, die ein Volk einsperrte. Die Menschen im Osten bezahlten mit dem Verlust von Reisefreiheit und Kontakt zu Verwandten. Wer fliehen wollte, riskierte sein Leben: Nach dem Forschungsstand der Stiftung Berliner Mauer (die Zahl wird fortgeschrieben) starben mindestens 140 Menschen im Zusammenhang mit dem Grenzregime an der Berliner Mauer, die meisten beim Fluchtversuch.
 
             **Merke:** Eine Regierung kann öffentlich etwas anderes sagen als das, was sie plant. Das Zitat vom 15. Juni und der Beschluss vom 12. August sind dafür das Beispiel.
           en: |
-            Between 1949 and 1961 about 2.7 million people left the GDR, most of them through open Berlin. Skilled and other workers were missing. The SED saw its power in danger. In the night of 12 to 13 August 1961 the GDR sealed the border around West Berlin, first with barbed wire, then with a wall. The Soviet Union and the Warsaw Pact had agreed.
+            Between 1949 and 1961 an estimated 2.7 million people left the GDR according to research (depending on the count about 2.6 to 2.8 million), most of them through open Berlin. Skilled and other workers were missing. The SED saw its power in danger. In the night of 12 to 13 August 1961 the GDR sealed the border around West Berlin, first with barbed wire, then with a wall. The Soviet Union and the Warsaw Pact had agreed.
 
-            **Eastern view:** The SED called the Wall a "protective wall". It claimed it protected the GDR from the west. **Western view:** In the west people spoke of "the Wall" that locked up a people. People in the east paid with the loss of freedom to travel and contact with relatives. Whoever wanted to flee risked their life: according to the Berlin Wall Foundation at least 140 people died in connection with the border regime at the Berlin Wall, most of them trying to flee.
+            **Eastern view:** The SED called the Wall a "protective wall". It claimed it protected the GDR from the west. **Western view:** In the west people spoke of "the Wall" that locked up a people. People in the east paid with the loss of freedom to travel and contact with relatives. Whoever wanted to flee risked their life: according to the research of the Berlin Wall Foundation (the figure is updated as research goes on) at least 140 people died in connection with the border regime at the Berlin Wall, most of them trying to flee.
 
             **Note:** A government can say in public something other than what it plans. The quotation of 15 June and the decision of 12 August are the example.
       - type: definition
@@ -358,7 +358,11 @@ blocks:
                 en: "Many people left the GDR through open Berlin.",
               }
             correct: true
-            info: { de: "Rund 2,7 Millionen zwischen 1949 und 1961.", en: "About 2.7 million between 1949 and 1961." }
+            info:
+              {
+                de: "Rund 2,7 Millionen zwischen 1949 und 1961 (Schätzung).",
+                en: "About 2.7 million between 1949 and 1961 (estimate).",
+              }
           - text:
               {
                 de: "Der DDR fehlten Fachkräfte, die in den Westen gingen.",
@@ -403,7 +407,7 @@ blocks:
       - type: number
         id: fluechtlinge-pro-jahr
         text:
-          de: "Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR, in zwölf Jahren. Rechne grob: Wie viele waren es im Durchschnitt pro Jahr?"
+          de: "Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR (eine Schätzung), in etwa zwölf Jahren. Rechne grob: Wie viele waren es im Durchschnitt pro Jahr?"
           en: "Between 1949 and 1961 about 2.7 million people left the GDR, over twelve years. Estimate roughly: how many was that per year on average?"
         answer: 225000
         tolerance: 25000
