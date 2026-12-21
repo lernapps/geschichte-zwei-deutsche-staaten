@@ -4,3 +4,16 @@ summary:
   de: Anke wächst im Osten auf. Du liest Quellen der SED und von Zeitzeugen und erfährst, wie die Mauer entstand.
   en: Anke grows up in the east. You read sources from the SED and from eyewitnesses and find out how the Wall came about.
 pages: [das-brauchst-du, sed-diktatur, aufstand-17-juni, mauerbau, alltag-ddr]
+
+selfAssessment:
+  pages:
+    - exercises:
+        - /ddr/sed-diktatur/#begriffe
+        - /ddr/sed-diktatur/#aufbau
+        - /ddr/aufstand-17-juni/#ablauf
+        - /ddr/aufstand-17-juni/#sichten-17-juni
+    - exercises:
+        - /ddr/mauerbau/#gruende
+        - /ddr/mauerbau/#ablauf
+        - /ddr/alltag-ddr/#einrichtungen
+        - /ddr/alltag-ddr/#lebensweg
