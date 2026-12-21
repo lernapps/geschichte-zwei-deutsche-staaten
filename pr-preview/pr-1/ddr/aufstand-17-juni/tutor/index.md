@@ -79,7 +79,7 @@ Quellenkärtchen zum Zeitzeugenbericht:
 
 Die DDR-Regierung verlangte 1953 von den Arbeitern, die **Arbeitsnormen** um zehn Prozent zu erhöhen. Eine Norm sagt, wie viel Arbeit für einen Lohn zu leisten ist. Am 16. Juni zogen Bauarbeiter durch Ost-Berlin zum Regierungsgebäude. Am 17. Juni wurde daraus ein **Aufstand** in vielen Orten der DDR. Die Forderungen gingen weiter: Die Menschen riefen nach Rücktritt der Regierung und freien Wahlen.
 
-Sowjetische Truppen und Panzer beendeten den Aufstand in Berlin noch am 17. Juni. In anderen Orten dauerten Proteste noch einige Tage. Die Forschung nennt mindestens 55 belegte Todesopfer, weitere Fälle sind ungeklärt. Viele wurden verhaftet.
+Sowjetische Truppen und Panzer beendeten den Aufstand in Berlin noch am 17. Juni. In anderen Orten dauerten Proteste noch einige Tage. Die Forschung (zum Beispiel das Projekt 17juni53.de) nennt mindestens 55 belegte Todesopfer, weitere Fälle sind ungeklärt. Viele wurden verhaftet.
 
 **Ostsicht:** Die SED deutete den Aufstand als einen vom Westen gesteuerten faschistischen Putschversuch.
 

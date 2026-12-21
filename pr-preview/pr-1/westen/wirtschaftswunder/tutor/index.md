@@ -65,10 +65,10 @@ Quellenkärtchen zum Schulwandbild:
 Man nennt den Aufstieg der 1950er-Jahre das **Wirtschaftswunder**. Die Industrie wuchs jedes Jahr stark, und bald hatten fast alle Arbeit. Ein Wunder war es nicht. Mehrere Dinge kamen zusammen:
 
 - **Neues Geld und Markt:** Seit der Währungsreform 1948 lohnte es sich wieder, Waren herzustellen.
-- **Hilfe von außen:** Die USA gaben mit dem Marshallplan Kredite und Waren.
+- **Hilfe von außen:** Die USA gaben mit dem Marshallplan, der im April 1948 begann, Kredite und Waren.
 - **Arbeitskräfte:** Millionen **Vertriebene** und Flüchtlinge aus dem Osten, die nach 1945 im Westen lebten, suchten Arbeit. Ab 1955 warb die Bundesrepublik zusätzlich **„Gastarbeiter“** an, zuerst in Italien, später in Spanien, Griechenland und der Türkei. Ihre Zahl wuchs vor allem in den 1960er-Jahren. „Gast“ hieß: Man dachte, sie gingen wieder. Viele blieben.
 - **Nachholbedarf:** Nach dem Krieg fehlte fast alles, von Wohnungen bis zu Möbeln.
-- **Flüchtlinge aus der DDR:** Bis 1961 kamen rund 2,7 Millionen Menschen aus der DDR in den Westen.
+- **Flüchtlinge aus der DDR:** Bis 1961 kamen nach Schätzungen rund 2,7 Millionen Menschen aus der DDR in den Westen.
 
 **Merke:** Nicht jeder profitierte gleich. Gastarbeiter bekamen oft die schwersten Arbeiten.
 
@@ -109,10 +109,10 @@ Vergleichstabelle Ost – West: Wirtschaft (erweitert):
 
 ### Aufgabe weg-zum-wunder
 
-- Aufgabe: Bring die Schritte in die Reihenfolge, in der sie zum Wirtschaftswunder führten.
+- Aufgabe: Bring die Ereignisse in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Neues Geld in den Westzonen, 2. Waren kommen wieder in die Läden, 3. Die Industrie wächst und braucht Arbeitskräfte, 4. Die Bundesrepublik wirbt Arbeitskräfte im Ausland an, 5. Fernseher und Kühlschrank werden für viele bezahlbar
-- Erklärung: Die Währungsreform 1948 stand am Anfang; die Anwerbung begann 1955; der Massenkonsum kam in den späten 1950er-Jahren.
+- Lösung: 1. Der Marshallplan der USA beginnt, 2. Neues Geld in den Westzonen, 3. Die Bundesrepublik wird gegründet, 4. Die Bundesrepublik wirbt Arbeitskräfte in Italien an
+- Erklärung: Der Marshallplan begann im April 1948, die Währungsreform folgte im Juni 1948, die Bundesrepublik entstand 1949, die Anwerbung in Italien begann 1955.
 - Link: [../?via=tutor#weg-zum-wunder](../?via=tutor#weg-zum-wunder)
 
 ### Aufgabe gruppen

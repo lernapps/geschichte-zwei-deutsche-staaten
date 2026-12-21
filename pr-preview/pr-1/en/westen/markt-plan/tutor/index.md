@@ -103,6 +103,8 @@ Comparison table east – west: economy:
 
 - Exercise `weg-des-plans` (below)
 
+- Exercise `wirtschaft-ost-west` (below)
+
 - Exercise `begriffe-zuordnen` (below)
 
 - Exercise `urteil` (below)
@@ -136,11 +138,24 @@ Comparison table east – west: economy:
 
 ### Exercise weg-des-plans
 
-- Task: Put the steps of the planned economy in the order in which they happen.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The planning commission fixes quantities and prices, 2. The people-owned firms receive their targets, 3. The firms make the planned goods, 4. The goods come into the shops, 5. Goods that were not in the plan are missing
-- Explanation: The plan came first. What was not planned for was missing at the end.
+- Task: A GDR firm makes more televisions than the plan provides for. But customers are looking for fridges. What is most likely to follow?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Televisions stay unsold, and fridges stay in short supply. – The plan does not react to demand by itself.
+  - ✗ The state changes the plan at once, and the shops fill with fridges. – Plans were changed only slowly and from above.
+  - ✗ The firm may offer the televisions cheaper until they are sold. – The state fixed many prices.
+  - ✗ Fridges are imported from the west and distributed cheaply. – The GDR lacked the money for that.
+- Solution: Televisions stay unsold, and fridges stay in short supply.
+- Explanation: A rigid plan cannot match supply and demand well.
 - Link: [../?via=tutor#weg-des-plans](../?via=tutor#weg-des-plans)
+
+### Exercise wirtschaft-ost-west
+
+- Task: Put the events of economic history in the right order.
+- Answer format: put the items in the right order (the app shows them shuffled)
+- Solution: 1. The currency reform in the western zones, 2. The founding of the GDR, 3. The GDR's Seven-Year Plan begins
+- Explanation: Currency reform in June 1948, GDR in October 1949, Seven-Year Plan in 1959.
+- Link: [../?via=tutor#wirtschaft-ost-west](../?via=tutor#wirtschaft-ost-west)
 
 ### Exercise begriffe-zuordnen
 

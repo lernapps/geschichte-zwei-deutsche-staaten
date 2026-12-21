@@ -88,7 +88,7 @@ Quellenkärtchen zu Schabowskis Antwort (SED-Quelle):
 
 ### Von Leipzig bis zum 9. November
 
-Im Spätsommer und Herbst 1989 verließen Zehntausende die DDR über Ungarn und über die Botschaften in Prag und Warschau. Wer blieb, forderte Reformen. In Leipzig trafen sich Menschen montags nach den Friedensgebeten in der Nikolaikirche zu **Montagsdemonstrationen**. Am 9. Oktober gingen nach Schätzungen etwa 70 000 durch die Stadt. Der Aufruf der Sechs bat um Besonnenheit. Die Sicherheitskräfte griffen nicht ein. Das war der Durchbruch der **Friedlichen Revolution**. Im Oktober trat Erich Honecker, der Staats- und Parteichef, zurück. Am 4. November demonstrierten nach Schätzungen mehrere Hunderttausend in Ost-Berlin.
+Im Spätsommer und Herbst 1989 verließen Zehntausende die DDR über Ungarn und über die Botschaften in Prag und Warschau. Wer blieb, forderte Reformen. In Leipzig trafen sich Menschen montags nach den Friedensgebeten in der Nikolaikirche zu **Montagsdemonstrationen**. Am 9. Oktober gingen nach Schätzungen etwa 70 000 durch die Stadt (die Angaben reichen bis etwa 100 000). Der Aufruf der Sechs bat um Besonnenheit. Die Sicherheitskräfte griffen nicht ein. Das war der Durchbruch der **Friedlichen Revolution**. Im Oktober trat Erich Honecker, der Staats- und Parteichef, zurück. Am 4. November demonstrierten nach Schätzungen mehrere Hunderttausend in Ost-Berlin.
 
 Am Abend des 9. November gab Günter Schabowski auf einer Pressekonferenz eine neue Reiseregelung bekannt. Auf die Frage, ab wann sie gelte, antwortete er unsicher: „sofort, unverzüglich“. Tausende gingen zu den Grenzübergängen. Schließlich öffneten die Grenzsoldaten die Schlagbäume. Die Mauer war gefallen.
 
@@ -114,7 +114,7 @@ Am Abend des 9. November gab Günter Schabowski auf einer Pressekonferenz eine n
 
 - Aufgabe: Bring die Ereignisse des Herbstes 1989 in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. DDR-Bürger fliehen über Ungarn in den Westen, 2. Tausende Menschen ziehen friedlich durch Leipzig, 3. Honecker tritt als Staats- und Parteichef zurück, 4. Sehr viele Menschen demonstrieren in Ost-Berlin, 5. Schabowski gibt die neue Reiseregelung bekannt
+- Lösung: 1. DDR-Bürger fliehen über Ungarn in den Westen, 2. Zehntausende Menschen ziehen friedlich durch Leipzig, 3. Honecker tritt als Staats- und Parteichef zurück, 4. Sehr viele Menschen demonstrieren in Ost-Berlin, 5. Schabowski gibt die neue Reiseregelung bekannt
 - Erklärung: Von September über den 9. Oktober und den 4. November zum 9. November.
 - Link: [../?via=tutor#ablauf](../?via=tutor#ablauf)
 

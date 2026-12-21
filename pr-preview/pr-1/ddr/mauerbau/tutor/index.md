@@ -103,9 +103,9 @@ Quellenkärtchen zu Brandts Rückblick (Westsicht):
 
 ### Warum die Mauer, und was dann?
 
-Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR, die meisten über das offene Berlin. Es fehlten Fachkräfte und Arbeitskräfte. Die SED sah ihre Macht in Gefahr. In der Nacht zum 13. August 1961 sperrte die DDR die Grenze um West-Berlin ab, zuerst mit Stacheldraht, dann mit einer Mauer. Die Sowjetunion und der Warschauer Pakt hatten zugestimmt.
+Zwischen 1949 und 1961 verließen nach Schätzungen der Forschung rund 2,7 Millionen Menschen die DDR (je nach Zählung etwa 2,6 bis 2,8 Millionen), die meisten über das offene Berlin. Es fehlten Fachkräfte und Arbeitskräfte. Die SED sah ihre Macht in Gefahr. In der Nacht zum 13. August 1961 sperrte die DDR die Grenze um West-Berlin ab, zuerst mit Stacheldraht, dann mit einer Mauer. Die Sowjetunion und der Warschauer Pakt hatten zugestimmt.
 
-**Ostsicht:** Die SED nannte die Mauer „Schutzwall“. Sie behauptete, sie schütze die DDR vor dem Westen. **Westsicht:** Im Westen sprach man von der „Mauer“, die ein Volk einsperrte. Die Menschen im Osten bezahlten mit dem Verlust von Reisefreiheit und Kontakt zu Verwandten. Wer fliehen wollte, riskierte sein Leben: Nach Forschung der Stiftung Berliner Mauer starben mindestens 140 Menschen im Zusammenhang mit dem Grenzregime an der Berliner Mauer, die meisten beim Fluchtversuch.
+**Ostsicht:** Die SED nannte die Mauer „Schutzwall“. Sie behauptete, sie schütze die DDR vor dem Westen. **Westsicht:** Im Westen sprach man von der „Mauer“, die ein Volk einsperrte. Die Menschen im Osten bezahlten mit dem Verlust von Reisefreiheit und Kontakt zu Verwandten. Wer fliehen wollte, riskierte sein Leben: Nach dem Forschungsstand der Stiftung Berliner Mauer (die Zahl wird fortgeschrieben) starben mindestens 140 Menschen im Zusammenhang mit dem Grenzregime an der Berliner Mauer, die meisten beim Fluchtversuch.
 
 **Merke:** Eine Regierung kann öffentlich etwas anderes sagen als das, was sie plant. Das Zitat vom 15. Juni und der Beschluss vom 12. August sind dafür das Beispiel.
 
@@ -141,7 +141,7 @@ Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR, die meist
 - Aufgabe: Welche Gründe führten zum Mauerbau 1961? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele Menschen verließen die DDR über das offene Berlin. – Rund 2,7 Millionen zwischen 1949 und 1961.
+  - ✓ Viele Menschen verließen die DDR über das offene Berlin. – Rund 2,7 Millionen zwischen 1949 und 1961 (Schätzung).
   - ✓ Der DDR fehlten Fachkräfte, die in den Westen gingen. – Das schwächte die Wirtschaft.
   - ✗ Der Westen zahlte Menschen Geld, damit sie die DDR verließen. – Das behauptete die SED, belegt ist es nicht.
   - ✓ Die SED wollte ihre Macht sichern. – Ohne Abwanderung blieb die Partei an der Macht.
@@ -152,7 +152,7 @@ Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR, die meist
 
 ### Aufgabe fluechtlinge-pro-jahr
 
-- Aufgabe: Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR, in zwölf Jahren. Rechne grob: Wie viele waren es im Durchschnitt pro Jahr?
+- Aufgabe: Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR (eine Schätzung), in etwa zwölf Jahren. Rechne grob: Wie viele waren es im Durchschnitt pro Jahr?
 - Antwortformat: eine Zahl eintippen (Menschen)
 - Lösung: 225 000 Menschen (erlaubte Abweichung: 25 000 Menschen)
 - Erklärung: 2,7 Millionen geteilt durch 12 Jahre sind etwa 225 000 Menschen im Jahr.

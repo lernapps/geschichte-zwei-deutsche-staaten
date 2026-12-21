@@ -79,7 +79,7 @@ Source card for the eyewitness account:
 
 In 1953 the GDR government demanded that workers raise their **work norms** by ten per cent. A norm says how much work must be done for a wage. On 16 June building workers marched through East Berlin to the government building. On 17 June this became an **uprising** in many places in the GDR. The demands went further: people called for the government to resign and for free elections.
 
-Soviet troops and tanks ended the uprising in Berlin on 17 June itself. In other places protests lasted a few more days. Research names at least 55 documented deaths, further cases are unclear. Many were arrested.
+Soviet troops and tanks ended the uprising in Berlin on 17 June itself. In other places protests lasted a few more days. Research (for example the project 17juni53.de) names at least 55 documented deaths, further cases are unclear. Many were arrested.
 
 **Eastern view:** The SED interpreted the uprising as a fascist coup attempt steered by the west.
 

@@ -88,7 +88,7 @@ Source card for Schabowski's answer (SED source):
 
 ### From Leipzig to 9 November
 
-In late summer and autumn of 1989 tens of thousands left the GDR via Hungary and via the embassies in Prague and Warsaw. Those who stayed demanded reforms. In Leipzig people met on Mondays after the peace prayers in the Nikolai church for **Monday demonstrations**. On 9 October an estimated 70,000 walked through the city. The appeal of the Six asked for calm. The security forces did not intervene. That was the breakthrough of the **Peaceful Revolution**. In October Erich Honecker, the head of state and party, resigned. On 4 November an estimated several hundred thousand demonstrated in East Berlin.
+In late summer and autumn of 1989 tens of thousands left the GDR via Hungary and via the embassies in Prague and Warsaw. Those who stayed demanded reforms. In Leipzig people met on Mondays after the peace prayers in the Nikolai church for **Monday demonstrations**. On 9 October an estimated 70,000 walked through the city (estimates go up to about 100,000). The appeal of the Six asked for calm. The security forces did not intervene. That was the breakthrough of the **Peaceful Revolution**. In October Erich Honecker, the head of state and party, resigned. On 4 November an estimated several hundred thousand demonstrated in East Berlin.
 
 On the evening of 9 November Günter Schabowski announced a new travel rule at a press conference. Asked from when it applied, he answered uncertainly: "immediately, without delay". Thousands went to the border crossings. In the end the border guards opened the barriers. The Wall had fallen.
 
@@ -114,7 +114,7 @@ On the evening of 9 November Günter Schabowski announced a new travel rule at a
 
 - Task: Put the events of autumn 1989 in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. GDR citizens flee west via Hungary, 2. Thousands of people march peacefully through Leipzig, 3. Honecker resigns as head of state and party, 4. Very many people demonstrate in East Berlin, 5. Schabowski announces the new travel rule
+- Solution: 1. GDR citizens flee west via Hungary, 2. Tens of thousands of people march peacefully through Leipzig, 3. Honecker resigns as head of state and party, 4. Very many people demonstrate in East Berlin, 5. Schabowski announces the new travel rule
 - Explanation: From September via 9 October and 4 November to 9 November.
 - Link: [../?via=tutor#ablauf](../?via=tutor#ablauf)
 

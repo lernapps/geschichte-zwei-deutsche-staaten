@@ -103,9 +103,9 @@ Source card for Brandt's look back (western view):
 
 ### Why the Wall, and then what?
 
-Between 1949 and 1961 about 2.7 million people left the GDR, most of them through open Berlin. Skilled and other workers were missing. The SED saw its power in danger. In the night of 12 to 13 August 1961 the GDR sealed the border around West Berlin, first with barbed wire, then with a wall. The Soviet Union and the Warsaw Pact had agreed.
+Between 1949 and 1961 an estimated 2.7 million people left the GDR according to research (depending on the count about 2.6 to 2.8 million), most of them through open Berlin. Skilled and other workers were missing. The SED saw its power in danger. In the night of 12 to 13 August 1961 the GDR sealed the border around West Berlin, first with barbed wire, then with a wall. The Soviet Union and the Warsaw Pact had agreed.
 
-**Eastern view:** The SED called the Wall a "protective wall". It claimed it protected the GDR from the west. **Western view:** In the west people spoke of "the Wall" that locked up a people. People in the east paid with the loss of freedom to travel and contact with relatives. Whoever wanted to flee risked their life: according to the Berlin Wall Foundation at least 140 people died in connection with the border regime at the Berlin Wall, most of them trying to flee.
+**Eastern view:** The SED called the Wall a "protective wall". It claimed it protected the GDR from the west. **Western view:** In the west people spoke of "the Wall" that locked up a people. People in the east paid with the loss of freedom to travel and contact with relatives. Whoever wanted to flee risked their life: according to the research of the Berlin Wall Foundation (the figure is updated as research goes on) at least 140 people died in connection with the border regime at the Berlin Wall, most of them trying to flee.
 
 **Note:** A government can say in public something other than what it plans. The quotation of 15 June and the decision of 12 August are the example.
 
@@ -141,7 +141,7 @@ Between 1949 and 1961 about 2.7 million people left the GDR, most of them throug
 - Task: Which reasons led to the building of the Wall in 1961? Choose all correct ones.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many people left the GDR through open Berlin. – About 2.7 million between 1949 and 1961.
+  - ✓ Many people left the GDR through open Berlin. – About 2.7 million between 1949 and 1961 (estimate).
   - ✓ The GDR lacked skilled workers who went west. – That weakened the economy.
   - ✗ The west paid people money to leave the GDR. – That is what the SED claimed, it is not documented.
   - ✓ The SED wanted to secure its power. – Without emigration the party stayed in power.

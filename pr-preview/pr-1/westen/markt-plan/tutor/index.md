@@ -103,6 +103,8 @@ Vergleichstabelle Ost – West: Wirtschaft:
 
 - Aufgabe `weg-des-plans` (unten)
 
+- Aufgabe `wirtschaft-ost-west` (unten)
+
 - Aufgabe `begriffe-zuordnen` (unten)
 
 - Aufgabe `urteil` (unten)
@@ -136,11 +138,24 @@ Vergleichstabelle Ost – West: Wirtschaft:
 
 ### Aufgabe weg-des-plans
 
-- Aufgabe: Bring die Schritte der Planwirtschaft in die Reihenfolge, in der sie ablaufen.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Plankommission legt Mengen und Preise fest, 2. Die volkseigenen Betriebe erhalten ihre Vorgaben, 3. Die Betriebe stellen die geplanten Waren her, 4. Die Waren kommen in die Läden, 5. Waren, die nicht im Plan standen, fehlen
-- Erklärung: Der Plan stand am Anfang. Was nicht eingeplant war, fehlte am Ende.
+- Aufgabe: Ein Betrieb der DDR stellt mehr Fernseher her, als der Plan vorsieht. Die Kundschaft sucht aber Kühlschränke. Was folgt am wahrscheinlichsten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Fernseher bleiben liegen, und Kühlschränke fehlen weiter. – Der Plan reagiert nicht von selbst auf die Nachfrage.
+  - ✗ Der Staat ändert den Plan sofort, und die Läden füllen sich mit Kühlschränken. – Pläne wurden nur langsam und von oben geändert.
+  - ✗ Der Betrieb darf die Fernseher billiger anbieten, bis sie verkauft sind. – Viele Preise legte der Staat fest.
+  - ✗ Kühlschränke werden aus dem Westen eingeführt und billig verteilt. – Dafür fehlte der DDR das Geld.
+- Lösung: Fernseher bleiben liegen, und Kühlschränke fehlen weiter.
+- Erklärung: Ein starrer Plan kann Angebot und Nachfrage nicht gut abgleichen.
 - Link: [../?via=tutor#weg-des-plans](../?via=tutor#weg-des-plans)
+
+### Aufgabe wirtschaft-ost-west
+
+- Aufgabe: Bring die Ereignisse der Wirtschaftsgeschichte in die richtige Reihenfolge.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Die Währungsreform in den Westzonen, 2. Die Gründung der DDR, 3. Der Siebenjahrplan der DDR beginnt
+- Erklärung: Währungsreform im Juni 1948, DDR im Oktober 1949, Siebenjahrplan 1959.
+- Link: [../?via=tutor#wirtschaft-ost-west](../?via=tutor#wirtschaft-ost-west)
 
 ### Aufgabe begriffe-zuordnen
 

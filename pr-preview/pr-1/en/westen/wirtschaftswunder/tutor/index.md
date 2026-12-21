@@ -65,10 +65,10 @@ Source card for the school wall chart:
 The rise of the 1950s is called the **economic miracle**. Industry grew strongly every year, and soon almost everyone had work. It was no miracle. Several things came together:
 
 - **New money and the market:** since the currency reform of 1948 it paid off again to make goods.
-- **Help from outside:** the USA gave loans and goods through the Marshall Plan.
+- **Help from outside:** the USA gave loans and goods through the Marshall Plan, which began in April 1948.
 - **Workers:** millions of **expellees** and refugees from the east who lived in the west after 1945 were looking for work. From 1955 the Federal Republic also recruited **"guest workers"**, first in Italy, later in Spain, Greece and Turkey. Their numbers grew above all in the 1960s. "Guest" meant: people thought they would go home again. Many stayed.
 - **Catching up:** after the war almost everything was missing, from homes to furniture.
-- **Refugees from the GDR:** until 1961 about 2.7 million people came from the GDR to the west.
+- **Refugees from the GDR:** until 1961 an estimated 2.7 million people came from the GDR to the west.
 
 **Note:** not everyone gained equally. Guest workers were often given the hardest jobs.
 
@@ -109,10 +109,10 @@ Comparison table east – west: economy (extended):
 
 ### Exercise weg-zum-wunder
 
-- Task: Put the steps in the order in which they led to the economic miracle.
+- Task: Put the events in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. New money in the western zones, 2. Goods come back into the shops, 3. Industry grows and needs workers, 4. The Federal Republic recruits workers abroad, 5. Televisions and fridges become affordable for many
-- Explanation: The currency reform of 1948 came first; recruitment began in 1955; mass consumption arrived in the late 1950s.
+- Solution: 1. The US Marshall Plan begins, 2. New money in the western zones, 3. The Federal Republic is founded, 4. The Federal Republic recruits workers in Italy
+- Explanation: The Marshall Plan began in April 1948, the currency reform followed in June 1948, the Federal Republic arose in 1949, recruitment in Italy began in 1955.
 - Link: [../?via=tutor#weg-zum-wunder](../?via=tutor#weg-zum-wunder)
 
 ### Exercise gruppen
