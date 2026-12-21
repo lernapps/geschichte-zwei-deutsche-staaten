@@ -341,6 +341,20 @@ blocks:
             de: "Ein starrer Plan kann Angebot und Nachfrage nicht gut abgleichen.",
             en: "A rigid plan cannot match supply and demand well.",
           }
+      - type: ordering
+        id: wirtschaft-ost-west
+        text:
+          de: "Bring die Ereignisse der Wirtschaftsgeschichte in die richtige Reihenfolge."
+          en: "Put the events of economic history in the right order."
+        items:
+          - { de: "Die Währungsreform in den Westzonen", en: "The currency reform in the western zones" }
+          - { de: "Die Gründung der DDR", en: "The founding of the GDR" }
+          - { de: "Der Siebenjahrplan der DDR beginnt", en: "The GDR's Seven-Year Plan begins" }
+        explanation:
+          {
+            de: "Währungsreform im Juni 1948, DDR im Oktober 1949, Siebenjahrplan 1959.",
+            en: "Currency reform in June 1948, GDR in October 1949, Seven-Year Plan in 1959.",
+          }
       - type: matching
         id: begriffe-zuordnen
         text:
