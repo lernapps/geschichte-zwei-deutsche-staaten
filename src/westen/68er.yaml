@@ -1,0 +1,280 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Die 68er-Bewegung, en: The 1968 movement }
+description:
+  de: "Beschreiben, wofür die 68er-Bewegung eintrat und wie sie die Bundesrepublik veränderte."
+  en: "Describe what the 1968 movement stood for and how it changed the Federal Republic."
+competencies: [68er-bewegung]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Katrin geht zur Demonstration", en: "Katrin goes to a demonstration" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wofür protestierten junge Menschen 1968, und was änderte sich dadurch?**
+
+            Katrin (erfunden) ist 18 und studiert in Hamburg. Sie geht zu einer Demonstration. Ihr Großvater hat gesagt: „Ordentliche Leute demonstrieren nicht.“ Katrin antwortet: „Und was habt ihr damals getan?“
+          en: |
+            **Key question: What did young people protest for in 1968, and what changed as a result?**
+
+            Katrin (invented) is 18 and studies in Hamburg. She goes to a demonstration. Her grandfather has said: "Decent people don't demonstrate." Katrin replies: "And what did you do back then?"
+  - type: section
+    id: quelle
+    title: { de: Ein Bild und ein Satz, en: A picture and a sentence }
+    blocks:
+      - type: figure
+        image: images/dutschke-amsterdam-1968.jpg
+        alt:
+          {
+            de: "Zwei junge Männer sitzen im Publikum und reden, der rechte gestikuliert, auf seinen Knien liegt eine Aktentasche.",
+            en: "Two young men sit in an audience and talk, the one on the right gesturing, a briefcase on his knees.",
+          }
+        caption:
+          {
+            de: "Rudi Dutschke (rechts) bei einer Protestversammlung gegen den Vietnamkrieg in Amsterdam, Februar 1968. Er war einer der bekanntesten Köpfe der Studentenbewegung.",
+            en: "Rudi Dutschke (right) at a protest meeting against the Vietnam War in Amsterdam, February 1968. He was one of the best-known faces of the student movement.",
+          }
+        source: "https://www.nationaalarchief.nl/onderzoeken/fotocollectie/adfb869a-d0b4-102d-bcf8-003048976d84"
+        author: "Fotograf unbekannt / Anefo (Nationaal Archief)"
+        licence: "gemeinfrei"
+      - type: table
+        caption: { de: Quellenkärtchen zum Foto, en: Source card for the photo }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Pressefoto einer Protestversammlung", en: "A press photo of a protest meeting" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Unbekannter Fotograf der Agentur Anefo, Niederlande",
+                en: "Unknown photographer of the Anefo agency, Netherlands",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "21. Februar 1968", en: "21 February 1968" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Zeitungen und Archive", en: "For newspapers and archives" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Es hielt ein Ereignis der Nachrichten fest", en: "It recorded a news event" }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - { de: "Überrest aus der Zeit", en: "A relic of its time" }
+      - type: quote
+        text:
+          {
+            de: "Unser Volk braucht wie jedes andere seine innere Ordnung. In den 70er Jahren werden wir aber in diesem Lande nur so viel Ordnung haben, wie wir an Mitverantwortung ermutigen. Solche demokratische Ordnung braucht außerordentliche Geduld im Zuhören und außerordentliche Anstrengung, sich gegenseitig zu verstehen. Wir wollen mehr Demokratie wagen.",
+            en: '"Our people, like any other, needs its inner order. But in the 1970s we shall have in this country only as much order as we encourage shared responsibility. Such a democratic order needs extraordinary patience in listening and extraordinary effort to understand each other. We want to dare more democracy." (own translation)',
+          }
+        origin:
+          {
+            author: { de: "Willy Brandt (Bundeskanzler)", en: "Willy Brandt (Federal Chancellor)" },
+            work:
+              {
+                de: "Regierungserklärung im Deutschen Bundestag, 1969",
+                en: "Government statement in the Bundestag, 1969",
+              },
+            year: 1969,
+          }
+        source: "https://dserver.bundestag.de/btp/06/06005.pdf"
+        licence: "gemeinfrei (§ 5 UrhG)"
+      - type: table
+        caption: { de: Quellenkärtchen zur Regierungserklärung, en: Source card for the government statement }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Auszug aus einer Regierungserklärung", en: "An extract from a government statement" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Willy Brandt, der neue Bundeskanzler", en: "Willy Brandt, the new Federal Chancellor" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "28. Oktober 1969", en: "28 October 1969" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für den Bundestag und die Öffentlichkeit", en: "For the Bundestag and the public" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Er stellte vor, was seine Regierung wollte", en: "He set out what his government wanted" }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - { de: "Überrest: das amtliche Protokoll der Sitzung", en: "A relic: the official record of the sitting" }
+  - type: section
+    id: erklaerung
+    title: { de: "Was wollten die 68er?", en: "What did the 1968 generation want?" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **68er-Bewegung** war eine Protestbewegung vor allem junger Menschen und Studierender. Sie hatte mehrere Anlässe:
+
+            - Sie protestierten gegen den **Vietnamkrieg** der USA.
+            - Sie warfen der Elterngeneration vor, über die NS-Zeit zu schweigen.
+            - Sie wollten Reformen an den Hochschulen und mehr Mitbestimmung.
+            - Sie wandten sich gegen die **Notstandsgesetze**, die Grundrechte im Notfall einschränken konnten.
+
+            Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei einer Demonstration. Das radikalisierte viele. Im April 1968 wurde auf Rudi Dutschke geschossen. Die Bewegung veränderte, wie Menschen miteinander umgingen: weniger Gehorsam, mehr Fragen. Frauenbewegung und Umweltbewegung bauten darauf auf. Eine kleine Gruppe ging später zur Gewalt über, die **RAF**.
+
+            **Merke:** Brandts Satz „Mehr Demokratie wagen“ nahm die Forderung nach Beteiligung auf, ohne die Gewalt zu billigen.
+          en: |
+            The **1968 movement** was a protest movement mainly of young people and students. It had several causes:
+
+            - They protested against the USA's **Vietnam War**.
+            - They accused the parents' generation of keeping silent about the Nazi period.
+            - They wanted reforms at universities and more say.
+            - They opposed the **emergency laws**, which could restrict basic rights in an emergency.
+
+            On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in Berlin. That radicalised many. In April 1968 Rudi Dutschke was shot at. The movement changed how people dealt with each other: less obedience, more questions. The women's movement and the environmental movement built on it. A small group later turned to violence, the **RAF**.
+
+            **Note:** Brandt's sentence "Dare more democracy" took up the demand for participation without approving of violence.
+      - type: definition
+        term: { de: 68er-Bewegung, en: 1968 movement }
+        explanation:
+          de: "Protestbewegung junger Menschen in den 1960er-Jahren, die mehr Mitbestimmung forderte und die Elterngeneration nach der NS-Zeit befragte."
+          en: "A protest movement of young people in the 1960s that demanded more say and questioned the parents' generation about the Nazi period."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: matching
+        id: anlaesse
+        text:
+          de: "Ordne jedem Anlass der Proteste die passende Forderung zu."
+          en: "Match each cause of the protests to the matching demand."
+        pairs:
+          - left: { de: Vietnamkrieg, en: Vietnam War }
+            right: { de: "Ende der Unterstützung des Krieges durch die USA", en: "An end to the USA's war effort" }
+          - left: { de: "Schweigen der Elterngeneration", en: "Silence of the parents' generation" }
+            right:
+              {
+                de: "Offene Fragen nach der Rolle im Nationalsozialismus",
+                en: "Open questions about roles in National Socialism",
+              }
+          - left: { de: Notstandsgesetze, en: Emergency laws }
+            right:
+              { de: "Schutz der Grundrechte auch im Notfall", en: "Protection of basic rights even in an emergency" }
+          - left: { de: "Hochschulen mit festen Regeln", en: "Universities with fixed rules" }
+            right: { de: "Mehr Mitbestimmung für Studierende", en: "More say for students" }
+        explanation:
+          {
+            de: "Alle vier Anlässe gehörten zusammen, nicht nur der Krieg in Vietnam.",
+            en: "All four causes belonged together, not only the war in Vietnam.",
+          }
+      - type: single-choice
+        id: brandt-absicht
+        text:
+          de: "Brandt sagte 1969: „Wir wollen mehr Demokratie wagen.“ Welche Absicht steckt dahinter?"
+          en: 'Brandt said in 1969: "We want to dare more democracy." What intention lies behind it?'
+        options:
+          - text:
+              {
+                de: "Bürgerinnen und Bürger sollten stärker beteiligt und besser informiert werden.",
+                en: "Citizens were to be more involved and better informed.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das sagt der Text: Mitverantwortung ermutigen und Arbeitsweise öffnen.",
+                en: "The text says: encourage shared responsibility and open up the way of working.",
+              }
+          - text:
+              {
+                de: "Die Regierung wollte die Proteste der Studierenden verbieten.",
+                en: "The government wanted to ban the students' protests.",
+              }
+            correct: false
+            info:
+              {
+                de: "Brandt nahm die Forderung nach Beteiligung teilweise auf.",
+                en: "Brandt partly took up the demand for participation.",
+              }
+          - text:
+              {
+                de: "Die Bundesrepublik sollte sich der DDR im Aufbau angleichen.",
+                en: "The Federal Republic was to become more like the GDR.",
+              }
+            correct: false
+            info: { de: "Davon ist in dem Auszug keine Rede.", en: "The extract does not mention that." }
+          - text:
+              {
+                de: "Die Bundesregierung wollte allein über wichtige Fragen entscheiden.",
+                en: "The federal government wanted to decide important questions alone.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das Gegenteil steht im Text: mehr Anhörungen und Beteiligung.",
+                en: "The text says the opposite: more hearings and participation.",
+              }
+        explanation:
+          {
+            de: "Ein Regierungschef spricht hier für seine Regierung, deshalb ist es ihre Absicht, nicht die Meinung aller.",
+            en: "A head of government speaks here for his government, so it is its intention, not everybody's opinion.",
+          }
+      - type: ordering
+        id: ereignisse-68
+        text:
+          de: "Bring die Ereignisse in die richtige Reihenfolge."
+          en: "Put the events in the right order."
+        items:
+          - {
+              de: "Ein Polizist erschießt den Studenten Benno Ohnesorg",
+              en: "A policeman shoots the student Benno Ohnesorg",
+            }
+          - { de: "Auf Rudi Dutschke wird ein Attentat verübt", en: "An attempt is made on Rudi Dutschke's life" }
+          - { de: "Der Bundestag beschließt die Notstandsgesetze", en: "The Bundestag passes the emergency laws" }
+          - {
+              de: "Brandt kündigt in der Regierungserklärung mehr Demokratie an",
+              en: "Brandt announces more democracy in his government statement",
+            }
+        explanation:
+          {
+            de: "Die Ereignisse lagen von Juni 1967 bis Oktober 1969.",
+            en: "The events ran from June 1967 to October 1969.",
+          }
+      - type: single-choice
+        id: wirkung
+        text:
+          de: "Wie schätzt man die Wirkung der 68er-Bewegung heute am besten ein?"
+          en: "How is the effect of the 1968 movement best judged today?"
+        options:
+          - text:
+              {
+                de: "Sie öffnete die Gesellschaft für Fragen und Mitbestimmung, doch eine kleine Gruppe wandte sich der Gewalt zu.",
+                en: "It opened society to questions and participation, but a small group turned to violence.",
+              }
+            correct: true
+            info: { de: "Beides gehört zur Bilanz.", en: "Both belong to the balance." }
+          - text:
+              {
+                de: "Sie änderte nichts, weil die Regierung alle Forderungen ablehnte.",
+                en: "It changed nothing because the government rejected all demands.",
+              }
+            correct: false
+            info:
+              {
+                de: "Brandt nahm einen Teil der Forderungen auf, und die Gesellschaft änderte sich.",
+                en: "Brandt took up part of the demands, and society changed.",
+              }
+          - text:
+              {
+                de: "Sie führte sofort zum Ende des Streits mit der Elterngeneration.",
+                en: "It led at once to the end of the quarrel with the parents' generation.",
+              }
+            correct: false
+            info:
+              { de: "Der Streit über die NS-Zeit ging weiter.", en: "The argument about the Nazi period continued." }
+          - text:
+              {
+                de: "Sie war ein reiner Gewaltausbruch ohne politische Ziele.",
+                en: "It was a pure outbreak of violence without political aims.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die meisten Protestierenden waren gewaltlos und verfolgten klare Ziele.",
+                en: "Most protesters were non-violent and had clear aims.",
+              }
+        explanation:
+          {
+            de: "Ein begründetes Urteil nennt Wirkung und Grenzen, nicht nur eins von beiden.",
+            en: "A reasoned judgement names effect and limits, not only one of the two.",
+          }

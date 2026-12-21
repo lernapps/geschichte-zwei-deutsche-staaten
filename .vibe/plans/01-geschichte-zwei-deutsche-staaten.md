@@ -33,6 +33,7 @@ Lernende (Sekundarstufe I, Geschichte) vergleichen die Bundesrepublik und die DD
 - Strang `geschichte/nachkriegszeit`, 12 Seiten für 12 Kompetenzen, 3 Kapitel + je 1 Sammel-Wiederholung (guess).
 - Komponenten nur G-01 (Zeitstrahl je Kapitel), G-02 (Karte Deutschland, Europa) und G-04 (Spannungskurve Ost-West); G-03 nicht, weil das Issue keinen Staatsaufbau verlangt (guess).
 - Deutsch und Englisch; Ost- und Westsicht stehen nebeneinander; SED-/Stasi-Quellen mit Kärtchen.
+- Kein `scope` in app.yaml (guess): die App hat keine `open-task`, sie folgt keinem fremden Material.
 
 
 ## Notes
@@ -154,14 +155,14 @@ page, which a link. -->
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Gerüst: app.yaml (strand geschichte/nachkriegszeit, de/en), Komponenten G-01 und G-02 kopieren, Kapitel 1 mit Sammel-Wiederholung und Musterseite Marktwirtschaft und Planwirtschaft (Zeitstrahl, Cousine, Quelle mit Kärtchen, Vergleichstabelle, Übungen).
+- [x] Gerüst: app.yaml (strand geschichte/nachkriegszeit, de/en), Komponenten G-01 und G-02 kopieren, Kapitel 1 mit Sammel-Wiederholung und Musterseite Marktwirtschaft und Planwirtschaft (Zeitstrahl, Cousine, Quelle mit Kärtchen, Vergleichstabelle, Übungen).
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1: Seiten Wirtschaftswunder, Umgang mit der NS-Vergangenheit, 68er-Bewegung.

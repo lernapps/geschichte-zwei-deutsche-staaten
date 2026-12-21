@@ -1,0 +1,225 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Umgang mit der NS-Vergangenheit, en: Coming to terms with the Nazi past }
+description:
+  de: "Vergleichen, wie die Bundesrepublik und die DDR mit der NS-Vergangenheit umgingen."
+  en: "Compare how the Federal Republic and the GDR dealt with the Nazi past."
+competencies: [aufarbeitung-der-ns-zeit]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Eine Frage am Küchentisch", en: "A question at the kitchen table" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie gingen die Bundesrepublik und die DDR mit der NS-Zeit um, und was blieb dabei ungesagt?**
+
+            Katrin (erfunden) ist 16. In der Schule hat sie über die NS-Zeit gelernt. Beim Abendessen fragt sie ihren Großvater, was er damals gemacht hat. Er legt die Gabel hin: „Davon sprechen wir nicht.“ Dieses Schweigen gab es in vielen Familien. Dieses Gespräch ist erfunden, aber solche Szenen sind in Berichten von Zeitzeugen belegt.
+          en: |
+            **Key question: How did the Federal Republic and the GDR deal with the Nazi period, and what was left unsaid?**
+
+            Katrin (invented) is 16. At school she has learned about the Nazi period. At dinner she asks her grandfather what he did back then. He puts down his fork: "We don't talk about that." This silence existed in many families. This conversation is invented, but such scenes are recorded in eyewitness accounts.
+  - type: section
+    id: vergleich
+    title: { de: Zwei Wege im Vergleich, en: Two paths compared }
+    blocks:
+      - type: table
+        caption:
+          {
+            de: "Darstellung: Umgang mit der NS-Zeit in Ost und West (eine Zusammenfassung dieser App)",
+            en: "Account: dealing with the Nazi period in east and west (a summary made for this app)",
+          }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Westen, en: West }
+          - { de: Osten, en: East }
+        rowHeaders: true
+        rows:
+          - - { de: Deutung, en: Reading }
+            - { de: "Schuld und Verantwortung der Deutschen", en: "Guilt and responsibility of the Germans" }
+            - { de: "Antifaschismus als Staatslehre", en: "Anti-fascism as state doctrine" }
+          - - { de: Prozesse, en: Trials }
+            - { de: "Spät, ab Ende der 1950er", en: "Late, from the late 1950s" }
+            - { de: "Früh, aber politisch gelenkt", en: "Early, but steered politically" }
+          - - { de: Opfer, en: Victims }
+            - { de: "Wiedergutmachung, oft spät", en: "Compensation, often late" }
+            - { de: "Kommunistischer Widerstand im Vordergrund", en: "Communist resistance in the foreground" }
+  - type: section
+    id: erklaerung
+    title: { de: "Schweigen, Prozesse, Staatslehre", en: "Silence, trials, state doctrine" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Westen:** Die Alliierten hatten nach 1945 viele Nationalsozialisten überprüft. Das Verfahren hieß **Entnazifizierung**. In den 1950er-Jahren wollten viele einen **Schlussstrich** ziehen. Nicht wenige frühere Nationalsozialisten arbeiteten wieder in Behörden, Gerichten und Firmen. Zugleich zahlte die Bundesrepublik seit 1952 mit dem Luxemburger Abkommen Geld an Israel und später an Überlebende. Seit 1958 sammelte die Zentrale Stelle in Ludwigsburg Beweise gegen NS-Täter. Der **Frankfurter Auschwitz-Prozess** von 1963 bis 1965 machte den Massenmord vor Gericht öffentlich.
+
+            **Osten:** Die DDR nannte sich einen **antifaschistischen** Staat. Sie sah sich als Erbe des Widerstands, vor allem des kommunistischen. Die Schuld suchte die SED beim Kapitalismus und beim Westen. Das entlastete die Menschen in der DDR, auch frühere Mitläufer. Die Verfolgung der Jüdinnen und Juden trat dabei zurück.
+
+            **Merke:** In beiden Staaten blieb etwas ungesagt, nur an verschiedenen Stellen.
+          en: |
+            **West:** After 1945 the Allies had screened many Nazis. The process was called **denazification**. In the 1950s many wanted to draw a **final line**. Quite a few former Nazis worked again in offices, courts and firms. At the same time the Federal Republic paid money to Israel from 1952 under the Luxembourg Agreement, and later to survivors. From 1958 the Central Office in Ludwigsburg collected evidence against Nazi perpetrators. The **Frankfurt Auschwitz trial** from 1963 to 1965 made the mass murder public in court.
+
+            **East:** The GDR called itself an **anti-fascist** state. It saw itself as heir to the resistance, above all the communist one. The SED looked for the guilt in capitalism and in the west. That relieved the people of the GDR, former followers included. The persecution of Jews moved into the background.
+
+            **Note:** in both states something was left unsaid, only in different places.
+      - type: definition
+        term: { de: Antifaschismus (DDR), en: Anti-fascism (GDR) }
+        explanation:
+          de: "Die Lehre der SED, die DDR sei aus dem Widerstand gegen den Faschismus entstanden und habe seine Wurzeln beseitigt."
+          en: "The SED's doctrine that the GDR had arisen from resistance against fascism and had removed its roots."
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: matching
+        id: vorgaenge
+        text:
+          de: "Ordne jedem Vorgang zu, was er für den Umgang mit der NS-Zeit bedeutete."
+          en: "Match each event to what it meant for dealing with the Nazi past."
+        pairs:
+          - left: { de: Luxemburger Abkommen, en: Luxembourg Agreement }
+            right: { de: "Zahlungen der Bundesrepublik an Israel", en: "Payments by the Federal Republic to Israel" }
+          - left: { de: Zentrale Stelle Ludwigsburg, en: "Central Office in Ludwigsburg" }
+            right: { de: "Ermittelte gegen NS-Täter", en: "Investigated Nazi perpetrators" }
+          - left: { de: Frankfurter Auschwitz-Prozess, en: Frankfurt Auschwitz trial }
+            right:
+              {
+                de: "Machte die Morde in Auschwitz vor Gericht öffentlich",
+                en: "Made the murders in Auschwitz public in court",
+              }
+          - left: { de: Antifaschismus der DDR, en: Anti-fascism of the GDR }
+            right:
+              { de: "Staatslehre, die Schuld beim Westen sah", en: "State doctrine that saw the guilt in the west" }
+        explanation:
+          {
+            de: "Drei Vorgänge gehören zum Westen, einer zur Staatslehre des Ostens.",
+            en: "Three events belong to the west, one to the state doctrine of the east.",
+          }
+      - type: single-choice
+        id: warum-spaet
+        text:
+          de: "Warum begann die Bundesrepublik erst spät, die NS-Verbrechen vor Gericht zu bringen?"
+          en: "Why did the Federal Republic only late begin to bring Nazi crimes to court?"
+        options:
+          - text:
+              {
+                de: "Viele wollten einen Schlussstrich, und frühere Nationalsozialisten saßen noch in Ämtern.",
+                en: "Many wanted a final line, and former Nazis still sat in offices.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das bremste die Verfolgung bis zur Zentralen Stelle und zum Auschwitz-Prozess.",
+                en: "That slowed prosecution until the Central Office and the Auschwitz trial.",
+              }
+          - text:
+              {
+                de: "Die Siegermächte hatten alle Prozesse für immer verboten.",
+                en: "The victorious powers had banned all trials for ever.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Alliierten hatten selbst Prozesse geführt. Später führten deutsche Gerichte sie.",
+                en: "The Allies had held trials themselves. Later German courts did.",
+              }
+          - text:
+              {
+                de: "Es gab keine Akten und keine Zeugen, die die Taten belegen konnten.",
+                en: "There were no files and no witnesses who could prove the crimes.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es gab viele Akten und Zeugen. Man musste sie nur suchen und hören.",
+                en: "There were many files and witnesses. They only had to be sought and heard.",
+              }
+          - text:
+              {
+                de: "Die Bundesrepublik hielt die Taten für weniger schlimm als die DDR.",
+                en: "The Federal Republic thought the crimes less serious than the GDR did.",
+              }
+            correct: false
+            info:
+              {
+                de: "Darum ging es nicht. Es ging um Verdrängen und um Macht der Täter in Ämtern.",
+                en: "That was not the point. It was about suppression and the perpetrators' power in offices.",
+              }
+        explanation:
+          {
+            de: "Verdrängen und Einfluss früherer Nationalsozialisten erklären die späte Aufarbeitung.",
+            en: "Suppression and the influence of former Nazis explain the late reckoning.",
+          }
+      - type: ordering
+        id: weg-des-westens
+        text:
+          de: "Bring den Weg der Bundesrepublik im Umgang mit der NS-Zeit in die richtige Reihenfolge."
+          en: "Put the Federal Republic's path in dealing with the Nazi past in the right order."
+        items:
+          - { de: "Die Alliierten überprüfen Nationalsozialisten", en: "The Allies screen Nazis" }
+          - { de: "Viele wollen einen Schlussstrich ziehen", en: "Many want to draw a final line" }
+          - { de: "Der Auschwitz-Prozess in Frankfurt beginnt", en: "The Auschwitz trial in Frankfurt begins" }
+          - {
+              de: "Junge Leute fragen ihre Eltern und Großeltern",
+              en: "Young people question their parents and grandparents",
+            }
+        explanation:
+          {
+            de: "Zuerst die Entnazifizierung, dann das Schweigen der 1950er, dann der Prozess ab 1963 und die Fragen der Jüngeren um 1968.",
+            en: "First denazification, then the silence of the 1950s, then the trial from 1963 and the questions of the young around 1968.",
+          }
+      - type: single-choice
+        id: ost-west
+        text:
+          de: "Beide Staaten sagten, sie zögen Lehren aus der NS-Zeit. Was unterschied die DDR?"
+          en: "Both states said they were drawing lessons from the Nazi period. What set the GDR apart?"
+        options:
+          - text:
+              {
+                de: "Sie machte den Kapitalismus verantwortlich und stellte den kommunistischen Widerstand heraus.",
+                en: "It blamed capitalism and put the communist resistance in the foreground.",
+              }
+            correct: true
+            info:
+              {
+                de: "So entlastete sich der Staat von eigener Verantwortung.",
+                en: "That relieved the state of its own responsibility.",
+              }
+          - text:
+              {
+                de: "Sie zahlte als Erste Entschädigung an Israel und alle Überlebenden.",
+                en: "It was the first to pay compensation to Israel and all survivors.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das Abkommen von 1952 schloss die Bundesrepublik.",
+                en: "The 1952 agreement was made by the Federal Republic.",
+              }
+          - text:
+              {
+                de: "Sie ließ die NS-Zeit in der Schule ganz aus dem Unterricht heraus.",
+                en: "It left the Nazi period out of school lessons altogether.",
+              }
+            correct: false
+            info:
+              {
+                de: "In der DDR kam sie vor, aber mit der Deutung der SED.",
+                en: "In the GDR it was taught, but with the SED's reading.",
+              }
+          - text:
+              {
+                de: "Sie sah die Schuld bei allen Deutschen gleichermaßen.",
+                en: "It saw the guilt in all Germans equally.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Staatslehre sah die Schuld beim Kapitalismus, nicht bei allen.",
+                en: "The state doctrine saw the guilt in capitalism, not in all.",
+              }
+        explanation:
+          {
+            de: "Antifaschismus war Staatslehre und diente auch der Legitimation der SED.",
+            en: "Anti-fascism was state doctrine and also served to legitimise the SED.",
+          }

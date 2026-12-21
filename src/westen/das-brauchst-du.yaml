@@ -23,7 +23,7 @@ blocks:
             {
               von: 1948,
               bis: 1969,
-              name: { de: "Wirtschaftswunder und Aufbruch", en: "Economic miracle and new beginnings" },
+              name: { de: "Kapitel 1: Aufbruch im Westen", en: "Chapter 1: new start in the west" },
             }
           frueher:
             [
@@ -43,8 +43,8 @@ blocks:
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
               {
-                de: "Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969, mitten im Jahrhundert der Weltkriege und der Teilung.",
-                en: "Timeline: this chapter runs from the currency reform in 1948 to 1969, in the middle of the century of world wars and division.",
+                de: "Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969, nach dem Zweiten Weltkrieg und vor der Teilung der Stadt Berlin durch die Mauer.",
+                en: "Timeline: this chapter runs from the currency reform in 1948 to 1969, after the Second World War and before the Wall divided the city of Berlin.",
               }
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
@@ -57,21 +57,21 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969, mitten im Jahrhundert der Weltkriege und der Teilung. Eingetragen: 1948 Währungsreform im Westen; 1949 Zwei deutsche Staaten; 1963 Auschwitz-Prozess beginnt; 1968 Studentenproteste."
-          en: "Timeline: this chapter runs from the currency reform in 1948 to 1969, in the middle of the century of world wars and division. Marked: 1948 Currency reform in the west; 1949 Two German states; 1963 Auschwitz trial begins; 1968 Student protests."
+          de: "Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969, nach dem Zweiten Weltkrieg und vor der Teilung der Stadt Berlin durch die Mauer. Eingetragen: 1948 Währungsreform im Westen; 1949 Zwei deutsche Staaten; 1963 Auschwitz-Prozess beginnt; 1968 Studentenproteste."
+          en: "Timeline: this chapter runs from the currency reform in 1948 to 1969, after the Second World War and before the Wall divided the city of Berlin. Marked: 1948 Currency reform in the west; 1949 Two German states; 1963 Auschwitz trial begins; 1968 Student protests."
       - type: text
         text:
           de: |
             Kannst du das schon? In diesem Kapitel brauchst du vier Dinge aus früheren Kapiteln:
 
             - **Doppelte Staatsgründung 1949:** Ich kann erklären, wie es 1949 zur Gründung von zwei deutschen Staaten kam, der Bundesrepublik und der DDR. Das Grundgesetz trat im Mai 1949 im Westen in Kraft, die DDR wurde im Oktober 1949 im Osten gegründet.
-            - **Alltag in der Nachkriegszeit:** Ich kann beschreiben, wie die Menschen in Deutschland nach 1945 lebten, zum Beispiel mit Hunger, Trümmern und Wohnungsnot.
+            - **Alltag in der Nachkriegszeit:** Ich kann beschreiben, wie die Menschen in Deutschland nach 1945 lebten, zum Beispiel mit Hunger, Trümmern und Wohnungsnot. Vieles gab es nur mit Lebensmittelkarten oder auf dem Schwarzmarkt.
             - **Entnazifizierung:** Ich kann erklären, was Entnazifizierung bedeutete und wie die Siegermächte sie umsetzten. Sie sollte die Nationalsozialisten aus Ämtern und Einfluss entfernen.
             - **Erinnerung an die NS-Verbrechen:** Ich kann erklären, warum die Erinnerung an die Verbrechen des Nationalsozialismus bis heute wichtig ist, zum Beispiel in Gedenkstätten.
           en: |
             Can you do this already? In this chapter you need four things from earlier chapters:
 
             - **Two states in 1949:** I can explain how two German states, the Federal Republic and the GDR, were founded in 1949. The Basic Law came into force in the west in May 1949, and the GDR was founded in the east in October 1949.
-            - **Post-war daily life:** I can describe how people in Germany lived after 1945, for example with hunger, rubble and a shortage of homes.
+            - **Post-war daily life:** I can describe how people in Germany lived after 1945, for example with hunger, rubble and a shortage of homes. Much was available only with ration cards or on the black market.
             - **Denazification:** I can explain what denazification meant and how the victorious powers carried it out. It was meant to remove Nazis from offices and influence.
             - **Remembering Nazi crimes:** I can explain why remembering the crimes of National Socialism is still important today, for example in memorial sites.

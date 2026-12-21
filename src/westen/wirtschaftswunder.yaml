@@ -1,0 +1,285 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Wirtschaftswunder, en: Economic miracle }
+description:
+  de: "Erklären, warum die Bundesrepublik in den 1950er-Jahren wirtschaftlich aufstieg und welche Rolle Vertriebene und Gastarbeiter spielten."
+  en: "Explain why the Federal Republic rose economically in the 1950s and what role expellees and guest workers played."
+competencies: [wirtschaftswunder]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Katrins Fernseher", en: "Katrin's television" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum ging es der Bundesrepublik in den 1950er-Jahren wirtschaftlich so schnell besser?**
+
+            Katrin (erfunden) ist neun. 1958 bringt ihr Vater einen Fernseher nach Hause, den die Familie in Raten bezahlt. Fünf Jahre früher hätte sich das kaum jemand in ihrer Straße leisten können. Was war passiert?
+          en: |
+            **Key question: Why did things get better so quickly for the Federal Republic's economy in the 1950s?**
+
+            Katrin (invented) is nine. In 1958 her father brings home a television that the family pays for in instalments. Five years earlier hardly anyone in her street could have afforded that. What had happened?
+  - type: section
+    id: quelle
+    title: { de: Ein Bild aus der Schule, en: A picture made for schools }
+    blocks:
+      - type: figure
+        image: images/vw-kaefer-fliessarbeit-wolfsburg-1952.jpg
+        alt:
+          {
+            de: "Männer in Arbeitskleidung montieren in einer langen Werkshalle nebeneinander aufgereihte VW Käfer auf einer Montagelinie.",
+            en: "Men in work clothes assemble VW Beetles lined up next to each other on an assembly line in a long factory hall.",
+          }
+        caption:
+          {
+            de: "Schulwandbild „Fließarbeit“ von 1952: Arbeiter montieren VW Käfer am Band in Wolfsburg.",
+            en: 'School wall chart "Assembly line", 1952: workers assemble VW Beetles on the line in Wolfsburg.',
+          }
+        source: "https://global.museum-digital.org/object/3117296"
+        author: "Verlag Der Neue Schulmann, Stuttgart (Herausgeber); Druck Offsetdruckerei Fricke & Co.; Foto im Werk Wolfsburg, Fotograf nicht genannt"
+        licence: "CC0-1.0"
+      - type: table
+        caption: { de: Quellenkärtchen zum Schulwandbild, en: Source card for the school wall chart }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein gedrucktes Wandbild für den Unterricht", en: "A printed wall chart for lessons" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Ein Schulbildverlag aus Stuttgart, Bild aus dem Volkswagenwerk",
+                en: "A school picture publisher from Stuttgart, picture from the Volkswagen plant",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1952", en: "1952" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Schulklassen", en: "For school classes" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Es sollte zeigen, wie moderne Industrie arbeitet",
+                en: "It was meant to show how modern industry works",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Überrest aus der Zeit, aber eine geordnete Darstellung, kein Schnappschuss",
+                en: "A relic of its time, but a tidy picture, not a snapshot",
+              }
+  - type: section
+    id: erklaerung
+    title: { de: Mehrere Gründe für den Aufstieg, en: Several reasons for the rise }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Man nennt den Aufstieg der 1950er-Jahre das **Wirtschaftswunder**. Die Industrie wuchs jedes Jahr stark, und bald hatten fast alle Arbeit. Ein Wunder war es nicht. Mehrere Dinge kamen zusammen:
+
+            - **Neues Geld und Markt:** Seit der Währungsreform 1948 lohnte es sich wieder, Waren herzustellen.
+            - **Hilfe von außen:** Die USA gaben mit dem Marshallplan Kredite und Waren.
+            - **Arbeitskräfte:** Millionen **Vertriebene** und Flüchtlinge aus dem Osten, die nach 1945 im Westen lebten, suchten Arbeit. Ab 1955 warb die Bundesrepublik zusätzlich **„Gastarbeiter“** an, zuerst in Italien, später in Spanien, Griechenland und der Türkei. „Gast“ hieß: Man dachte, sie gingen wieder. Viele blieben.
+            - **Nachholbedarf:** Nach dem Krieg fehlte fast alles, von Wohnungen bis zu Möbeln.
+
+            **Merke:** Nicht jeder profitierte gleich. Gastarbeiter bekamen oft die schwersten Arbeiten.
+          en: |
+            The rise of the 1950s is called the **economic miracle**. Industry grew strongly every year, and soon almost everyone had work. It was no miracle. Several things came together:
+
+            - **New money and the market:** since the currency reform of 1948 it paid off again to make goods.
+            - **Help from outside:** the USA gave loans and goods through the Marshall Plan.
+            - **Workers:** millions of **expellees** and refugees from the east who lived in the west after 1945 were looking for work. From 1955 the Federal Republic also recruited **"guest workers"**, first in Italy, later in Spain, Greece and Turkey. "Guest" meant: people thought they would go home again. Many stayed.
+            - **Catching up:** after the war almost everything was missing, from homes to furniture.
+
+            **Note:** not everyone gained equally. Guest workers were often given the hardest jobs.
+      - type: definition
+        term: { de: Wirtschaftswunder, en: Economic miracle }
+        explanation:
+          de: "Der schnelle wirtschaftliche Aufstieg der Bundesrepublik in den 1950er-Jahren."
+          en: "The fast economic rise of the Federal Republic in the 1950s."
+      - type: definition
+        term: { de: Vertriebene, en: Expellees }
+        explanation:
+          de: "Menschen, die am Ende des Zweiten Weltkriegs aus ihrer Heimat im Osten Europas fliehen mussten oder vertrieben wurden."
+          en: "People who had to flee or were driven from their homes in eastern Europe at the end of the Second World War."
+      - type: definition
+        term: { de: "Gastarbeiter", en: "Guest workers" }
+        explanation:
+          de: "So hießen Arbeitskräfte, die die Bundesrepublik seit 1955 im Ausland anwarb. Der Begriff stammt aus der Zeit; heute sagt man oft Arbeitsmigranten."
+          en: "The name for workers whom the Federal Republic recruited abroad from 1955. The word comes from that time; today people often say labour migrants."
+      - type: table
+        caption:
+          {
+            de: "Vergleichstabelle Ost – West: Wirtschaft (erweitert)",
+            en: "Comparison table east – west: economy (extended)",
+          }
+        header:
+          - { de: Merkmal, en: Feature }
+          - { de: Westen, en: West }
+          - { de: Osten, en: East }
+        rowHeaders: true
+        rows:
+          - - { de: Aufstieg, en: Rise }
+            - { de: "Wirtschaftswunder", en: "Economic miracle" }
+            - { de: "Aufbau nach Plan", en: "Rebuilding by plan" }
+          - - { de: Arbeitskräfte, en: Workers }
+            - { de: "Vertriebene, Gastarbeiter", en: "Expellees, guest workers" }
+            - { de: "Vertriebene, DDR-Bürger", en: "Expellees, GDR citizens" }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: gruende
+        text:
+          de: "Welche Entwicklungen halfen dem Wirtschaftswunder der Bundesrepublik? Wähle alle richtigen."
+          en: "Which developments helped the economic miracle of the Federal Republic? Choose all correct ones."
+        options:
+          - text:
+              { de: "Kredite und Waren aus dem Marshallplan der USA", en: "Loans and goods from the US Marshall Plan" }
+            correct: true
+            info: { de: "Die Hilfe half beim Wiederaufbau.", en: "The aid helped rebuilding." }
+          - text:
+              { de: "Vertriebene und Flüchtlinge, die Arbeit suchten", en: "Expellees and refugees looking for work" }
+            correct: true
+            info:
+              {
+                de: "Sie waren zusätzliche Arbeitskräfte für die wachsende Industrie.",
+                en: "They were extra workers for the growing industry.",
+              }
+          - text:
+              {
+                de: "Billige Waren aus der DDR, die den Markt füllten",
+                en: "Cheap goods from the GDR that filled the market",
+              }
+            correct: false
+            info:
+              {
+                de: "Die DDR lieferte keine Massen von Konsumgütern in den Westen.",
+                en: "The GDR did not ship masses of consumer goods to the west.",
+              }
+          - text:
+              {
+                de: "Ein staatlicher Plan, der die Autoproduktion festlegte",
+                en: "A state plan that fixed car production",
+              }
+            correct: false
+            info:
+              {
+                de: "Im Westen entschieden Unternehmen. Pläne gab es in der DDR.",
+                en: "In the west firms decided. Plans existed in the GDR.",
+              }
+          - text:
+              {
+                de: "Angeworbene Arbeitskräfte aus Südeuropa und der Türkei",
+                en: "Recruited workers from southern Europe and Turkey",
+              }
+            correct: true
+            info: { de: "Die Anwerbung begann 1955 mit Italien.", en: "Recruitment began in 1955 with Italy." }
+        explanation:
+          {
+            de: "Mehrere Ursachen wirkten zusammen: Markt, Hilfe von außen und viele Arbeitskräfte.",
+            en: "Several causes worked together: the market, help from outside and many workers.",
+          }
+      - type: ordering
+        id: weg-zum-wunder
+        text:
+          de: "Bring die Schritte in die Reihenfolge, in der sie zum Wirtschaftswunder führten."
+          en: "Put the steps in the order in which they led to the economic miracle."
+        items:
+          - { de: "Neues Geld in den Westzonen", en: "New money in the western zones" }
+          - { de: "Waren kommen wieder in die Läden", en: "Goods come back into the shops" }
+          - { de: "Die Industrie wächst und braucht Arbeitskräfte", en: "Industry grows and needs workers" }
+          - {
+              de: "Die Bundesrepublik wirbt Arbeitskräfte im Ausland an",
+              en: "The Federal Republic recruits workers abroad",
+            }
+          - {
+              de: "Fernseher und Kühlschrank werden für viele bezahlbar",
+              en: "Televisions and fridges become affordable for many",
+            }
+        explanation:
+          {
+            de: "Die Währungsreform 1948 stand am Anfang; die Anwerbung begann 1955; der Massenkonsum kam in den späten 1950er-Jahren.",
+            en: "The currency reform of 1948 came first; recruitment began in 1955; mass consumption arrived in the late 1950s.",
+          }
+      - type: matching
+        id: gruppen
+        text:
+          de: "Ordne jeder Gruppe zu, wie sie zum Wirtschaftswunder beitrug."
+          en: "Match each group to how it contributed to the economic miracle."
+        pairs:
+          - left: { de: Vertriebene, en: Expellees }
+            right:
+              {
+                de: "Lebten nach 1945 im Westen und suchten Arbeit",
+                en: "Lived in the west after 1945 and looked for work",
+              }
+          - left: { de: "Gastarbeiter", en: "Guest workers" }
+            right:
+              {
+                de: "Wurden im Ausland angeworben und arbeiteten oft in der Industrie",
+                en: "Were recruited abroad and often worked in industry",
+              }
+          - left: { de: "US-Regierung", en: "US government" }
+            right: { de: "Schickte Kredite und Waren im Marshallplan", en: "Sent loans and goods in the Marshall Plan" }
+        distractors:
+          - { de: "Legte in einem Plan fest, was die Betriebe herstellen", en: "Fixed in a plan what firms make" }
+        explanation:
+          {
+            de: "Jede Gruppe half auf ihre Weise. Pläne für Betriebe gab es nur im Osten.",
+            en: "Each group helped in its own way. Plans for firms existed only in the east.",
+          }
+      - type: single-choice
+        id: schulwandbild
+        text:
+          de: "Das Schulwandbild „Fließarbeit“ von 1952 zeigt Arbeiter am Band. Welche Aussage über das Bild ist richtig?"
+          en: 'The 1952 school wall chart "Assembly line" shows workers on the line. Which statement about the picture is correct?'
+        options:
+          - text:
+              {
+                de: "Es ist eine Darstellung für den Unterricht und zeigt Arbeit geordnet, nicht jeden Alltag.",
+                en: "It is a picture made for lessons and shows work in a tidy way, not all daily life.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das Kärtchen sagt: Für Schulklassen gemacht, also bewusst ausgewählt.",
+                en: "The card says: made for school classes, so deliberately chosen.",
+              }
+          - text:
+              {
+                de: "Es ist ein zufälliger Schnappschuss, der ungeschönt zeigt, wie es war.",
+                en: "It is a random snapshot that shows without gloss how it was.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es ist ein gedrucktes Lehrbild, kein Schnappschuss.",
+                en: "It is a printed teaching picture, not a snapshot.",
+              }
+          - text:
+              {
+                de: "Es ist ein Werbeplakat der Gewerkschaft gegen das Fließband.",
+                en: "It is a trade union poster against the assembly line.",
+              }
+            correct: false
+            info:
+              {
+                de: "Dafür gibt es keinen Hinweis. Es wurde für den Unterricht gedruckt.",
+                en: "There is no sign of that. It was printed for lessons.",
+              }
+          - text:
+              {
+                de: "Es ist ein Bild aus der DDR, das westliche Fabriken schlecht machen sollte.",
+                en: "It is a picture from the GDR meant to run down western factories.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es stammt von einem Schulbildverlag aus Stuttgart, also aus dem Westen.",
+                en: "It comes from a school picture publisher in Stuttgart, so from the west.",
+              }
+        explanation:
+          {
+            de: "Eine Quelle sagt nur etwas, wenn du weißt, wer sie wofür gemacht hat.",
+            en: "A source only tells you something if you know who made it and for what.",
+          }
