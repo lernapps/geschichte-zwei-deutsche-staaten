@@ -1,8 +1,8 @@
 ---
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
-archetype: null
-phase: explore
+archetype: explainer
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -22,13 +22,27 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- 1–2 sentences: what learners do, what they learn. -->
 
+Lernende (Sekundarstufe I, Geschichte) vergleichen die Bundesrepublik und die DDR 1949–1990 und erklären, wie die Friedliche Revolution 1989 zur Einheit führte. Sie ordnen Quellen ein, vergleichen Ost- und Westsicht und führen am Ende ein Zeitzeugeninterview.
+
+
 ## Key decisions
 
 <!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
 
+- Archetyp `explainer` (guess): Seiten mit Erklärung, Quellen und Übungen; kein Spiel.
+- Strang `geschichte/nachkriegszeit`, 12 Seiten für 12 Kompetenzen, 3 Kapitel + je 1 Sammel-Wiederholung (guess).
+- Komponenten nur G-01 (Zeitstrahl je Kapitel), G-02 (Karte Deutschland, Europa) und G-04 (Spannungskurve Ost-West); G-03 nicht, weil das Issue keinen Staatsaufbau verlangt (guess).
+- Deutsch und Englisch; Ost- und Westsicht stehen nebeneinander; SED-/Stasi-Quellen mit Kärtchen.
+
+
 ## Notes
 
 <!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+
+Strang geschichte/nachkriegszeit. Kompetenzen: Kap. 1 marktwirtschaft-und-planwirtschaft, wirtschaftswunder, aufarbeitung-der-ns-zeit, 68er-bewegung; Kap. 2 sed-diktatur, aufstand-17-juni-1953, mauerbau-1961, alltag-in-der-ddr; Kap. 3 entspannungspolitik, umbruch-in-osteuropa, friedliche-revolution, wiedervereinigung. Recap: doppelte-staatsgruendung, nachkriegsalltag, entnazifizierung, erinnerung-an-den-ns (Kap. 1); totalitaere-diktatur (Kap. 2); kuba-krise (Kap. 3).
+Didaktik: Doppelbiografie zweier erfundener Cousinen (Ost/West), Vergleichstabelle Ost-West wächst, Zeitzeugeninterviews als Leitquelle. Quellen: Bilder und Wortlaute über die Bilder-Session (Branch bilder/geschichte); nichts aus dem Gedächtnis zitieren. Umfang: Deutschland 1949–1990; Staatsgründung (#524) und Weltpolitik (#525) nur als Wiederholung. Sprachen: de, en.
+Belege: Zahlen und Zitate nur mit Nachweis; sonst weglassen.
+
 
 ## Explore
 
@@ -39,32 +53,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-<!-- archetype: explore -->
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-<!-- archetype: explore-structure -->
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Auftrag des Orchestrators: autonom bis zum Vorschau-PR, Checkpoints melden statt warten (Bericht gesendet).
 
 ### Answers
 
@@ -91,16 +108,17 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-<!-- archetype: plan -->
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
@@ -109,7 +127,17 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- archetype: content-method -->
+
+- Muster je Seite: Szene der Cousine (erfunden) → Leitfrage → Quelle mit Kärtchen → Erklärung → Übungen (Quelle einordnen, Grund nennen, Ost/West-Sicht unterscheiden, `ordering` ohne Zahlen, `matching`).
+- Zeitstrahl `ZeitstrahlAnzeige` (Maßstab gross) am Anfang jedes Kapitels; Karte Deutschland (Zonen, Grenze) auf der Mauerseite und der Einheitsseite; Spannungskurve G-04 auf der Entspannungsseite.
+- Vergleichstabelle als `table` auf mehreren Seiten (Wirtschaft, Politik, Alltag, Jugend), am Ende Rückblick.
+- Bilder aus `src/images/` mit Nachweis (aus nachweis.yaml); Zitate aus texte.yaml.
+- Weitere Kapitel: neue Seite in chapter.yaml, gleiche Abschnitts-Ids (einstieg, quelle, erklaerung, uebung).
+- Engagement je Seite: Einstieg mit einer Frage zur Szene der Cousine (erfunden) oder zur Quelle; Wechsel Szene, Quelle, Erklärung, Übung; Belohnung: die Vergleichstabelle Ost–West wächst, jedes Kapitel endet mit Rückblick und Urteil zur Leitfrage; Geschichte: Katrin (West) und Anke (Ost), beide erfunden, gestützt auf Quellen.
+
+<!-- An explainer: per figure, model and component its learning action in two to four sentences
+(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
+page, which a link. -->
 
 ## Code
 
@@ -121,17 +149,27 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 ### Tasks
 
 - [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
-      `npx --no -- lernapps create --archetype <archetype>`.
+      `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-<!-- archetype: code-start -->
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Load skill `lernapps-explainer`.
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+      skill `lernapps-explainer` names for this app's content.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
+- [ ] Gerüst: app.yaml (strand geschichte/nachkriegszeit, de/en), Komponenten G-01 und G-02 kopieren, Kapitel 1 mit Sammel-Wiederholung und Musterseite Marktwirtschaft und Planwirtschaft (Zeitstrahl, Cousine, Quelle mit Kärtchen, Vergleichstabelle, Übungen).
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1: Seiten Wirtschaftswunder, Umgang mit der NS-Vergangenheit, 68er-Bewegung.
+- [ ] Kapitel 2: Wiederholung und Seiten SED-Diktatur, Aufstand 17. Juni 1953.
+- [ ] Kapitel 2: Seiten Mauerbau 1961 (mit Karte) und Alltag in der DDR.
+- [ ] Kapitel 3: Wiederholung und Seiten Entspannungspolitik (G-04) und Umbruch in Osteuropa (Karte Europa).
+- [ ] Kapitel 3: Seiten Friedliche Revolution, Deutsche Wiedervereinigung mit Rückblick und Zeitzeugeninterview.
+- [ ] Glossar, Selbsteinschätzung, Quellen und Bildnachweise, Gegenwartsbezug; Bilder und Wortlaute der Bilder-Session einbauen.
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
@@ -149,7 +187,8 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-<!-- archetype: commit-start -->
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
