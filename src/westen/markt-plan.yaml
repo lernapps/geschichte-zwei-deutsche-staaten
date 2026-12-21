@@ -162,7 +162,7 @@ blocks:
           - { de: Osten, en: East }
         rowHeaders: true
         rows:
-          - - { de: "Wer entscheidet, was hergestellt wird?", en: "Who decides what is made?" }
+          - - { de: "Entscheidet", en: "Decides" }
             - { de: Firmen und Markt, en: Firms and the market }
             - { de: Staatlicher Plan, en: State plan }
           - - { de: Betriebe, en: Enterprises }
@@ -288,6 +288,28 @@ blocks:
           {
             de: "In der DDR entschied der Staat vorher über Mengen und viele Preise.",
             en: "In the GDR the state decided beforehand on quantities and many prices.",
+          }
+      - type: ordering
+        id: weg-des-plans
+        text:
+          de: "Bring die Schritte der Planwirtschaft in die Reihenfolge, in der sie ablaufen."
+          en: "Put the steps of the planned economy in the order in which they happen."
+        items:
+          - {
+              de: "Die Plankommission legt Mengen und Preise fest",
+              en: "The planning commission fixes quantities and prices",
+            }
+          - {
+              de: "Die volkseigenen Betriebe erhalten ihre Vorgaben",
+              en: "The people-owned firms receive their targets",
+            }
+          - { de: "Die Betriebe stellen die geplanten Waren her", en: "The firms make the planned goods" }
+          - { de: "Die Waren kommen in die Läden", en: "The goods come into the shops" }
+          - { de: "Waren, die nicht im Plan standen, fehlen", en: "Goods that were not in the plan are missing" }
+        explanation:
+          {
+            de: "Der Plan stand am Anfang. Was nicht eingeplant war, fehlte am Ende.",
+            en: "The plan came first. What was not planned for was missing at the end.",
           }
       - type: matching
         id: begriffe-zuordnen
