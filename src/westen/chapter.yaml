@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Wirtschaftswunder und Aufbruch im Westen", en: "Economic miracle and new beginnings in the west" }
+summary:
+  de: Katrin wächst im Westen auf. Du vergleichst die Wirtschaftsordnungen beider Staaten und erfährst, wie die Bundesrepublik mit der NS-Zeit umging.
+  en: Katrin grows up in the west. You compare the economic systems of both states and find out how the Federal Republic dealt with the Nazi past.
+pages: [das-brauchst-du, markt-plan]

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/nachkriegszeit
+title:
+  de: Zwei deutsche Staaten und die Einheit
+  en: Two German states and German unity
+intro:
+  de: |
+    Von 1949 bis 1990 gab es zwei deutsche Staaten: die Bundesrepublik im Westen und die DDR im Osten. Du lernst sie durch zwei **erfundene** Cousinen kennen: **Katrin** wächst im Westen auf, **Anke** im Osten. Ihre Geschichten stützen sich auf Quellen, aber die beiden gab es nicht wirklich. Echte Menschen kommen nur mit Worten aus Quellen vor. Eine Tabelle, die von Kapitel zu Kapitel wächst, vergleicht beide Staaten. Am Ende lernst du, wie man Zeitzeugen befragt.
+  en: |
+    From 1949 to 1990 there were two German states: the Federal Republic in the west and the GDR in the east. You get to know them through two **invented** cousins: **Katrin** grows up in the west, **Anke** in the east. Their stories rest on sources, but the two of them did not really exist. Real people appear only with words from sources. A table that grows from chapter to chapter compares the two states. At the end you learn how to question eyewitnesses.
+languages: [de, en]
+chapters: [westen]
+sources:
+  - title: { de: "Chronik der Mauer", en: "Chronicle of the Wall" }
+    url: https://www.chronik-der-mauer.de/
+  - title: { de: "17. Juni 1953 (bpb, Deutschlandradio, ZZF)", en: "17 June 1953 (bpb, Deutschlandradio, ZZF)" }
+    url: https://www.17juni53.de/
+  - title: { de: "German History in Documents and Images", en: "German History in Documents and Images" }
+    url: https://germanhistorydocs.org/
+  - title: { de: "Bundeskanzler-Willy-Brandt-Stiftung", en: "Federal Chancellor Willy Brandt Foundation" }
+    url: https://www.willy-brandt-biografie.de/

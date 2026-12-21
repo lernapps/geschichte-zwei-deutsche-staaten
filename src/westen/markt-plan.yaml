@@ -1,0 +1,350 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Marktwirtschaft und Planwirtschaft", en: "Market economy and planned economy" }
+description:
+  de: "Soziale Marktwirtschaft im Westen und Planwirtschaft im Osten vergleichen, mit zwei Quellen und einer Tabelle."
+  en: "Compare the social market economy in the west with the planned economy in the east, using two sources and a table."
+competencies: [marktwirtschaft-und-planwirtschaft]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Zwei Puppen, zwei Läden", en: "Two dolls, two shops" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer entschied in Ost und West, was hergestellt und verkauft wurde?**
+
+            Katrin und Anke sind **erfundene** Cousinen. Beide werden 1959 neun Jahre alt. Katrin sucht sich in Köln im Kaufhaus eine Puppe aus: Es gibt viele Modelle. Anke bekommt in Leipzig auch eine Puppe, aber ihre Mutter musste dafür in mehreren Läden fragen. Nach diesem Kapitel kannst du erklären, woran das lag.
+          en: |
+            **Key question: Who decided in east and west what was made and sold?**
+
+            Katrin and Anke are **invented** cousins. Both turn nine in 1959. In Cologne, Katrin picks a doll in the department store: there are many models. In Leipzig, Anke also gets a doll, but her mother had to ask in several shops. By the end of this chapter you can explain why.
+  - type: section
+    id: quelle
+    title: { de: Zwei Quellen nebeneinander, en: Two sources side by side }
+    blocks:
+      - type: figure
+        image: images/siebenjahrplan-karte-ddr-1959.jpg
+        alt:
+          {
+            de: "Rot-beige Plakatkarte der DDR mit vielen roten Symbolen für Bauvorhaben, links Balkendiagramme, oben der rote Titel.",
+            en: "Red and beige poster map of the GDR with many red symbols for building projects, bar charts on the left and a red title at the top.",
+          }
+        caption:
+          {
+            de: "Plakatkarte der SED zum Siebenjahrplan 1959: Bauvorhaben, die bis 1965 fertig sein sollten. Die SED war die Staatspartei der DDR.",
+            en: "SED poster map of the Seven-Year Plan, 1959: building projects to be finished by 1965. The SED was the ruling party of the GDR.",
+          }
+        source: "https://global.museum-digital.org/object/3385695"
+        author: "Parteihochschule Karl Marx; Zentralkomitee der SED, Abt. Agitation und Propaganda (Herausgeber)"
+        licence: "CC-BY-4.0"
+      - type: quote
+        text:
+          {
+            de: "Mit der wirtschaftspolitischen Wendung von der Zwangswirtschaft hin zur Marktwirtschaft haben wir mehr getan, als nur im engeren Sinne marktwirtschaftliche Maßnahmen getroffen.",
+            en: '"With the turn in economic policy from a controlled economy to a market economy we did more than take measures of market economy in the narrow sense." (own translation)',
+          }
+        origin:
+          {
+            author:
+              {
+                de: "Ludwig Erhard (Wirtschaftspolitiker, Bundeswirtschaftsminister)",
+                en: "Ludwig Erhard (economic politician, Federal Minister of Economics)",
+              },
+            work: { de: "Rede, 1948 (gedruckt 1957)", en: "Speech, 1948 (printed 1957)" },
+            year: 1957,
+          }
+        source: "https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/ghdi:document-5211"
+        licence: "gemeinfrei"
+      - type: table
+        caption:
+          { de: "Quellenkärtchen: Plakatkarte der SED (Ostsicht)", en: "Source card: SED poster map (eastern view)" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Plakat mit einer Karte der Bauvorhaben", en: "Poster with a map of building projects" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "SED, Abteilung für Werbung und Propaganda", en: "SED, department for advertising and propaganda" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1959", en: "1959" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für die Bevölkerung der DDR", en: "For the people of the GDR" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Sie sollte für den Plan werben und Stolz wecken",
+                en: "It was meant to advertise the plan and raise pride",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Überrest aus der Zeit, aber Werbung der Partei",
+                en: "A relic of its time, but advertising by the party",
+              }
+      - type: table
+        caption: { de: "Quellenkärtchen: Rede Erhards (Westsicht)", en: "Source card: Erhard speech (western view)" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Auszug aus einer Rede, später gedruckt", en: "Extract from a speech, printed later" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Ludwig Erhard, Wirtschaftsminister der Bundesrepublik",
+                en: "Ludwig Erhard, economics minister of the Federal Republic",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1948, gedruckt 1957", en: "1948, printed 1957" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Zuhörer und später für Leser", en: "For listeners and later for readers" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Er verteidigte die Wende zur Marktwirtschaft", en: "He defended the turn to a market economy" }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Überrest aus der Zeit, aber Rede eines Beteiligten",
+                en: "A relic of its time, but a speech by someone involved",
+              }
+  - type: section
+    id: erklaerung
+    title: { de: "Wer entscheidet über die Wirtschaft?", en: "Who decides about the economy?" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Soziale Marktwirtschaft** (Bundesrepublik): Unternehmen gehören Privatleuten. Sie entscheiden selbst, was sie herstellen. Die **Preise** entstehen auf dem Markt aus Angebot und Nachfrage. Der Staat sorgt für Regeln und für sozialen Ausgleich, zum Beispiel mit Renten. Vorher hatte im Juni 1948 die **Währungsreform** in den Westzonen neues Geld gebracht: Danach kamen Waren zurück in die Läden.
+
+            **Planwirtschaft** (DDR): Eine staatliche Plankommission legt in Plänen fest, was in welcher Menge hergestellt wird. Die großen Betriebe waren „volkseigen“ (**VEB**), also Staatsbesitz. Der Staat legte auch viele Preise fest. Das hielt Mieten und Brot billig. Aber der Plan passte oft nicht zu dem, was die Menschen wollten. So fehlten Waren, die nicht im Plan standen.
+
+            **Merke:** Die Plakatkarte zeigt, was die SED versprach, nicht, was in den Läden lag.
+          en: |
+            **Social market economy** (Federal Republic): companies belong to private owners. They decide themselves what to make. **Prices** come about on the market from supply and demand. The state sets rules and provides social balance, for example pensions. Before that, in June 1948 the **currency reform** in the western zones had brought new money: afterwards goods came back into the shops.
+
+            **Planned economy** (GDR): a state planning commission set out in plans what was made in what quantity. The big firms were "people-owned" (**VEB**), that is, state property. The state also fixed many prices. That kept rents and bread cheap. But the plan often did not match what people wanted. So goods that were not in the plan were missing.
+
+            **Note:** the poster map shows what the SED promised, not what was in the shops.
+      - type: definition
+        term: { de: Soziale Marktwirtschaft, en: Social market economy }
+        explanation:
+          de: Eine Wirtschaft mit privaten Betrieben und Preisen aus Angebot und Nachfrage, in der der Staat für Regeln und sozialen Ausgleich sorgt.
+          en: An economy with private firms and prices from supply and demand, in which the state provides rules and social balance.
+      - type: definition
+        term: { de: Planwirtschaft, en: Planned economy }
+        explanation:
+          de: Eine Wirtschaft, in der der Staat in Plänen festlegt, was hergestellt wird, und viele Preise bestimmt.
+          en: An economy in which the state decides in plans what is made, and fixes many prices.
+      - type: definition
+        term: { de: SED, en: SED }
+        explanation:
+          de: Die Sozialistische Einheitspartei Deutschlands, die Staatspartei der DDR.
+          en: The Socialist Unity Party of Germany, the ruling party of the GDR.
+      - type: table
+        caption: { de: "Vergleichstabelle Ost – West: Wirtschaft", en: "Comparison table east – west: economy" }
+        header:
+          - { de: Merkmal, en: Feature }
+          - { de: Westen, en: West }
+          - { de: Osten, en: East }
+        rowHeaders: true
+        rows:
+          - - { de: Entscheidung, en: Decision }
+            - { de: Firmen, en: Firms }
+            - { de: Staatlicher Plan, en: State plan }
+          - - { de: Betriebe, en: Firms }
+            - { de: Meist privat, en: Mostly private }
+            - { de: "Große Betriebe: VEB", en: "Big firms: VEB" }
+          - - { de: Preise, en: Prices }
+            - { de: Markt, en: Market }
+            - { de: Staat, en: State }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: plakat-einordnen
+        text:
+          de: "Die Plakatkarte der SED zeigt viele Bauvorhaben des Siebenjahrplans. Was kannst du aus ihr über die DDR-Wirtschaft schließen?"
+          en: "The SED poster map shows many building projects of the Seven-Year Plan. What can you conclude from it about the GDR economy?"
+        options:
+          - text:
+              {
+                de: "Was die SED für die Zukunft versprach; ob es erreicht wurde, sagt sie nicht",
+                en: "What the SED promised for the future; it does not say whether it was achieved",
+              }
+            correct: true
+            info:
+              {
+                de: "Ein Werbeplakat zeigt Absichten. Ob die Bauten fertig wurden, musst du mit anderen Quellen prüfen.",
+                en: "An advertising poster shows intentions. Whether the buildings were finished you must check with other sources.",
+              }
+          - text:
+              {
+                de: "Was bis 1965 in der DDR tatsächlich gebaut worden war",
+                en: "What had actually been built in the GDR by 1965",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Karte erschien 1959 und zeigt Geplantes, nicht Fertiges.",
+                en: "The map appeared in 1959 and shows plans, not finished work.",
+              }
+          - text:
+              {
+                de: "Welche Waren die Menschen in den Läden der DDR kaufen konnten",
+                en: "Which goods people could buy in the shops of the GDR",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Karte zeigt Bauvorhaben, keine Waren im Laden.",
+                en: "The map shows building projects, not goods in shops.",
+              }
+          - text:
+              {
+                de: "Wie zufrieden die Menschen in der DDR mit dem Plan waren",
+                en: "How satisfied people in the GDR were with the plan",
+              }
+            correct: false
+            info:
+              {
+                de: "Sie wurde von der Partei herausgegeben. Meinungen der Menschen zeigt sie nicht.",
+                en: "It was issued by the party. It does not show people's opinions.",
+              }
+        explanation:
+          {
+            de: "Bei jeder Quelle fragst du: Wer hat sie gemacht und warum? Ein Plakat der SED wirbt für die Pläne der SED.",
+            en: "With every source you ask: who made it and why? A poster of the SED advertises the plans of the SED.",
+          }
+      - type: multiple-choice
+        id: planwirtschaft-folgen
+        text:
+          de: "Welche Aussagen gehören zur Planwirtschaft der DDR? Wähle alle richtigen."
+          en: "Which statements belong to the planned economy of the GDR? Choose all correct ones."
+        options:
+          - text:
+              {
+                de: "Eine Plankommission legte fest, welche Mengen hergestellt wurden.",
+                en: "A planning commission set which quantities were made.",
+              }
+            correct: true
+            info: { de: "Das ist der Kern der Planwirtschaft.", en: "That is the core of the planned economy." }
+          - text:
+              {
+                de: "Der Staat bestimmte viele Preise, auch für Brot und Mieten.",
+                en: "The state fixed many prices, including bread and rents.",
+              }
+            correct: true
+            info: { de: "So blieben Grundbedarf und Miete billig.", en: "So basic goods and rents stayed cheap." }
+          - text:
+              {
+                de: "Preise entstanden frei aus Angebot und Nachfrage.",
+                en: "Prices came about freely from supply and demand.",
+              }
+            correct: false
+            info: { de: "Das beschreibt die Marktwirtschaft.", en: "That describes the market economy." }
+          - text:
+              {
+                de: "Waren, die nicht im Plan standen, fehlten oft in den Läden.",
+                en: "Goods that were not in the plan were often missing in the shops.",
+              }
+            correct: true
+            info:
+              {
+                de: "Der Plan passte nicht immer zu dem, was die Menschen suchten.",
+                en: "The plan did not always match what people were looking for.",
+              }
+          - text:
+              {
+                de: "Die Währungsreform von 1948 führte die Planwirtschaft ein.",
+                en: "The currency reform of 1948 introduced the planned economy.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Währungsreform brachte im Westen neues Geld und leitete die Marktwirtschaft ein.",
+                en: "The currency reform brought new money in the west and opened the way to the market economy.",
+              }
+        explanation:
+          {
+            de: "Planwirtschaft heißt: Der Staat entscheidet vorher über Mengen und viele Preise.",
+            en: "Planned economy means: the state decides beforehand on quantities and many prices.",
+          }
+      - type: matching
+        id: begriffe-zuordnen
+        text:
+          de: "Ordne jedem Begriff die passende Erklärung zu."
+          en: "Match each term to its explanation."
+        pairs:
+          - left: { de: Soziale Marktwirtschaft, en: Social market economy }
+            right:
+              {
+                de: "Preise entstehen auf dem Markt, der Staat sorgt für Ausgleich",
+                en: "Prices arise on the market, the state provides balance",
+              }
+          - left: { de: Planwirtschaft, en: Planned economy }
+            right:
+              {
+                de: "Der Staat legt in Plänen fest, was hergestellt wird",
+                en: "The state decides in plans what is made",
+              }
+          - left: { de: VEB, en: VEB }
+            right: { de: "Ein Betrieb, der dem Staat gehört", en: "A firm owned by the state" }
+          - left: { de: Währungsreform 1948, en: Currency reform 1948 }
+            right:
+              {
+                de: "Neues Geld in den Westzonen, danach wieder mehr Waren",
+                en: "New money in the western zones, then more goods again",
+              }
+        explanation:
+          {
+            de: "Alle vier Begriffe gehören zum Vergleich der beiden Wirtschaftsordnungen.",
+            en: "All four terms belong to the comparison of the two economic systems.",
+          }
+      - type: single-choice
+        id: urteil
+        text:
+          de: "Wer entschied in Ost und West, was hergestellt und verkauft wurde? Wähle die Antwort, die die Wirtschaftsordnungen richtig vergleicht."
+          en: "Who decided in east and west what was made and sold? Choose the answer that compares the economic systems correctly."
+        options:
+          - text:
+              {
+                de: "Im Westen entschieden Unternehmen und Markt, im Osten der staatliche Plan.",
+                en: "In the west firms and the market decided, in the east the state plan.",
+              }
+            correct: true
+            info: { de: "Das ist der Kern des Unterschieds.", en: "That is the core of the difference." }
+          - text:
+              {
+                de: "Im Westen entschied der Staat allein, im Osten die Kundinnen und Kunden.",
+                en: "In the west the state alone decided, in the east the customers.",
+              }
+            correct: false
+            info: { de: "Das ist vertauscht.", en: "That is the wrong way round." }
+          - text:
+              {
+                de: "In beiden Staaten entschied allein der Staat in Plänen.",
+                en: "In both states the state alone decided in plans.",
+              }
+            correct: false
+            info:
+              {
+                de: "Im Westen gab es private Betriebe und freie Preise.",
+                en: "In the west there were private firms and free prices.",
+              }
+          - text:
+              {
+                de: "In beiden Staaten entschieden allein die Unternehmen ohne Regeln.",
+                en: "In both states firms alone decided without rules.",
+              }
+            correct: false
+            info:
+              {
+                de: "Im Westen setzte der Staat Regeln, im Osten gab es kaum freie Betriebe.",
+                en: "In the west the state set rules, in the east there were hardly any free firms.",
+              }
+        explanation:
+          {
+            de: "Katrins Puppe stand zur Wahl, weil Händler auf Kunden reagierten. Ankes Mutter suchte, weil der Plan nicht jede Nachfrage abdeckte.",
+            en: "Katrin's doll was one of many because shops reacted to customers. Anke's mother searched because the plan did not cover every demand.",
+          }
