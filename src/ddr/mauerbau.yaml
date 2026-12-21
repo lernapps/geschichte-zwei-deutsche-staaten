@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Der Mauerbau 1961, en: The building of the Wall in 1961 }
 description:
-  de: "Erklären, warum die DDR 1961 die Mauer baute und was das für die Menschen bedeutete, mit Karte und drei Quellen."
+  de: "Erklären, warum die DDR 1961 die Mauer baute und was das für die Menschen bedeutete, mit Karte und vier Quellen."
   en: "Explain why the GDR built the Wall in 1961 and what it meant for people, with a map and three sources."
 competencies: [mauerbau-1961]
 blocks:
@@ -111,7 +111,10 @@ blocks:
                 de: "Er wollte Fluchtangst vermeiden und die Pläne verbergen",
                 en: "He wanted to avoid fear of escape and hide the plans",
               }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - {
                 de: "Überrest aus der Zeit, aber Sicht der Macht",
                 en: "A relic of its time, but the view of those in power",
@@ -160,7 +163,10 @@ blocks:
                 de: "Er begründete die Sperrung als Schutz vor dem Westen",
                 en: "It justified the closing as protection against the west",
               }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - {
                 de: "Überrest aus der Zeit, aber Rechtfertigung der Regierung",
                 en: "A relic of its time, but the government's justification",
@@ -203,7 +209,10 @@ blocks:
               }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es hält den Beginn der Absperrung fest", en: "It records the start of the sealing off" }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
       - type: quote
         text:
@@ -250,7 +259,10 @@ blocks:
             - { de: "Für das Fernsehpublikum", en: "For the television audience" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Er erinnerte an die Wut von 1961", en: "He recalled the anger of 1961" }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Tradition: spätere Erinnerung an 1961", en: "Tradition: a later memory of 1961" }
   - type: section
     id: erklaerung
@@ -287,7 +299,7 @@ blocks:
         options:
           - text:
               {
-                de: "Die DDR-Führung sagte öffentlich etwas anderes, als zwei Monate später geschah.",
+                de: "Ulbricht sagte öffentlich etwas, das zwei Monate später nicht mehr galt.",
                 en: "The GDR leadership said in public something other than what happened two months later.",
               }
             correct: true
@@ -298,33 +310,37 @@ blocks:
               }
           - text:
               {
-                de: "Die DDR-Führung hatte ihre Pläne zwischen Juni und August nicht geändert, sondern angekündigt.",
+                de: "Die Führung kündigte im Juni den Plan an, den sie im August umsetzte.",
                 en: "The GDR leadership had announced its plans, not changed them between June and August.",
               }
             correct: false
             info:
               {
-                de: "Im Juni bestritt Ulbricht den Plan ausdrücklich.",
+                de: "Im Juni bestritt Ulbricht ausdrücklich, dass es einen solchen Plan gebe.",
                 en: "In June Ulbricht explicitly denied the plan.",
               }
           - text:
               {
-                de: "Die Bundesregierung hatte die Mauer gefordert und die DDR gab nach.",
+                de: "Die Bundesregierung hatte eine Grenzsperre verlangt, die DDR setzte sie um.",
                 en: "The federal government had demanded the Wall and the GDR gave in.",
               }
             correct: false
             info:
               {
-                de: "Die Quellen sprechen vom Gegenteil: Der Westen hatte keinen Mauerbau gewollt.",
+                de: "Davon steht nichts in den Quellen.",
                 en: "The sources say the opposite: the west had not wanted a wall.",
               }
           - text:
               {
-                de: "Der Beschluss war eine Antwort auf Ulbrichts Äußerung aus dem Juni.",
+                de: "Ulbricht sagte im Juni die Wahrheit, die Lage änderte sich erst im Juli.",
                 en: "The decision was an answer to Ulbricht's statement from June.",
               }
             correct: false
-            info: { de: "Beide stammen von der DDR-Führung selbst.", en: "Both come from the GDR leadership itself." }
+            info:
+              {
+                de: "Der Beschluss zeigt: Der Plan lag im August vor, im Juni hatte Ulbricht ihn bestritten.",
+                en: "Both come from the GDR leadership itself.",
+              }
         explanation:
           {
             de: "Bei SED-Quellen fragst du auch: Was verschweigt die Quelle?",
@@ -352,14 +368,14 @@ blocks:
             info: { de: "Das schwächte die Wirtschaft.", en: "That weakened the economy." }
           - text:
               {
-                de: "Die westlichen Truppen hatten West-Berlin besetzt und bedrohten die DDR.",
-                en: "Western troops had occupied West Berlin and threatened the GDR.",
+                de: "Der Westen zahlte Menschen Geld, damit sie die DDR verließen.",
+                en: "The west paid people money to leave the GDR.",
               }
             correct: false
             info:
               {
-                de: "Das war die Begründung der SED, nicht der Grund.",
-                en: "That was the SED's justification, not the reason.",
+                de: "Das behauptete die SED, belegt ist es nicht.",
+                en: "That is what the SED claimed, it is not documented.",
               }
           - text: { de: "Die SED wollte ihre Macht sichern.", en: "The SED wanted to secure its power." }
             correct: true
@@ -370,12 +386,15 @@ blocks:
               }
           - text:
               {
-                de: "Der Aufstand vom 17. Juni 1953 hatte die Grenze geöffnet.",
-                en: "The uprising of 17 June 1953 had opened the border.",
+                de: "Die Sowjetunion hatte 1961 die Grenze zum Westen geöffnet.",
+                en: "In 1961 the Soviet Union had opened the border to the west.",
               }
             correct: false
             info:
-              { de: "Die Grenze in Berlin war schon vorher offen.", en: "The border in Berlin was open before then." }
+              {
+                de: "Die Grenze in Berlin war schon vorher offen, nicht erst 1961.",
+                en: "The border in Berlin was open before then, not only in 1961.",
+              }
         explanation:
           {
             de: "Abwanderung, fehlende Fachkräfte und die Sorge um die Macht hingen zusammen.",

@@ -43,8 +43,8 @@ blocks:
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
               {
-                de: "Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969, nach dem Zweiten Weltkrieg und vor der Teilung der Stadt Berlin durch die Mauer.",
-                en: "Timeline: this chapter runs from the currency reform in 1948 to 1969, after the Second World War and before the Wall divided the city of Berlin.",
+                de: "Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969, nach dem Zweiten Weltkrieg und umfasst die Jahre vor und nach dem Mauerbau 1961.",
+                en: "Timeline: this chapter runs from the currency reform in 1948 to 1969, after the Second World War and covers the years before and after the building of the Wall in 1961.",
               }
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
@@ -57,8 +57,8 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969, nach dem Zweiten Weltkrieg und vor der Teilung der Stadt Berlin durch die Mauer. Eingetragen: 1948 Währungsreform im Westen; 1949 Zwei deutsche Staaten; 1963 Auschwitz-Prozess beginnt; 1968 Studentenproteste."
-          en: "Timeline: this chapter runs from the currency reform in 1948 to 1969, after the Second World War and before the Wall divided the city of Berlin. Marked: 1948 Currency reform in the west; 1949 Two German states; 1963 Auschwitz trial begins; 1968 Student protests."
+          de: "Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969, nach dem Zweiten Weltkrieg und umfasst die Jahre vor und nach dem Mauerbau 1961. Eingetragen: 1948 Währungsreform im Westen; 1949 Zwei deutsche Staaten; 1963 Auschwitz-Prozess beginnt; 1968 Studentenproteste."
+          en: "Timeline: this chapter runs from the currency reform in 1948 to 1969, after the Second World War and covers the years before and after the building of the Wall in 1961. Marked: 1948 Currency reform in the west; 1949 Two German states; 1963 Auschwitz trial begins; 1968 Student protests."
       - type: text
         text:
           de: |

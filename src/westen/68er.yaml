@@ -110,7 +110,7 @@ blocks:
             - Sie wollten Reformen an den Hochschulen und mehr Mitbestimmung.
             - Sie wandten sich gegen die **Notstandsgesetze**, die Grundrechte im Notfall einschränken konnten.
 
-            Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei einer Demonstration. Das radikalisierte viele. Im April 1968 wurde auf Rudi Dutschke geschossen. Die Bewegung veränderte, wie Menschen miteinander umgingen: weniger Gehorsam, mehr Fragen. Frauenbewegung und Umweltbewegung bauten darauf auf. Eine kleine Gruppe ging später zur Gewalt über, die **RAF**.
+            Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei einer Demonstration. Das radikalisierte viele. Im April 1968 wurde auf Rudi Dutschke geschossen. Im Mai 1968 beschloss der Bundestag die Notstandsgesetze. Die Bewegung veränderte, wie Menschen miteinander umgingen: weniger Gehorsam, mehr Fragen. Frauenbewegung und Umweltbewegung bauten darauf auf. Eine kleine Gruppe ging später zur Gewalt über, die „Rote Armee Fraktion“ (**RAF**).
 
             **Merke:** Brandts Satz „Mehr Demokratie wagen“ nahm die Forderung nach Beteiligung auf, ohne die Gewalt zu billigen.
           en: |
@@ -121,7 +121,7 @@ blocks:
             - They wanted reforms at universities and more say.
             - They opposed the **emergency laws**, which could restrict basic rights in an emergency.
 
-            On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in Berlin. That radicalised many. In April 1968 Rudi Dutschke was shot at. The movement changed how people dealt with each other: less obedience, more questions. The women's movement and the environmental movement built on it. A small group later turned to violence, the **RAF**.
+            On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in Berlin. That radicalised many. In April 1968 Rudi Dutschke was shot at. In May 1968 the Bundestag passed the emergency laws. The movement changed how people dealt with each other: less obedience, more questions. The women's movement and the environmental movement built on it. A small group later turned to violence, the **RAF**.
 
             **Note:** Brandt's sentence "Dare more democracy" took up the demand for participation without approving of violence.
       - type: definition
@@ -140,7 +140,7 @@ blocks:
           en: "Match each cause of the protests to the matching demand."
         pairs:
           - left: { de: Vietnamkrieg, en: Vietnam War }
-            right: { de: "Ende der Unterstützung des Krieges durch die USA", en: "An end to the USA's war effort" }
+            right: { de: "Die USA sollen ihren Krieg beenden", en: "The USA should end its war" }
           - left: { de: "Schweigen der Elterngeneration", en: "Silence of the parents' generation" }
             right:
               {
@@ -165,24 +165,24 @@ blocks:
         options:
           - text:
               {
-                de: "Bürgerinnen und Bürger sollten stärker beteiligt und besser informiert werden.",
+                de: "Bürgerinnen und Bürger sollten mehr Mitverantwortung bekommen.",
                 en: "Citizens were to be more involved and better informed.",
               }
             correct: true
             info:
               {
-                de: "Das sagt der Text: Mitverantwortung ermutigen und Arbeitsweise öffnen.",
+                de: "Das steht im Auszug: Mitverantwortung ermutigen und die Arbeitsweise öffnen.",
                 en: "The text says: encourage shared responsibility and open up the way of working.",
               }
           - text:
               {
-                de: "Die Regierung wollte die Proteste der Studierenden verbieten.",
+                de: "Die Regierung wollte den Protest in feste Bahnen lenken und beschränken.",
                 en: "The government wanted to ban the students' protests.",
               }
             correct: false
             info:
               {
-                de: "Brandt nahm die Forderung nach Beteiligung teilweise auf.",
+                de: "Brandt sprach von mehr Beteiligung, nicht von Verboten.",
                 en: "Brandt partly took up the demand for participation.",
               }
           - text:
@@ -194,13 +194,13 @@ blocks:
             info: { de: "Davon ist in dem Auszug keine Rede.", en: "The extract does not mention that." }
           - text:
               {
-                de: "Die Bundesregierung wollte allein über wichtige Fragen entscheiden.",
+                de: "Die Regierung wollte wichtige Fragen vor allem unter Fachleuten klären.",
                 en: "The federal government wanted to decide important questions alone.",
               }
             correct: false
             info:
               {
-                de: "Das Gegenteil steht im Text: mehr Anhörungen und Beteiligung.",
+                de: "Im Auszug steht: Mitverantwortung ermutigen und Arbeitsweise öffnen.",
                 en: "The text says the opposite: more hearings and participation.",
               }
         explanation:
@@ -237,14 +237,14 @@ blocks:
         options:
           - text:
               {
-                de: "Sie öffnete die Gesellschaft für Fragen und Mitbestimmung, doch eine kleine Gruppe wandte sich der Gewalt zu.",
+                de: "Sie öffnete die Gesellschaft für Fragen, doch eine kleine Gruppe wandte sich der Gewalt zu.",
                 en: "It opened society to questions and participation, but a small group turned to violence.",
               }
             correct: true
             info: { de: "Beides gehört zur Bilanz.", en: "Both belong to the balance." }
           - text:
               {
-                de: "Sie änderte nichts, weil die Regierung alle Forderungen ablehnte.",
+                de: "Sie änderte wenig, weil die Regierung fast alle Forderungen ablehnte.",
                 en: "It changed nothing because the government rejected all demands.",
               }
             correct: false
@@ -255,7 +255,7 @@ blocks:
               }
           - text:
               {
-                de: "Sie führte sofort zum Ende des Streits mit der Elterngeneration.",
+                de: "Sie beendete rasch den Streit mit der Elterngeneration über die NS-Zeit.",
                 en: "It led at once to the end of the quarrel with the parents' generation.",
               }
             correct: false
@@ -263,7 +263,7 @@ blocks:
               { de: "Der Streit über die NS-Zeit ging weiter.", en: "The argument about the Nazi period continued." }
           - text:
               {
-                de: "Sie war ein reiner Gewaltausbruch ohne politische Ziele.",
+                de: "Sie war vor allem ein Aufruhr gegen Autoritäten ohne klare Ziele.",
                 en: "It was a pure outbreak of violence without political aims.",
               }
             correct: false

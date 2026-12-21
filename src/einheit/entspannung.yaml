@@ -95,7 +95,10 @@ blocks:
                 de: "Er regelte das Verhältnis der beiden Staaten",
                 en: "It settled the relationship of the two states",
               }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Überrest aus der Zeit, ein amtlicher Text", en: "A relic of its time, an official text" }
       - type: figure
         image: images/brandt-paris-1971.jpg
@@ -129,7 +132,10 @@ blocks:
             - { de: "Für Zeitungen und Archive", en: "For newspapers and archives" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es hielt einen Auftritt des Kanzlers fest", en: "It recorded an appearance of the chancellor" }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
   - type: section
     id: erklaerung
@@ -138,13 +144,13 @@ blocks:
       - type: text
         text:
           de: |
-            Nach der Kubakrise wollten die Supermächte Spannungen mindern. In der Bundesrepublik setzte die Regierung Brandt ab 1969 auf **Entspannungspolitik**: Man sollte mit dem Osten reden, damit sich dort langfristig etwas ändert („Wandel durch Annäherung“). Die **Ostverträge** gehörten dazu: 1970 mit der Sowjetunion und mit Polen. Die Bundesrepublik akzeptierte die bestehenden Grenzen in Europa. 1972 folgte der **Grundlagenvertrag** mit der DDR. Beide Staaten erkannten einander als Staaten an, aber die Bundesrepublik hielt am Ziel der Einheit fest. 1975 unterschrieben 35 Staaten in Helsinki die KSZE-Schlussakte, die Menschenrechte und Grenzen betraf.
+            Nach der Kubakrise wollten die Supermächte USA und Sowjetunion Spannungen mindern. In der Bundesrepublik setzte die Regierung Brandt ab 1969 auf **Entspannungspolitik**: Man sollte mit dem Osten reden, damit sich dort langfristig etwas ändert („Wandel durch Annäherung“). Die **Ostverträge** gehörten dazu: im August 1970 der Moskauer Vertrag mit der Sowjetunion und im Dezember 1970 der Warschauer Vertrag mit Polen. Die Bundesrepublik verzichtete auf Gewalt und akzeptierte die bestehenden Grenzen in Europa, auch Polens Westgrenze. 1972 folgte der **Grundlagenvertrag** mit der DDR. Beide Staaten erkannten einander als Staaten an, aber die Bundesrepublik hielt am Ziel der Einheit fest. 1975 unterschrieben 35 Staaten in Helsinki die Schlussakte der „Konferenz über Sicherheit und Zusammenarbeit in Europa“ (KSZE). Sie betraf Menschenrechte und Grenzen.
 
             **Westsicht:** Die CDU/CSU kritisierte, die Verträge bestätigten die Teilung. **Ostsicht:** Die SED wollte Anerkennung und Handel, aber keine Öffnung. Menschen in der DDR beriefen sich später auf die Menschenrechte von Helsinki.
 
             **Merke:** Die Kurve zeigt eine Einschätzung der Lage, keine Messung.
           en: |
-            After the Cuban Missile Crisis the superpowers wanted to ease tensions. In the Federal Republic the Brandt government relied from 1969 on **détente**: people should talk to the east so that something would change there in the long run ("change through rapprochement"). The **Eastern treaties** were part of this: in 1970 with the Soviet Union and with Poland. The Federal Republic accepted the existing borders in Europe. In 1972 the **Basic Treaty** with the GDR followed. Both states recognised each other as states, but the Federal Republic held on to the aim of unity. In 1975, 35 states signed the CSCE Final Act in Helsinki, which dealt with human rights and borders.
+            After the Cuban Missile Crisis the superpowers wanted to ease tensions. In the Federal Republic the Brandt government relied from 1969 on **détente**: people should talk to the east so that something would change there in the long run ("change through rapprochement"). The **Eastern treaties** were part of this: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. The Federal Republic renounced force and accepted the existing borders in Europe, Poland's western border included. In 1972 the **Basic Treaty** with the GDR followed. Both states recognised each other as states, but the Federal Republic held on to the aim of unity. In 1975, 35 states signed the Final Act of the "Conference on Security and Co-operation in Europe" (CSCE) in Helsinki. It dealt with human rights and borders.
 
             **Western view:** The CDU/CSU criticised that the treaties confirmed the division. **Eastern view:** The SED wanted recognition and trade, but no opening. Later, people in the GDR referred to the human rights of Helsinki.
 
@@ -256,13 +262,13 @@ blocks:
       - type: true-false
         id: einheit-aufgegeben
         text:
-          de: "Mit dem Grundlagenvertrag gab die Bundesrepublik 1972 ihr Ziel der deutschen Einheit offiziell auf."
-          en: "With the Basic Treaty of 1972 the Federal Republic officially gave up its aim of German unity."
-        answer: false
+          de: "Der Grundlagenvertrag von 1972 erkannte die DDR als eigenen Staat an."
+          en: "The Basic Treaty of 1972 recognised the GDR as a state of its own."
+        answer: true
         explanation:
           {
-            de: "Die Bundesrepublik erkannte die DDR als Staat an, hielt aber an der Einheit als Ziel fest und erklärte das ausdrücklich.",
-            en: "The Federal Republic recognised the GDR as a state but held on to unity as an aim and said so explicitly.",
+            de: "Das war der Kern des Vertrags. Die Bundesrepublik hielt trotzdem an der Einheit als Ziel fest und erklärte das ausdrücklich.",
+            en: "That was the core of the treaty. The Federal Republic nevertheless held on to unity as an aim and said so explicitly.",
           }
       - type: ordering
         id: vertragsfolge
@@ -283,38 +289,38 @@ blocks:
         options:
           - text:
               {
-                de: "Besuche von Westdeutschen in der DDR wurden möglich, wie Katrins Reise nach Leipzig.",
+                de: "Westdeutsche konnten Verwandte in der DDR besuchen.",
                 en: "Visits by West Germans to the GDR became possible, like Katrin's trip to Leipzig.",
               }
             correct: true
             info:
               {
-                de: "Mehr Kontakte machten die Teilung für Familien erträglicher.",
+                de: "Mehr Kontakte machten die Teilung für Familien leichter zu ertragen.",
                 en: "More contacts made the division more bearable for families.",
               }
           - text:
               {
-                de: "Die DDR erkannte durch den Vertrag das Grundgesetz an.",
+                de: "Die DDR erkannte durch den Vertrag das Grundgesetz als ihre Verfassung an.",
                 en: "By the treaty the GDR recognised the Basic Law.",
               }
             correct: false
             info: { de: "Davon steht nichts im Vertrag.", en: "The treaty says nothing of that." }
           - text:
               {
-                de: "Die Mauer wurde durch den Vertrag sofort geöffnet.",
+                de: "Die Mauer wurde durch den Vertrag für Besuche vollständig geöffnet.",
                 en: "The Wall was opened at once by the treaty.",
               }
             correct: false
             info: { de: "Die Mauer blieb bis 1989 geschlossen.", en: "The Wall stayed closed until 1989." }
           - text:
               {
-                de: "Die SED durfte danach freie Wahlen verbieten.",
+                de: "Die SED musste danach freie Wahlen zulassen.",
                 en: "Afterwards the SED was allowed to ban free elections.",
               }
             correct: false
             info:
               {
-                de: "Es gab auch vorher keine freien Wahlen in der DDR.",
+                de: "Der Vertrag verlangte keine freien Wahlen.",
                 en: "There were no free elections in the GDR before either.",
               }
         explanation:

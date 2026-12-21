@@ -12,13 +12,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: Warum konnte 1989 in Osteuropa geschehen, was vorher mit Panzern beendet worden war?**
+            **Leitfrage: Warum waren 1989 in Osteuropa Umstürze möglich, die früher mit Panzern gestoppt wurden?**
 
-            Im Sommer 1989 hört Anke (erfunden) mit ihrem Mann abends West-Radio. Sie erfahren, dass Ungarn seine Grenze zu Österreich öffnet. Ihr Nachbar ist schon weg. Wie kann das sein? Die Sowjetunion hat doch 1953 Panzer geschickt.
+            Im Sommer 1989 hört Anke (erfunden) mit ihrem Mann abends West-Radio. Sie erfahren, dass Ungarn seine Grenze zu Österreich öffnet. Ihr Nachbar ist schon weg. Wie kann das sein? Die Sowjetunion hat doch früher Panzer geschickt.
           en: |
-            **Key question: Why could in 1989 in Eastern Europe happen what had been ended with tanks before?**
+            **Key question: Why were upheavals possible in Eastern Europe in 1989 that had been stopped with tanks before?**
 
-            In the summer of 1989 Anke (invented) listens to western radio in the evening with her husband. They learn that Hungary is opening its border to Austria. Their neighbour is already gone. How can that be? The Soviet Union sent tanks in 1953.
+            In the summer of 1989 Anke (invented) listens to western radio in the evening with her husband. They learn that Hungary is opening its border to Austria. Their neighbour is already gone. How can that be? The Soviet Union sent tanks before.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -120,7 +120,10 @@ blocks:
                 de: "Er kündigte an, dass die Sowjetunion andere Wege nicht mehr erzwingen würde",
                 en: "He announced that the Soviet Union would no longer force other paths",
               }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Überrest aus der Zeit, ein amtlicher UN-Text", en: "A relic of its time, an official UN text" }
   - type: section
     id: erklaerung
@@ -129,7 +132,7 @@ blocks:
       - type: text
         text:
           de: |
-            Seit 1985 führte **Michail Gorbatschow** die Sowjetunion. Er wollte das Land mit **Glasnost** (Offenheit) und **Perestroika** (Umbau) erneuern, weil die Wirtschaft schwach war. 1988 sagte er vor der UNO, jedes Volk habe Wahlfreiheit. Das hieß: Die Sowjetunion würde keine Panzer mehr schicken, um andere Staaten des Ostblocks zu zwingen.
+            Seit 1985 führte **Michail Gorbatschow** als Generalsekretär der Kommunistischen Partei (KPdSU) die Sowjetunion. Er wollte das Land mit **Glasnost** (Offenheit) und **Perestroika** (Umbau) erneuern, weil die Wirtschaft schwach war. 1988 sagte er vor der UNO, jedes Volk habe Wahlfreiheit. Das hieß: Die Sowjetunion würde keine Panzer mehr schicken, um andere Staaten des Ostblocks zu zwingen.
 
             In **Polen** hatte die Gewerkschaft Solidarność jahrelang Druck gemacht. Im Juni 1989 gab es eine teilweise freie Wahl, die sie gewann. In **Ungarn** begann der Abbau der Grenzanlagen; im September 1989 durften DDR-Bürger nach Österreich ausreisen. In der **Tschechoslowakei** stürzte im November 1989 die „Samtene Revolution“ die Regierung ohne Gewalt. In **Rumänien** endete die Diktatur im Dezember 1989 mit Gewalt.
 
@@ -172,25 +175,25 @@ blocks:
               }
           - text:
               {
-                de: "Die Staaten sollten dem Westen beitreten und die NATO verlassen.",
-                en: "The states were to join the west and leave NATO.",
+                de: "Die Staaten sollten bei jeder Reform die Zustimmung Moskaus einholen.",
+                en: "The states were to obtain Moscow's approval for every reform.",
               }
             correct: false
             info:
               {
-                de: "Die Rede sprach von Wahlfreiheit, nicht von Beitritten.",
-                en: "The speech spoke of freedom of choice, not of joining.",
+                de: "Gemeint war das Gegenteil: eigene Entscheidungen ohne Zwang.",
+                en: "The opposite was meant: decisions of their own without compulsion.",
               }
           - text:
               {
-                de: "Die Sowjetunion würde ihre Atomwaffen sofort abgeben.",
-                en: "The Soviet Union would hand over its nuclear weapons at once.",
+                de: "Die Sowjetunion wollte die DDR unbedingt als Verbündete retten.",
+                en: "The Soviet Union wanted to save the GDR as an ally at all costs.",
               }
             correct: false
-            info: { de: "Davon war in dem Satz keine Rede.", en: "The sentence did not mention that." }
+            info: { de: "Davon sagt der Satz nichts.", en: "The sentence says nothing of that." }
           - text:
               {
-                de: "Die Staaten des Ostblocks mussten ihre Politik jetzt mehr abstimmen.",
+                de: "Die Staaten des Ostblocks sollten ihre Politik enger mit Moskau abstimmen.",
                 en: "The states of the eastern bloc now had to coordinate their policies more.",
               }
             correct: false
@@ -241,8 +244,8 @@ blocks:
       - type: true-false
         id: panzer
         text:
-          de: "1989 schickte die Sowjetunion wie 1953 Panzer, um Aufstände in Osteuropa niederzuschlagen."
-          en: "In 1989 the Soviet Union sent tanks, as in 1953, to put down uprisings in Eastern Europe."
+          de: "Die Sowjetunion schickte 1989 Panzer nach Prag, um die Samtene Revolution zu stoppen."
+          en: "In 1989 the Soviet Union sent tanks to Prague to stop the Velvet Revolution."
         answer: false
         explanation:
           {
@@ -266,19 +269,20 @@ blocks:
               { de: "Menschen demonstrierten und forderten Reformen.", en: "People demonstrated and demanded reforms." }
             correct: true
             info: { de: "Der Druck von unten war nötig.", en: "Pressure from below was necessary." }
-          - text: { de: "Die NATO marschierte in den Ostblock ein.", en: "NATO marched into the eastern bloc." }
+          - text:
+              {
+                de: "Die Bundesrepublik zahlte dem Ostblock Geld für die Öffnung.",
+                en: "The Federal Republic paid the eastern bloc money for opening up.",
+              }
             correct: false
-            info: { de: "Es gab keinen militärischen Einmarsch.", en: "There was no military invasion." }
+            info: { de: "Dafür gibt es keine Belege.", en: "There is no evidence for that." }
           - text: { de: "Die Wirtschaft des Ostblocks war schwach.", en: "The economy of the eastern bloc was weak." }
             correct: true
             info: { de: "Das trieb Gorbatschow zu Reformen.", en: "That drove Gorbachev to reforms." }
           - text:
-              {
-                de: "Die Staaten des Ostblocks traten freiwillig dem Westen bei.",
-                en: "The states of the eastern bloc joined the west voluntarily.",
-              }
+              { de: "Gorbatschow wollte den Ostblock auflösen.", en: "Gorbachev wanted to dissolve the eastern bloc." }
             correct: false
-            info: { de: "Das geschah erst später und nicht sofort.", en: "That happened later and not at once." }
+            info: { de: "Er wollte ihn erneuern, nicht auflösen.", en: "He wanted to renew it, not dissolve it." }
         explanation:
           {
             de: "Schwäche, Reformen von oben und Protest von unten kamen zusammen.",

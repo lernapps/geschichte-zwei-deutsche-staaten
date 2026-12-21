@@ -70,7 +70,10 @@ blocks:
                 de: "Sie wollten die Erhöhung der Arbeitsnormen verhindern",
                 en: "They wanted to stop the increase of work norms",
               }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
       - type: quote
         text:
@@ -113,7 +116,10 @@ blocks:
             - { de: "Für Leserinnen und Leser eines Sammelbandes", en: "For readers of a collected volume" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Erinnerung an einen Tag festhalten", en: "To record the memory of a day" }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - {
                 de: "Tradition: später aufgeschrieben, aus der Erinnerung",
                 en: "Tradition: written down later, from memory",
@@ -131,7 +137,7 @@ blocks:
 
             **Ostsicht:** Die SED nannte den Aufstand einen „faschistischen Putschversuch“, den der Westen gesteuert habe.
 
-            **Westsicht:** In der Bundesrepublik wurde der 17. Juni ein Feiertag, der **Tag der deutschen Einheit**. Heute sieht die Forschung einen Aufstand von Arbeitern, der aus Protest gegen Normen zu einer Forderung nach Freiheit wurde.
+            **Westsicht:** In der Bundesrepublik wurde der 17. Juni bis 1990 ein Feiertag, der „Tag der deutschen Einheit“. Heute sieht die Forschung einen Aufstand von Arbeitern, der aus Protest gegen Normen zu einer Forderung nach Freiheit wurde.
 
             **Merke:** Die Resolution stammt von vor dem Aufstand, der Bericht erst von später.
           en: |
@@ -141,7 +147,7 @@ blocks:
 
             **Eastern view:** The SED called the uprising a "fascist coup attempt" steered by the west.
 
-            **Western view:** In the Federal Republic 17 June became a public holiday, the **Day of German Unity**. Today research sees an uprising of workers that grew from a protest against norms into a demand for freedom.
+            **Western view:** In the Federal Republic 17 June became a public holiday until 1990, the "Day of German Unity". Today research sees an uprising of workers that grew from a protest against norms into a demand for freedom.
 
             **Note:** The resolution dates from before the uprising, the account only from later.
       - type: definition
@@ -168,8 +174,8 @@ blocks:
           - { de: "Sowjetische Panzer beenden den Aufstand", en: "Soviet tanks end the uprising" }
         explanation:
           {
-            de: "Von der Norm im Mai über den 16. Juni zum Aufstand am 17. Juni.",
-            en: "From the norm in May via 16 June to the uprising on 17 June.",
+            de: "Von der Normenerhöhung über den 16. Juni zum Aufstand am 17. Juni.",
+            en: "From the rise in norms via 16 June to the uprising on 17 June.",
           }
       - type: single-choice
         id: quellen-vergleich
@@ -179,7 +185,7 @@ blocks:
         options:
           - text:
               {
-                de: "Die Resolution entstand vor dem Aufstand, der Bericht wurde erst 2004 veröffentlicht und beruht auf Erinnerung.",
+                de: "Die Resolution entstand vor dem Aufstand, der Bericht erschien 2004 und beruht auf Erinnerung.",
                 en: "The resolution was written before the uprising, the account was only published in 2004 and rests on memory.",
               }
             correct: true
@@ -190,7 +196,7 @@ blocks:
               }
           - text:
               {
-                de: "Die Resolution ist eine spätere Darstellung, der Bericht stammt vom Juni 1953.",
+                de: "Die Resolution ist ein später verfasster Text, der Bericht trägt das Datum Juni 1953.",
                 en: "The resolution is a later account, the report dates from June 1953.",
               }
             correct: false
@@ -201,8 +207,8 @@ blocks:
               }
           - text:
               {
-                de: "Beide sind Berichte der SED, die den Aufstand rechtfertigen sollten.",
-                en: "Both are SED reports meant to justify the crackdown.",
+                de: "Beide sind Berichte der SED, die ihr Vorgehen gegen den Aufstand rechtfertigen sollten.",
+                en: "Both are SED reports meant to justify its action against the uprising.",
               }
             correct: false
             info:
@@ -212,7 +218,7 @@ blocks:
               }
           - text:
               {
-                de: "Beide stammen von westlichen Journalisten, die den Aufstand beobachteten.",
+                de: "Beide stammen von westlichen Journalisten, die den Aufstand beobachteten und beschrieben.",
                 en: "Both come from western journalists who observed the uprising.",
               }
             correct: false
@@ -309,14 +315,14 @@ blocks:
               }
           - text:
               {
-                de: "Die Regierung erfüllte alle Forderungen der Streikenden.",
+                de: "Die Regierung erfüllte alle wichtigen Forderungen der Streikenden.",
                 en: "The government met all demands of the strikers.",
               }
             correct: false
             info: { de: "Sie nahm nur die Normenerhöhung zurück.", en: "It only withdrew the increase of norms." }
           - text:
               {
-                de: "Die Streikenden zogen sich freiwillig und ohne Druck zurück.",
+                de: "Die Streikenden zogen sich nach Verhandlungen freiwillig zurück.",
                 en: "The strikers withdrew voluntarily and without pressure.",
               }
             correct: false
@@ -327,13 +333,13 @@ blocks:
               }
           - text:
               {
-                de: "Die Truppen der Bundesrepublik griffen auf Seiten der Regierung ein.",
+                de: "Die Truppen der Westmächte griffen auf Seiten der Regierung ein.",
                 en: "Troops of the Federal Republic intervened on the government's side.",
               }
             correct: false
             info:
               {
-                de: "Die Bundesrepublik griff nicht militärisch ein.",
+                de: "Die Westmächte griffen nicht militärisch ein.",
                 en: "The Federal Republic did not intervene militarily.",
               }
         explanation:

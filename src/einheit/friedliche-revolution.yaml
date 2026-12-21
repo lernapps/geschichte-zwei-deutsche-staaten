@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Die Friedliche Revolution 1989, en: The Peaceful Revolution of 1989 }
 description:
-  de: "Beschreiben, wie die Friedliche Revolution in der DDR 1989 zum Fall der Mauer führte, mit vier Quellen."
-  en: "Describe how the Peaceful Revolution in the GDR in 1989 led to the fall of the Wall, with four sources."
+  de: "Beschreiben, wie die Friedliche Revolution in der DDR 1989 zum Fall der Mauer führte, mit drei Quellen."
+  en: "Describe how the Peaceful Revolution in the GDR in 1989 led to the fall of the Wall, with three sources."
 competencies: [friedliche-revolution]
 blocks:
   - type: section
@@ -21,7 +21,7 @@ blocks:
             Anke (invented) is 39 and lives in Leipzig. On Monday, 9 October 1989 she walks through the city after work. Police and soldiers are everywhere. Her husband stays at home: "This could go wrong." Anke is unsure: should she go to the demonstration?
   - type: section
     id: quelle
-    title: { de: "Vier Quellen aus dem Herbst 1989", en: "Four sources from autumn 1989" }
+    title: { de: "Drei Quellen aus dem Herbst 1989", en: "Three sources from autumn 1989" }
     blocks:
       - type: quote
         text:
@@ -55,8 +55,8 @@ blocks:
             - { de: "Ein kurzer Aufruf, am 9. Oktober verbreitet", en: "A short appeal, spread on 9 October" }
           - - { de: "Wer?", en: "Who?" }
             - {
-                de: "Sechs Leipziger, darunter der Gewandhaus-Dirigent Kurt Masur, und drei SED-Funktionäre",
-                en: "Six people from Leipzig, among them the Gewandhaus conductor Kurt Masur and three SED officials",
+                de: "Sechs Leipziger, darunter der Dirigent Kurt Masur und drei SED-Funktionäre (zusammen sechs Personen)",
+                en: "Six people from Leipzig, among them the conductor Kurt Masur and three SED officials (six people in all)",
               }
           - - { de: "Wann?", en: "When?" }
             - { de: "9. Oktober 1989", en: "9 October 1989" }
@@ -67,7 +67,10 @@ blocks:
                 de: "Sie sollten Gewalt verhindern und einen Dialog beginnen",
                 en: "They wanted to prevent violence and start a dialogue",
               }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
       - type: figure
         image: images/montagsdemo-transparent-bald-ddrepublik-1989.jpg
@@ -104,7 +107,10 @@ blocks:
             - { de: "Für die Demonstration auf der Straße", en: "For the demonstration in the street" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es drückte eine Forderung der Straße aus", en: "It expressed a demand of the street" }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
       - type: quote
         text:
@@ -150,7 +156,10 @@ blocks:
             - { de: "Für Journalisten und das Fernsehpublikum", en: "For journalists and the television audience" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Er sollte eine neue Reiseregelung bekannt geben", en: "He was to announce a new travel rule" }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - {
                 de: "Überrest aus der Zeit, aber unsicher vorgetragen",
                 en: "A relic of its time, but delivered uncertainly",
@@ -193,15 +202,15 @@ blocks:
           en: "Put the events of autumn 1989 in the right order."
         items:
           - { de: "DDR-Bürger fliehen über Ungarn in den Westen", en: "GDR citizens flee west via Hungary" }
-          - { de: "Etwa 70 000 Menschen ziehen durch Leipzig", en: "About 70,000 people march through Leipzig" }
+          - {
+              de: "Tausende Menschen ziehen friedlich durch Leipzig",
+              en: "Thousands of people march peacefully through Leipzig",
+            }
           - {
               de: "Honecker tritt als Staats- und Parteichef zurück",
               en: "Honecker resigns as head of state and party",
             }
-          - {
-              de: "Hunderttausende demonstrieren in Ost-Berlin",
-              en: "Hundreds of thousands demonstrate in East Berlin",
-            }
+          - { de: "Sehr viele Menschen demonstrieren in Ost-Berlin", en: "Very many people demonstrate in East Berlin" }
           - { de: "Schabowski gibt die neue Reiseregelung bekannt", en: "Schabowski announces the new travel rule" }
         explanation:
           {
@@ -211,23 +220,23 @@ blocks:
       - type: single-choice
         id: schabowski
         text:
-          de: "Im Transkript der Pressekonferenz antwortet Schabowski auf die Frage, ab wann die Regelung gilt, mit „sofort, unverzüglich“ und blättert dabei in seinen Papieren. Was zeigt das?"
-          en: 'In the transcript of the press conference Schabowski answers the question from when the rule applies with "immediately, without delay" while leafing through his papers. What does that show?'
+          de: "Auf die Frage, ab wann die Reiseregelung gilt, antwortete Schabowski: „sofort, unverzüglich“. Was sagt dieser Satz über den Moment der Öffnung?"
+          en: 'Asked from when the travel rule applied, Schabowski answered: "immediately, without delay". What does this sentence say about the moment of the opening?'
         options:
           - text:
               {
-                de: "Er war schlecht vorbereitet, und die Öffnung geschah schneller als geplant.",
+                de: "Er kannte den Termin nicht genau, und die Öffnung kam früher als geplant.",
                 en: "He was poorly prepared, and the opening happened faster than planned.",
               }
             correct: true
             info:
               {
-                de: "Das Transkript zeigt Unsicherheit und eine Frage zum Inkrafttreten, die er nicht kannte.",
+                de: "Die Regel sollte erst am nächsten Tag gelten, und er hatte den Termin offenbar nicht im Kopf.",
                 en: "The transcript shows uncertainty and a question about the start date he did not know.",
               }
           - text:
               {
-                de: "Er wollte absichtlich die Mauer öffnen und handelte nach Plan.",
+                de: "Er wollte den Termin bewusst vorverlegen, und das SED-Politbüro wusste davon.",
                 en: "He deliberately wanted to open the Wall and acted according to plan.",
               }
             correct: false
@@ -238,14 +247,14 @@ blocks:
               }
           - text:
               {
-                de: "Er wollte die Menschen beruhigen und Reisen weiter verbieten.",
+                de: "Er wollte die Reisen weiter verbieten, solange der Ministerrat nicht zustimmt.",
                 en: "He wanted to calm people and to keep banning travel.",
               }
             correct: false
-            info: { de: "Er kündigte Reisen an, nicht ein Verbot.", en: "He announced travel, not a ban." }
+            info: { de: "Er kündigte Reisen an, kein Verbot.", en: "He announced travel, not a ban." }
           - text:
               {
-                de: "Er sprach als Sprecher der Bundesregierung und drängte auf Reisefreiheit.",
+                de: "Er sprach für die Bundesregierung und drängte den Osten, die Grenze zu öffnen.",
                 en: "He spoke as a spokesman of the federal government and pressed for freedom to travel.",
               }
             correct: false
@@ -281,14 +290,14 @@ blocks:
               }
           - text:
               {
-                de: "Die Sowjetunion schickte Panzer, um die DDR zu stützen.",
+                de: "Die Sowjetunion zwang die SED zum Rücktritt.",
                 en: "The Soviet Union sent tanks to support the GDR.",
               }
             correct: false
-            info: { de: "Sie griff nicht ein.", en: "It did not intervene." }
+            info: { de: "Sie griff nicht ein und zwang auch niemanden zum Rücktritt.", en: "It did not intervene." }
           - text:
               {
-                de: "Eine unklar vorgetragene Reiseregelung am 9. November.",
+                de: "Eine missverständlich verkündete Reiseregelung am 9. November.",
                 en: "An unclearly presented travel rule on 9 November.",
               }
             correct: true
@@ -299,11 +308,15 @@ blocks:
               }
           - text:
               {
-                de: "Die Bundesregierung öffnete die Grenzen mit einem Befehl.",
+                de: "Honecker erlaubte am 9. Oktober freie Ausreise.",
                 en: "The federal government opened the borders with an order.",
               }
             correct: false
-            info: { de: "Die Grenzen öffnete die DDR.", en: "The GDR opened the borders." }
+            info:
+              {
+                de: "Honecker trat erst im Oktober zurück, ohne Ausreise zu erlauben.",
+                en: "The GDR opened the borders.",
+              }
         explanation:
           {
             de: "Flucht, Protest und ein Missverständnis kamen zusammen.",
@@ -312,10 +325,10 @@ blocks:
       - type: number
         id: tage
         text:
-          de: "Wie viele Tage lagen zwischen der Leipziger Demonstration am 9. Oktober 1989 und dem Fall der Mauer am 9. November 1989?"
+          de: "Wie viele Tage lagen zwischen der Leipziger Demonstration am 9. Oktober 1989 und dem Fall der Mauer am 9. November 1989? (Ein Fehler von einem Tag ist in Ordnung.)"
           en: "How many days lay between the Leipzig demonstration on 9 October 1989 and the fall of the Wall on 9 November 1989?"
         answer: 31
-        tolerance: 0
+        tolerance: 1
         unit: { de: Tage, en: days }
         explanation:
           {
@@ -330,7 +343,7 @@ blocks:
         options:
           - text:
               {
-                de: "Die Unterzeichner wollten zunächst Gespräche über Reformen, noch nicht das Ende der DDR.",
+                de: "Die Unterzeichner wünschten Gespräche über Reformen, noch kein Ende der DDR.",
                 en: "The signatories first wanted talks about reforms, not yet the end of the GDR.",
               }
             correct: true

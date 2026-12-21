@@ -51,7 +51,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Westen:** Die Alliierten hatten nach 1945 viele Nationalsozialisten überprüft. Das Verfahren hieß **Entnazifizierung**. In den 1950er-Jahren wollten viele einen **Schlussstrich** ziehen. Nicht wenige frühere Nationalsozialisten arbeiteten wieder in Behörden, Gerichten und Firmen. Zugleich zahlte die Bundesrepublik seit 1952 mit dem Luxemburger Abkommen Geld an Israel und später an Überlebende. Seit 1958 sammelte die Zentrale Stelle in Ludwigsburg Beweise gegen NS-Täter. Der **Frankfurter Auschwitz-Prozess** von 1963 bis 1965 machte den Massenmord vor Gericht öffentlich.
+            **Westen:** Die Alliierten hatten nach 1945 viele Nationalsozialisten überprüft (**Entnazifizierung**). In den 1950er-Jahren wollten viele einen **Schlussstrich** ziehen, also nicht mehr darüber reden. Nicht wenige frühere Nationalsozialisten arbeiteten wieder in Behörden, Gerichten und Firmen. Das war auch **Wiedergutmachung**: Die Bundesrepublik zahlte seit 1952 mit dem Luxemburger Abkommen Geld an Israel und später an Überlebende. Seit 1958 sammelte die Zentrale Stelle in Ludwigsburg Beweise gegen NS-Täter. Der **Frankfurter Auschwitz-Prozess** von 1963 bis 1965 machte den Massenmord vor Gericht öffentlich.
 
             **Osten:** Die DDR nannte sich einen **antifaschistischen** Staat. Sie sah sich als Erbe des Widerstands, vor allem des kommunistischen. Die Schuld suchte die SED beim Kapitalismus und beim Westen. Das entlastete die Menschen in der DDR, auch frühere Mitläufer. Die Verfolgung der Jüdinnen und Juden trat dabei zurück.
 
@@ -103,7 +103,7 @@ blocks:
         options:
           - text:
               {
-                de: "Viele wollten einen Schlussstrich, und frühere Nationalsozialisten saßen noch in Ämtern.",
+                de: "Viele wollten die Zeit ruhen lassen, und frühere Nationalsozialisten saßen noch in Ämtern.",
                 en: "Many wanted a final line, and former Nazis still sat in offices.",
               }
             correct: true
@@ -114,7 +114,7 @@ blocks:
               }
           - text:
               {
-                de: "Die Siegermächte hatten alle Prozesse für immer verboten.",
+                de: "Die Siegermächte hatten deutschen Gerichten solche Prozesse zunächst untersagt.",
                 en: "The victorious powers had banned all trials for ever.",
               }
             correct: false
@@ -125,7 +125,7 @@ blocks:
               }
           - text:
               {
-                de: "Es gab keine Akten und keine Zeugen, die die Taten belegen konnten.",
+                de: "Es gab zu wenige Akten und Zeugen, um die Taten zu belegen.",
                 en: "There were no files and no witnesses who could prove the crimes.",
               }
             correct: false
@@ -136,7 +136,7 @@ blocks:
               }
           - text:
               {
-                de: "Die Bundesrepublik hielt die Taten für weniger schlimm als die DDR.",
+                de: "Die Bundesregierung hielt die Taten für eine Sache der Alliierten.",
                 en: "The Federal Republic thought the crimes less serious than the GDR did.",
               }
             correct: false
@@ -176,7 +176,7 @@ blocks:
         options:
           - text:
               {
-                de: "Sie machte den Kapitalismus verantwortlich und stellte den kommunistischen Widerstand heraus.",
+                de: "Sie sah den Kapitalismus als Ursache und stellte den kommunistischen Widerstand heraus.",
                 en: "It blamed capitalism and put the communist resistance in the foreground.",
               }
             correct: true
@@ -187,7 +187,7 @@ blocks:
               }
           - text:
               {
-                de: "Sie zahlte als Erste Entschädigung an Israel und alle Überlebenden.",
+                de: "Sie zahlte als Erste Entschädigung an Israel und an Überlebende im Westen.",
                 en: "It was the first to pay compensation to Israel and all survivors.",
               }
             correct: false
@@ -198,18 +198,18 @@ blocks:
               }
           - text:
               {
-                de: "Sie ließ die NS-Zeit in der Schule ganz aus dem Unterricht heraus.",
+                de: "Sie ließ die NS-Zeit im Unterricht nur am Rand und ohne Schuldfragen vorkommen.",
                 en: "It left the Nazi period out of school lessons altogether.",
               }
             correct: false
             info:
               {
-                de: "In der DDR kam sie vor, aber mit der Deutung der SED.",
+                de: "In der DDR wurde sie gelehrt, aber mit der Deutung der SED.",
                 en: "In the GDR it was taught, but with the SED's reading.",
               }
           - text:
               {
-                de: "Sie sah die Schuld bei allen Deutschen gleichermaßen.",
+                de: "Sie sah die Schuld bei einzelnen Tätern und bei der ganzen Gesellschaft.",
                 en: "It saw the guilt in all Germans equally.",
               }
             correct: false

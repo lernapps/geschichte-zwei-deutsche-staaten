@@ -100,7 +100,10 @@ blocks:
             - { de: "Für das Fernsehpublikum", en: "For the television audience" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Er ordnete den Tag ein", en: "He put the day in context" }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
       - type: quote
         text:
@@ -152,7 +155,10 @@ blocks:
                 de: "Er legte die Grenzen des vereinten Deutschland fest",
                 en: "It fixed the borders of united Germany",
               }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Überrest aus der Zeit, ein amtlicher Text", en: "A relic of its time, an official text" }
       - type: figure
         image: images/abschiedszeremonie-stadtkommandanten-charlottenburg-1990.jpg
@@ -196,7 +202,10 @@ blocks:
                 de: "Es hielt das Ende der alliierten Rechte in Berlin fest",
                 en: "It recorded the end of Allied rights in Berlin",
               }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
   - type: section
     id: erklaerung
@@ -241,9 +250,9 @@ blocks:
           - - { de: Jugend, en: Youth }
             - { de: "Freie Vereine", en: "Free clubs" }
             - { de: "Pioniere und FDJ", en: "Pioneers and FDJ" }
-          - - { de: Ende, en: End }
-            - { de: "Besteht fort", en: "Continues" }
-            - { de: "1989 und 1990", en: "1989 and 1990" }
+          - - { de: Heute, en: Today }
+            - { de: "Gilt weiter", en: "Still in force" }
+            - { de: "Beendet 1990", en: "Ended 1990" }
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -322,7 +331,7 @@ blocks:
         options:
           - text:
               {
-                de: "Du prüfst, in welchem Text der Satz wirklich steht, und nennst diesen.",
+                de: "Du prüfst, in welchem Text der Satz wirklich steht, und nennst den Fundort.",
                 en: "You check in which text the sentence really appears and name that one.",
               }
             correct: true
@@ -333,27 +342,27 @@ blocks:
               }
           - text:
               {
-                de: "Du nimmst immer die bekannteste Zuschreibung, sie ist meist richtig.",
+                de: "Du nimmst die bekannteste Zuschreibung, denn sie wird oft wiederholt.",
                 en: "You always take the best-known attribution, it is usually right.",
               }
             correct: false
             info: { de: "Bekannt heißt nicht belegt.", en: "Well known does not mean documented." }
           - text:
               {
-                de: "Du lässt den Satz weg, weil Zitate nie sicher sind.",
+                de: "Du lässt den Satz weg, weil Zitate aus dem Fernsehen unsicher sind.",
                 en: "You leave the sentence out because quotations are never certain.",
               }
             correct: false
             info: { de: "Mit Belegen sind Zitate sicher nutzbar.", en: "With evidence quotations can be used safely." }
           - text:
               {
-                de: "Du schreibst ihn beiden Auftritten zu, damit niemand widerspricht.",
+                de: "Du schreibst ihn beiden Auftritten zu, weil Brandt ähnlich sprach.",
                 en: "You attribute it to both appearances so nobody objects.",
               }
             correct: false
             info:
               {
-                de: "Das wäre falsch, wenn er nur in einem steht.",
+                de: "Das wäre unrichtig, wenn er nur in einem steht.",
                 en: "That would be wrong if it appears in only one.",
               }
         explanation:
@@ -383,14 +392,15 @@ blocks:
             info: { de: "Die Einheit kostete viel Geld.", en: "Unity cost a lot of money." }
           - text:
               {
-                de: "Alle im Osten wünschten eine Rückkehr zur DDR.",
+                de: "Die meisten im Osten wünschten sich die DDR zurück.",
                 en: "Everyone in the east wished for a return to the GDR.",
               }
             correct: false
-            info: { de: "Die Meinungen waren sehr verschieden.", en: "Opinions varied greatly." }
-          - text: { de: "Alle im Westen lehnten die Einheit ab.", en: "Everyone in the west rejected unity." }
+            info:
+              { de: "Die Meinungen waren sehr verschieden, viele wollten die Einheit.", en: "Opinions varied greatly." }
+          - text: { de: "Die meisten im Westen lehnten die Einheit ab.", en: "Everyone in the west rejected unity." }
             correct: false
-            info: { de: "Viele feierten sie.", en: "Many celebrated it." }
+            info: { de: "Viele feierten sie und stimmten zu.", en: "Many celebrated it." }
         explanation:
           {
             de: "Erfahrungen unterschieden sich auch innerhalb von Ost und West.",
@@ -403,7 +413,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**: lebendig, aber persönlich. Eine gute Frage ist offen und führt nicht zu einer Antwort. Veröffentlichte Gespräche findest du zum Beispiel im Zeitzeugenportal des Hauses der Geschichte. Sprich auch mit Menschen in deiner Umgebung, die 1989 erlebt haben. Frage vorher, ob du ihre Antworten aufschreiben darfst.
+            **Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**: lebendig, aber persönlich. Eine gute Frage ist offen und gibt die Antwort nicht vor. Veröffentlichte Gespräche findest du zum Beispiel im Zeitzeugenportal des Hauses der Geschichte. Sprich auch mit Menschen in deiner Umgebung, die 1989 erlebt haben. Frage vorher, ob du ihre Antworten aufschreiben darfst.
           en: |
             **Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**: vivid, but personal. A good question is open and does not steer the answer. You can find published interviews, for example, in the eyewitness portal of the Haus der Geschichte. Also talk to people around you who lived through 1989. Ask first whether you may write down their answers.
       - type: multiple-choice
@@ -470,7 +480,7 @@ blocks:
         options:
           - text:
               {
-                de: "Ich nehme beides ernst und vergleiche mit weiteren Quellen.",
+                de: "Ich nehme beides ernst und suche weitere Quellen.",
                 en: "I take both seriously and compare with further sources.",
               }
             correct: true
@@ -481,14 +491,14 @@ blocks:
               }
           - text:
               {
-                de: "Ich glaube der Zeitzeugin, weil sie dabei war, und streiche das Lehrbuch.",
+                de: "Ich glaube der Zeitzeugin, weil sie dabei war, und prüfe nichts weiter.",
                 en: "I believe the eyewitness because she was there, and discard the textbook.",
               }
             correct: false
             info: { de: "Auch Zeitzeugen sehen nur einen Ausschnitt.", en: "Eyewitnesses too see only a part." }
           - text:
               {
-                de: "Ich glaube dem Lehrbuch, weil es gedruckt ist, und streiche die Erzählung.",
+                de: "Ich glaube dem Lehrbuch, weil es geprüft wurde, und prüfe nichts weiter.",
                 en: "I believe the textbook because it is printed, and discard the story.",
               }
             correct: false
@@ -499,7 +509,7 @@ blocks:
               }
           - text:
               {
-                de: "Ich frage nicht weiter, weil die Quellen sich widersprechen.",
+                de: "Ich lege beides zur Seite, weil sich die Quellen widersprechen.",
                 en: "I ask no further because the sources contradict each other.",
               }
             correct: false
@@ -520,6 +530,6 @@ blocks:
       - type: text
         text:
           de: |
-            Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. An der Bernauer Straße in Berlin erinnert die Gedenkstätte Berliner Mauer an die Teilung und an die Menschen, die dabei starben. Das Stasi-Unterlagen-Archiv bewahrt die Akten der Stasi, und Betroffene können sie einsehen. Das Grundgesetz sichert in Artikel 1 die Würde jedes Menschen und in Artikel 5 die Meinungsfreiheit. Beides fehlte in der DDR.
+            Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. An der Bernauer Straße in Berlin erinnert die Gedenkstätte Berliner Mauer an die Teilung und an die Menschen, die dabei starben. Das Stasi-Unterlagen-Archiv bewahrt die Akten der Stasi, und Betroffene können sie einsehen. Das Grundgesetz sichert in Artikel 1 die Würde jedes Menschen und in Artikel 5 die Meinungsfreiheit. In der DDR galt Kritik an der SED nicht als geschützt.
           en: |
-            **3 October** is the Day of German Unity, a public holiday. On Bernauer Straße in Berlin the Berlin Wall Memorial recalls the division and the people who died in it. The Stasi Records Archive keeps the Stasi files, and those affected can look at them. The Basic Law secures in Article 1 the dignity of every person and in Article 5 freedom of opinion. Both were lacking in the GDR.
+            **3 October** is the Day of German Unity, a public holiday. On Bernauer Straße in Berlin the Berlin Wall Memorial recalls the division and the people who died in it. The Stasi Records Archive keeps the Stasi files, and those affected can look at them. The Basic Law secures in Article 1 the dignity of every person and in Article 5 freedom of opinion. In the GDR criticism of the SED was not protected.

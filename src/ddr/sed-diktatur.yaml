@@ -65,7 +65,10 @@ blocks:
                 de: "Es zeigt den Parteiführer nah an den Arbeitern",
                 en: "It shows the party leader close to the workers",
               }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - {
                 de: "Überrest aus der Zeit, aber vom Staat gewollt",
                 en: "A relic of its time, but wanted by the state",
@@ -130,7 +133,7 @@ blocks:
       - type: multiple-choice
         id: merkmale
         text:
-          de: "Welche Merkmale der SED-Diktatur lassen sich belegen? Wähle alle richtigen."
+          de: "Welche Merkmale der SED-Diktatur lassen sich beweisen? Wähle alle richtigen."
           en: "Which features of the SED dictatorship can be documented? Choose all correct ones."
         options:
           - text:
@@ -146,14 +149,14 @@ blocks:
               }
           - text:
               {
-                de: "Gerichte und Presse konnten der Partei frei widersprechen.",
-                en: "Courts and press could freely contradict the party.",
+                de: "Die SED musste sich alle vier Jahre in freien Wahlen bewähren.",
+                en: "The SED had to prove itself in free elections every four years.",
               }
             correct: false
             info:
               {
-                de: "Presse und Rundfunk folgten der Parteilinie.",
-                en: "Press and broadcasting followed the party line.",
+                de: "Es gab keine Wahl zwischen Parteien, die Sitze waren vorher verteilt.",
+                en: "There was no choice between parties, the seats were distributed beforehand.",
               }
           - text:
               {
@@ -164,11 +167,15 @@ blocks:
             info: { de: "Das waren die inoffiziellen Mitarbeiter.", en: "These were the unofficial collaborators." }
           - text:
               {
-                de: "Die Regierung konnte durch Wahlen der Opposition abgelöst werden.",
-                en: "The government could be replaced by the opposition through elections.",
+                de: "Die Stasi war eine normale Polizei, die nur Verbrechen aufklärte.",
+                en: "The Stasi was a normal police force that only solved crimes.",
               }
             correct: false
-            info: { de: "Die SED ließ sich nicht abwählen.", en: "The SED could not be voted out." }
+            info:
+              {
+                de: "Die Stasi überwachte Menschen und sammelte Akten über sie.",
+                en: "The Stasi monitored people and collected files on them.",
+              }
           - text:
               {
                 de: "Die SED beanspruchte die Führung in Staat und Gesellschaft.",
@@ -190,7 +197,7 @@ blocks:
         options:
           - text:
               {
-                de: "Wie die Stasi den Nachbarn sah und was sie über ihn wissen wollte",
+                de: "Was die Stasi über den Nachbarn dachte und wissen wollte",
                 en: "How the Stasi saw the neighbour and what it wanted to know about him",
               }
             correct: true
@@ -201,7 +208,7 @@ blocks:
               }
           - text:
               {
-                de: "Dass der Nachbar tatsächlich gegen den Staat gearbeitet hat",
+                de: "Dass der Nachbar gegen den Staat gearbeitet hatte",
                 en: "That the neighbour really had worked against the state",
               }
             correct: false
@@ -212,7 +219,7 @@ blocks:
               }
           - text:
               {
-                de: "Wie die Mehrheit der Menschen in der DDR über ihn dachte",
+                de: "Dass die meisten Menschen in der DDR ihn so sahen",
                 en: "What the majority of people in the GDR thought of him",
               }
             correct: false
@@ -223,7 +230,7 @@ blocks:
               }
           - text:
               {
-                de: "Dass ein Gericht den Nachbarn schuldig gesprochen hatte",
+                de: "Dass ein Gericht den Nachbarn verurteilt hatte",
                 en: "That a court had found the neighbour guilty",
               }
             correct: false
@@ -278,37 +285,37 @@ blocks:
         options:
           - text:
               {
-                de: "Die Partei ließ sich durch keine Wahl abwählen.",
-                en: "The party could not be voted out by any election.",
+                de: "Eine Partei konnte nach der Verfassung nicht abgelöst werden.",
+                en: "According to the constitution no party could replace the ruling one.",
               }
             correct: true
             info: { de: "Das ist das Kernmerkmal einer Diktatur.", en: "That is the core feature of a dictatorship." }
           - text:
               {
-                de: "Der Staat gab Wohnungen und Kinderkrippenplätze zu niedrigen Preisen aus.",
-                en: "The state provided homes and nursery places at low prices.",
+                de: "Der Staat hatte eine Armee und eine Grenzpolizei.",
+                en: "The state had an army and a border police.",
               }
             correct: false
             info:
               {
-                de: "Das ist eine soziale Leistung, kein Merkmal einer Diktatur.",
-                en: "That is a social benefit, not a feature of a dictatorship.",
+                de: "Auch Demokratien haben Armeen und Grenzpolizei.",
+                en: "Democracies have armies and border police too.",
               }
           - text:
               {
-                de: "Die großen Betriebe gehörten dem Staat und folgten einem Plan.",
-                en: "The big firms belonged to the state and followed a plan.",
+                de: "Der Staat war kleiner und ärmer als die Bundesrepublik.",
+                en: "The state was smaller and poorer than the Federal Republic.",
               }
             correct: false
             info:
               {
-                de: "Das beschreibt die Wirtschaft, nicht die Herrschaft.",
-                en: "That describes the economy, not the rule.",
+                de: "Das sagt etwas über die Wirtschaft, nicht über die Herrschaft.",
+                en: "That says something about the economy, not about the rule.",
               }
           - text:
               {
-                de: "Der Staat hatte seine Hauptstadt in Ost-Berlin und einen Parteichef.",
-                en: "The state had its capital in East Berlin and a party leader.",
+                de: "Die DDR hatte eine Hauptstadt in Ost-Berlin und einen Parteichef.",
+                en: "The GDR had its capital in East Berlin and a party leader.",
               }
             correct: false
             info:

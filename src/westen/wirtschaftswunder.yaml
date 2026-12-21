@@ -14,11 +14,11 @@ blocks:
           de: |
             **Leitfrage: Warum ging es der Bundesrepublik in den 1950er-Jahren wirtschaftlich so schnell besser?**
 
-            Katrin (erfunden) ist neun. 1958 bringt ihr Vater einen Fernseher nach Hause, den die Familie in Raten bezahlt. Fünf Jahre früher hätte sich das kaum jemand in ihrer Straße leisten können. Was war passiert?
+            Katrin (erfunden) ist acht. 1958 bringt ihr Vater einen Fernseher nach Hause, den die Familie in Raten bezahlt. Fünf Jahre früher hätte sich das kaum jemand in ihrer Straße leisten können. Was war passiert?
           en: |
             **Key question: Why did things get better so quickly for the Federal Republic's economy in the 1950s?**
 
-            Katrin (invented) is nine. In 1958 her father brings home a television that the family pays for in instalments. Five years earlier hardly anyone in her street could have afforded that. What had happened?
+            Katrin (invented) is eight. In 1958 her father brings home a television that the family pays for in instalments. Five years earlier hardly anyone in her street could have afforded that. What had happened?
   - type: section
     id: quelle
     title: { de: Ein Bild aus der Schule, en: A picture made for schools }
@@ -147,19 +147,19 @@ blocks:
               }
           - text:
               {
-                de: "Billige Waren aus der DDR, die den Markt füllten",
-                en: "Cheap goods from the GDR that filled the market",
+                de: "Der Erlass der Kriegsschulden durch die Siegermächte",
+                en: "The cancellation of war debts by the victorious powers",
               }
             correct: false
             info:
               {
-                de: "Die DDR lieferte keine Massen von Konsumgütern in den Westen.",
-                en: "The GDR did not ship masses of consumer goods to the west.",
+                de: "Die Schulden mussten teils später zurückgezahlt werden.",
+                en: "Some debts had to be repaid later.",
               }
           - text:
               {
-                de: "Ein staatlicher Plan, der die Autoproduktion festlegte",
-                en: "A state plan that fixed car production",
+                de: "Staatlich festgelegte Mengen für die Autoproduktion",
+                en: "State-fixed quantities for car production",
               }
             correct: false
             info:
@@ -236,18 +236,18 @@ blocks:
         options:
           - text:
               {
-                de: "Es ist eine Darstellung für den Unterricht und zeigt Arbeit geordnet, nicht jeden Alltag.",
+                de: "Eine für Schulklassen gedruckte Darstellung, die Arbeit geordnet zeigt.",
                 en: "It is a picture made for lessons and shows work in a tidy way, not all daily life.",
               }
             correct: true
             info:
               {
-                de: "Das Kärtchen sagt: Für Schulklassen gemacht, also bewusst ausgewählt.",
+                de: "Das Kärtchen nennt: für Schulklassen gemacht, also bewusst ausgewählt.",
                 en: "The card says: made for school classes, so deliberately chosen.",
               }
           - text:
               {
-                de: "Es ist ein zufälliger Schnappschuss, der ungeschönt zeigt, wie es war.",
+                de: "Ein zufälliger Schnappschuss, den ein Arbeiter heimlich aufnahm.",
                 en: "It is a random snapshot that shows without gloss how it was.",
               }
             correct: false
@@ -258,7 +258,7 @@ blocks:
               }
           - text:
               {
-                de: "Es ist ein Werbeplakat der Gewerkschaft gegen das Fließband.",
+                de: "Ein Werbeplakat des Werks, das neue Mitarbeiter anwerben sollte.",
                 en: "It is a trade union poster against the assembly line.",
               }
             correct: false
@@ -269,7 +269,7 @@ blocks:
               }
           - text:
               {
-                de: "Es ist ein Bild aus der DDR, das westliche Fabriken schlecht machen sollte.",
+                de: "Ein Foto eines Zeitzeugen, der später über seine Arbeit berichtete.",
                 en: "It is a picture from the GDR meant to run down western factories.",
               }
             correct: false

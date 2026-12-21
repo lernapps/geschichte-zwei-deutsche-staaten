@@ -61,7 +61,10 @@ blocks:
             - { de: "Für den Betrieb, als Werksdokumentation", en: "For the firm, as factory documentation" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es zeigt ein Produkt des Werks", en: "It shows a product of the works" }
-          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+          - - {
+                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
+                en: "Relic (from the time) or tradition (told later)?",
+              }
             - {
                 de: "Überrest aus der Zeit, aber ein gestelltes Werksfoto",
                 en: "A relic of its time, but a staged factory photo",
@@ -163,11 +166,15 @@ blocks:
               }
           - text:
               {
-                de: "Man konnte auf Wunsch jederzeit ein Auto im Laden kaufen.",
+                de: "Ein Auto bekam man im Laden meist nach einer Wartezeit von wenigen Monaten.",
                 en: "You could buy a car in a shop at any time on request.",
               }
             correct: false
-            info: { de: "Auf einen Trabant wartete man viele Jahre.", en: "People waited many years for a Trabant." }
+            info:
+              {
+                de: "Auf einen Trabant wartete man viele Jahre, nicht Monate.",
+                en: "People waited many years for a Trabant.",
+              }
           - text: { de: "Miete und Grundnahrungsmittel waren billig.", en: "Rent and basic foods were cheap." }
             correct: true
             info: { de: "Der Staat legte diese Preise fest.", en: "The state fixed these prices." }
@@ -184,7 +191,7 @@ blocks:
               }
           - text:
               {
-                de: "Die Schule ließ die Sicht der Partei bewusst aus dem Unterricht heraus.",
+                de: "Die Schule vermied es, die Sicht der Partei zu lehren.",
                 en: "School deliberately left the party's view out of lessons.",
               }
             correct: false
@@ -276,11 +283,11 @@ blocks:
               }
           - text:
               {
-                de: "Alle Menschen in der DDR waren glücklich, weil der Staat alles regelte.",
+                de: "Die meisten Menschen in der DDR waren zufrieden, weil der Staat vieles regelte.",
                 en: "All people in the GDR were happy because the state arranged everything.",
               }
             correct: false
-            info: { de: "Das übernimmt nur die Sicht der SED.", en: "That takes over only the SED's view." }
+            info: { de: "Das übernimmt nur die Deutung der SED.", en: "That takes over only the SED's view." }
           - text:
               {
                 de: "Das Leben war wie im Westen, nur mit anderen Namen für die Einrichtungen.",
@@ -291,7 +298,7 @@ blocks:
               { de: "Es gab keine freie Wahl der Organisationen.", en: "There was no free choice of organisations." }
           - text:
               {
-                de: "Alle Menschen in der DDR litten ständig unter Hunger und Angst.",
+                de: "Die meisten Menschen in der DDR litten ständig unter Hunger und Angst.",
                 en: "All people in the GDR suffered constantly from hunger and fear.",
               }
             correct: false
