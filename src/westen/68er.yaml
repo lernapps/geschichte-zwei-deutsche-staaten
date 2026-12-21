@@ -77,7 +77,7 @@ blocks:
             year: 1969,
           }
         source: { de: "dserver.bundestag.de", en: "dserver.bundestag.de" }
-        licence: "gemeinfrei (§ 5 UrhG)"
+        licence: "gemeinfrei"
       - type: table
         caption: { de: Quellenkärtchen zur Regierungserklärung, en: Source card for the government statement }
         header:

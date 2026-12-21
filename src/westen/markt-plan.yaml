@@ -59,7 +59,7 @@ blocks:
             year: 1948,
           }
         source: { de: "germanhistorydocs.org", en: "germanhistorydocs.org" }
-        licence: "Zitat nach § 51 UrhG; Rechte beim Rechteinhaber"
+        licence: "Zitat (§ 51 UrhG)"
       - type: table
         caption:
           { de: "Quellenkärtchen: Plakatkarte der SED (Ostsicht)", en: "Source card: SED poster map (eastern view)" }
