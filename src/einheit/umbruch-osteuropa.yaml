@@ -14,11 +14,11 @@ blocks:
           de: |
             **Leitfrage: Warum waren 1989 in Osteuropa Umstürze möglich, die früher mit Panzern gestoppt wurden?**
 
-            Im Sommer 1989 hört Anke (erfunden) mit ihrem Mann abends West-Radio. Sie erfahren, dass Ungarn seine Grenze zu Österreich öffnet. Ihr Nachbar ist schon weg. Wie kann das sein? Die Sowjetunion hat doch früher Panzer geschickt.
+            Im Sommer 1989 hört Anke (erfunden) mit ihrem Mann abends West-Radio. Sie erfahren, dass Ungarn seine Grenze zu Österreich öffnet. Ihr Nachbar ist schon weg. Wie kann das sein? Die Sowjetunion hat doch früher Panzer geschickt, 1953, 1956 und 1968.
           en: |
             **Key question: Why were upheavals possible in Eastern Europe in 1989 that had been stopped with tanks before?**
 
-            In the summer of 1989 Anke (invented) listens to western radio in the evening with her husband. They learn that Hungary is opening its border to Austria. Their neighbour is already gone. How can that be? The Soviet Union sent tanks before.
+            In the summer of 1989 Anke (invented) listens to western radio in the evening with her husband. They learn that Hungary is opening its border to Austria. Their neighbour is already gone. How can that be? The Soviet Union sent tanks before, in 1953, 1956 and 1968.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -117,12 +117,12 @@ blocks:
               }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Er kündigte an, dass die Sowjetunion andere Wege nicht mehr erzwingen würde",
-                en: "He announced that the Soviet Union would no longer force other paths",
+                de: "Historiker lesen das so: Die Sowjetunion würde andere Wege nicht mehr erzwingen",
+                en: "Historians read it this way: the Soviet Union would no longer force other paths",
               }
           - - {
-                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
-                en: "Relic (from the time) or tradition (told later)?",
+                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
+                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - { de: "Überrest aus der Zeit, ein amtlicher UN-Text", en: "A relic of its time, an official UN text" }
   - type: section
@@ -134,7 +134,7 @@ blocks:
           de: |
             Seit 1985 führte **Michail Gorbatschow** als Generalsekretär der Kommunistischen Partei (KPdSU) die Sowjetunion. Er wollte das Land mit **Glasnost** (Offenheit) und **Perestroika** (Umbau) erneuern, weil die Wirtschaft schwach war. 1988 sagte er vor der UNO, jedes Volk habe Wahlfreiheit. Das hieß: Die Sowjetunion würde keine Panzer mehr schicken, um andere Staaten des Ostblocks zu zwingen.
 
-            In **Polen** hatte die Gewerkschaft Solidarność jahrelang Druck gemacht. Im Juni 1989 gab es eine teilweise freie Wahl, die sie gewann. In **Ungarn** begann der Abbau der Grenzanlagen; im September 1989 durften DDR-Bürger nach Österreich ausreisen. In der **Tschechoslowakei** stürzte im November 1989 die „Samtene Revolution“ die Regierung ohne Gewalt. In **Rumänien** endete die Diktatur im Dezember 1989 mit Gewalt.
+            In **Polen** hatte die Gewerkschaft Solidarność jahrelang Druck gemacht. Im Juni 1989 gab es eine teilweise freie Wahl, die sie gewann. In **Ungarn** begann der Abbau der Grenzanlagen; im September 1989 durften DDR-Bürger nach Österreich ausreisen. In der **Tschechoslowakei** stürzte bis Dezember 1989 die „Samtene Revolution“ die Regierung, im Kern gewaltfrei. In **Rumänien** endete die Diktatur im Dezember 1989 mit Gewalt.
 
             **Ostsicht und Westsicht:** Die SED-Führung lehnte Reformen ab. Viele im Westen hielten die Entwicklung lange für unmöglich.
 
@@ -142,7 +142,7 @@ blocks:
           en: |
             From 1985 **Mikhail Gorbachev** led the Soviet Union. He wanted to renew the country with **glasnost** (openness) and **perestroika** (restructuring), because the economy was weak. In 1988 he told the UN that every people had freedom of choice. That meant: the Soviet Union would no longer send tanks to force other states of the eastern bloc.
 
-            In **Poland** the trade union Solidarność had put pressure on for years. In June 1989 there was a partly free election, which it won. In **Hungary** the dismantling of the border installations began; in September 1989 GDR citizens were allowed to leave for Austria. In **Czechoslovakia** the "Velvet Revolution" toppled the government in November 1989 without violence. In **Romania** the dictatorship ended in December 1989 with violence.
+            In **Poland** the trade union Solidarność had put pressure on for years. In June 1989 there was a partly free election, which it won. In **Hungary** the dismantling of the border installations began; in September 1989 GDR citizens were allowed to leave for Austria. In **Czechoslovakia** the "Velvet Revolution" toppled the government by December 1989, essentially without violence. In **Romania** the dictatorship ended in December 1989 with violence.
 
             **Eastern view and western view:** The SED leadership rejected reforms. Many in the west had long thought such a development impossible.
 
@@ -159,7 +159,7 @@ blocks:
       - type: single-choice
         id: wahlfreiheit
         text:
-          de: "Gorbatschow sagte 1988 vor der UNO: „Die Wahlfreiheit ist ein allgemeines Prinzip, und es darf keine Ausnahmen geben.“ Was bedeutete das für die Staaten des Ostblocks?"
+          de: "Gorbatschow sagte 1988 vor der UNO (eigene Übersetzung): „Die Wahlfreiheit ist ein allgemeines Prinzip, und es darf keine Ausnahmen geben.“ Was bedeutete das für die Staaten des Ostblocks?"
           en: 'In 1988 Gorbachev told the UN: "Freedom of choice is a universal principle and there should be no exceptions." What did that mean for the states of the eastern bloc?'
         options:
           - text:

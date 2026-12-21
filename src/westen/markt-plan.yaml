@@ -48,12 +48,12 @@ blocks:
           {
             author:
               {
-                de: "Ludwig Erhard (1948 Wirtschaftsdirektor der Westzonen)",
-                en: "Ludwig Erhard (in 1948 economics director of the western zones)",
+                de: "Ludwig Erhard (1948 Wirtschaftsdirektor der Bizone)",
+                en: "Ludwig Erhard (in 1948 economics director of the Bizone)",
               },
             work:
               {
-                de: "Rede 1948, gedruckt in „Wohlstand für alle“ (1957)",
+                de: "Auszug aus „Wohlstand für alle“ (1957), beruht auf einer Rede von 1948",
                 en: 'Speech 1948, printed in "Prosperity for All" (1957)',
               },
           }
@@ -88,8 +88,8 @@ blocks:
                 en: "Relic (from the time) or tradition (told later)?",
               }
             - {
-                de: "Überrest aus der Zeit, aber Werbung der Partei",
-                en: "A relic of its time, but advertising by the party",
+                de: "Tradition: bewusst für die Öffentlichkeit gestaltete Werbung",
+                en: "Tradition: advertising made deliberately for the public",
               }
       - type: table
         caption: { de: "Quellenkärtchen: Rede Erhards (Westsicht)", en: "Source card: Erhard speech (western view)" }
@@ -102,25 +102,28 @@ blocks:
             - { de: "Auszug aus einer Rede, später gedruckt", en: "Extract from a speech, printed later" }
           - - { de: "Wer?", en: "Who?" }
             - {
-                de: "Ludwig Erhard, 1948 Wirtschaftsdirektor der Westzonen, später Wirtschaftsminister",
-                en: "Ludwig Erhard, in 1948 economics director of the western zones, later economics minister",
+                de: "Ludwig Erhard, 1948 Wirtschaftsdirektor der Bizone, später Wirtschaftsminister",
+                en: "Ludwig Erhard, in 1948 economics director of the Bizone, later economics minister",
               }
           - - { de: "Wann?", en: "When?" }
-            - { de: "1948, gedruckt 1957", en: "1948, printed 1957" }
+            - { de: "Rede 1948, Buch 1957", en: "speech 1948, book 1957" }
           - - { de: "Für wen?", en: "For whom?" }
             - {
                 de: "Für Zuhörer auf einem Parteitag, später für Leser seines Buches",
                 en: "For listeners at a party conference, later for readers of his book",
               }
           - - { de: "Warum?", en: "Why?" }
-            - { de: "Er verteidigte die Wende zur Marktwirtschaft", en: "He defended the turn to a market economy" }
+            - {
+                de: "Er verteidigte die Wende zur Marktwirtschaft und wertete die frühere Lenkung ab",
+                en: "He defended the turn to a market economy and judged the earlier control disapprovingly",
+              }
           - - {
                 de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
                 en: "Relic (from the time) or tradition (told later)?",
               }
             - {
-                de: "Mischform: Rede aus der Zeit, aber 1957 gedruckt und rückblickend",
-                en: "Mixed: a speech of the time, but printed in 1957 and looking back",
+                de: "Tradition: bewusst gehaltene Rede, 1957 rückblickend gedruckt",
+                en: "Tradition: a deliberate speech, printed looking back in 1957",
               }
   - type: section
     id: erklaerung
@@ -133,7 +136,7 @@ blocks:
 
             **Planwirtschaft** (DDR): Eine staatliche Plankommission legt in Plänen fest, was in welcher Menge hergestellt wird. Die großen Betriebe waren „volkseigen“ (**VEB**, „Volkseigener Betrieb“), also Staatsbesitz. Der **Siebenjahrplan** (1959 bis 1965) war so ein Plan. Der Staat legte auch viele Preise fest. Das hielt Mieten und Brot billig. Aber der Plan passte oft nicht zu dem, was die Menschen wollten. So fehlten Waren, die nicht im Plan standen.
 
-            **Merke:** Die Plakatkarte zeigt, was die SED versprach, nicht, was in den Läden lag. Beim Kärtchen heißt „Überrest“: Die Quelle stammt aus der Zeit selbst. „Tradition“ ist etwas, das später erzählt wurde. Erhard spricht von der **Zwangswirtschaft**: So hieß die Zeit nach dem Krieg, in der der Staat Waren zuteilte und Preise festlegte.
+            **Merke:** Die Plakatkarte zeigt, was die SED versprach, nicht, was in den Läden lag. Beim Kärtchen heißt „Überrest“: Etwas wurde unabsichtlich überliefert, zum Beispiel ein Alltagsgegenstand. „Tradition“ ist etwas, das bewusst für andere gestaltet wurde, wie ein Plakat oder eine Rede. Erhard spricht von der **Zwangswirtschaft**: So nannte er die Zeit nach dem Krieg, in der der Staat Waren zuteilte und Preise festlegte. Das Wort ist seine eigene, abwertende Wertung.
 
             **Darstellung:** Dieser Text ist selbst eine Darstellung von heute, keine Quelle.
           en: |
@@ -141,7 +144,7 @@ blocks:
 
             **Planned economy** (GDR): a state planning commission set out in plans what was made in what quantity. The big firms were "people-owned" (**VEB**, "Volkseigener Betrieb"), that is, state property. The **Seven-Year Plan** (1959 to 1965) was such a plan. The state also fixed many prices. That kept rents and bread cheap. But the plan often did not match what people wanted. So goods that were not in the plan were missing.
 
-            **Note:** the poster map shows what the SED promised, not what was in the shops. On a source card "relic" means: the source comes from the time itself. "Tradition" would be something told later. Erhard speaks of the **controlled economy**: the post-war period in which the state allocated goods and fixed prices.
+            **Note:** the poster map shows what the SED promised, not what was in the shops. On a source card "relic" means: something passed on unintentionally, such as an everyday object. "Tradition" is something made deliberately for others, like a poster or a speech. Erhard speaks of the **controlled economy**: his name for the post-war period in which the state allocated goods and fixed prices. The word is his own, disapproving judgement.
 
             **Account:** this text is itself an account made today, not a source.
       - type: definition
@@ -183,7 +186,7 @@ blocks:
       - type: single-choice
         id: plakat-einordnen
         text:
-          de: "Die Plakatkarte der SED zeigt viele Bauvorhaben des Siebenjahrplans. Was weißt du aus Karte und Kärtchen sicher?"
+          de: "Die Plakatkarte der SED zeigt viele Bauvorhaben des Siebenjahrplans. Welche Aussage ist aus Karte und Kärtchen am besten belegt?"
           en: "The SED poster map shows many building projects of the Seven-Year Plan. What do you know for certain from it?"
         options:
           - text:
@@ -191,12 +194,9 @@ blocks:
                 de: "Dass 1959 die Partei diese Bauten als ihre Ziele zeigte",
                 en: "That in 1959 the party presented these buildings as goals",
               }
-            correct: false
+            correct: true
             info:
-              {
-                de: "Das stimmt, aber es ist nur die halbe Antwort: Auch die Absicht der Karte gehört dazu.",
-                en: "True, but only half the answer: the purpose of the map belongs too.",
-              }
+              { de: "Das ist es, was Karte und Kärtchen zeigen.", en: "Yes: that is what the map and its card show." }
           - text:
               {
                 de: "Dass alle gezeigten Bauten bis 1965 wirklich fertig wurden",
@@ -210,14 +210,14 @@ blocks:
               }
           - text:
               {
-                de: "Dass die Karte für den Plan der Partei wirbt und Ziele statt Ergebnisse zeigt",
-                en: "That the party wanted to advertise its plan and shows goals, not results",
+                de: "Dass die Karte beweist, wie gut die Wirtschaft der DDR 1959 funktionierte",
+                en: "That the map proves how well the GDR economy worked in 1959",
               }
-            correct: true
+            correct: false
             info:
               {
-                de: "Absicht und Zeitpunkt gehören zusammen: Das Kärtchen nennt SED, 1959 und Werbung.",
-                en: "Purpose and date go together: the card names the SED, 1959 and advertising.",
+                de: "Eine Karte der Partei beweist nicht, dass der Plan gelang.",
+                en: "A map issued by the party does not prove that the plan succeeded.",
               }
           - text:
               {

@@ -14,11 +14,11 @@ blocks:
           de: |
             **Leitfrage: Wie veränderten die Ostverträge das Verhältnis der beiden deutschen Staaten, und was blieb gleich?**
 
-            1973 darf Katrin (erfunden) zum ersten Mal nach Leipzig fahren. Sie braucht ein Visum und muss Westgeld in Ostgeld tauschen. Anke (erfunden) holt sie am Bahnhof ab. Sie haben sich seit 1961 nicht gesehen. Möglich ist die Reise, weil zwei Regierungen miteinander verhandelt haben.
+            1973 darf Katrin (erfunden) zum ersten Mal nach Leipzig fahren. Sie braucht ein Visum und muss Westgeld in Ostgeld tauschen. Anke (erfunden) holt sie am Bahnhof ab. Sie haben sich seit 1961 nicht gesehen. Möglich ist die Reise, weil die Regierungen Reisen erleichtert hatten.
           en: |
             **Key question: How did the Eastern treaties change the relationship between the two German states, and what stayed the same?**
 
-            In 1973 Katrin (invented) may travel to Leipzig for the first time. She needs a visa and has to exchange western money into eastern money. Anke (invented) meets her at the station. They have not seen each other since 1961. The trip is possible because two governments negotiated with each other.
+            In 1973 Katrin (invented) may travel to Leipzig for the first time. She needs a visa and has to exchange western money into eastern money. Anke (invented) meets her at the station. They have not seen each other since 1961. The trip is possible because the governments had eased travel.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -27,7 +27,7 @@ blocks:
             - { de: Annäherung, en: Rapprochement }
             - { de: Misstrauen, en: Distrust }
             - { de: Krise, en: Crisis }
-            - { de: Atomkrieg, en: Nuclear war }
+            - { de: Kriegsgefahr, en: Risk of war }
           punkte:
             - { jahr: 1961, name: { de: Mauerbau, en: Building of the Wall }, stufe: 4 }
             - { jahr: 1962, name: { de: Kubakrise, en: Cuban Missile Crisis }, stufe: 5 }
@@ -41,13 +41,13 @@ blocks:
                 en: "How tense was the relationship between east and west? (an assessment)",
               }
             satz:
-              de: "Kurve von 1961 bis 1972: 1961 Krise, 1962 Atomkrieg, 1970 Annäherung, 1972 Entspannung."
-              en: "Curve from 1961 to 1972: 1961 crisis, 1962 nuclear war, 1970 rapprochement, 1972 détente."
+              de: "Kurve von 1961 bis 1972: 1961 Krise, 1962 Kriegsgefahr, 1970 Annäherung, 1972 Entspannung."
+              en: "Curve from 1961 to 1972: 1961 crisis, 1962 risk of war, 1970 rapprochement, 1972 détente."
             offen: { de: "Dein Urteil fehlt noch:", en: "Your judgement is still missing:" }
             figuren: { de: "Marken:", en: "Marks:" }
         nojs:
-          de: "Kurve der Spannung zwischen Ost und West: 1961 Mauerbau (Krise), 1962 Kubakrise (Atomkrieg), 1970 Ostverträge (Annäherung), 1972 Grundlagenvertrag (Entspannung). Offen: 1979 NATO-Doppelbeschluss."
-          en: "Curve of the tension between east and west: 1961 Wall (crisis), 1962 Cuban Missile Crisis (nuclear war), 1970 Eastern treaties (rapprochement), 1972 Basic Treaty (détente). Open: 1979 NATO Double-Track Decision."
+          de: "Kurve der Spannung zwischen Ost und West: 1961 Mauerbau (Krise), 1962 Kubakrise (Kriegsgefahr), 1970 Ostverträge (Annäherung), 1972 Grundlagenvertrag (Entspannung). Offen: 1979 NATO-Doppelbeschluss."
+          en: "Curve of the tension between east and west: 1961 Wall (crisis), 1962 Cuban Missile Crisis (risk of war), 1970 Eastern treaties (rapprochement), 1972 Basic Treaty (détente). Open: 1979 NATO Double-Track Decision."
   - type: section
     id: quelle
     title: { de: "Ein Vertragstext und ein Foto", en: "A treaty text and a photo" }
@@ -77,7 +77,10 @@ blocks:
         rowHeaders: true
         rows:
           - - { de: "Was?", en: "What?" }
-            - { de: "Der erste Artikel eines Staatsvertrags", en: "The first article of an interstate treaty" }
+            - {
+                de: "Der erste Artikel eines Vertrags zwischen beiden Staaten",
+                en: "The first article of a treaty between the two states",
+              }
           - - { de: "Wer?", en: "Who?" }
             - {
                 de: "Die Regierungen der Bundesrepublik und der DDR",
@@ -96,8 +99,8 @@ blocks:
                 en: "It settled the relationship of the two states",
               }
           - - {
-                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
-                en: "Relic (from the time) or tradition (told later)?",
+                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
+                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - { de: "Überrest aus der Zeit, ein amtlicher Text", en: "A relic of its time, an official text" }
       - type: figure
@@ -109,8 +112,8 @@ blocks:
           }
         caption:
           {
-            de: "Bundeskanzler Willy Brandt in Paris, 26. Januar 1971. Er verhandelte die Ostverträge. Das Foto zeigt ihn nicht in Warschau, wo er im Dezember 1970 niederkniete.",
-            en: "Federal Chancellor Willy Brandt in Paris, 26 January 1971. He negotiated the Eastern treaties. The photo does not show him in Warsaw, where he knelt in December 1970.",
+            de: "Bundeskanzler Willy Brandt in Paris, 26. Januar 1971. Seine Regierung verhandelte die Ostverträge. Das Foto zeigt ihn nicht in Warschau, wo er im Dezember 1970 niederkniete.",
+            en: "Federal Chancellor Willy Brandt in Paris, 26 January 1971. His government negotiated the Eastern treaties. The photo does not show him in Warsaw, where he knelt in December 1970.",
           }
         source: { de: "nationaalarchief.nl", en: "nationaalarchief.nl" }
         author: "Fotograf unbekannt / Anefo (Nationaal Archief)"
@@ -133,8 +136,8 @@ blocks:
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es hielt einen Auftritt des Kanzlers fest", en: "It recorded an appearance of the chancellor" }
           - - {
-                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
-                en: "Relic (from the time) or tradition (told later)?",
+                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
+                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
   - type: section
@@ -144,13 +147,13 @@ blocks:
       - type: text
         text:
           de: |
-            Nach der Kubakrise wollten die Supermächte USA und Sowjetunion Spannungen mindern. In der Bundesrepublik setzte die Regierung Brandt ab 1969 auf **Entspannungspolitik**: Man sollte mit dem Osten reden, damit sich dort langfristig etwas ändert („Wandel durch Annäherung“). Die **Ostverträge** gehörten dazu: im August 1970 der Moskauer Vertrag mit der Sowjetunion und im Dezember 1970 der Warschauer Vertrag mit Polen. Die Bundesrepublik verzichtete auf Gewalt und akzeptierte die bestehenden Grenzen in Europa, auch Polens Westgrenze. 1972 folgte der **Grundlagenvertrag** mit der DDR. Beide Staaten erkannten einander als Staaten an, aber die Bundesrepublik hielt am Ziel der Einheit fest. 1975 unterschrieben 35 Staaten in Helsinki die Schlussakte der „Konferenz über Sicherheit und Zusammenarbeit in Europa“ (KSZE). Sie betraf Menschenrechte und Grenzen.
+            Nach der Kubakrise wollten die Supermächte USA und Sowjetunion Spannungen mindern. In der Bundesrepublik setzte die Regierung Brandt ab 1969 auf **Entspannungspolitik**: Man sollte mit dem Osten reden, damit sich dort langfristig etwas ändert („Wandel durch Annäherung“, eine Formel von Egon Bahr aus dem Jahr 1963). Die **Ostverträge** gehörten dazu: im August 1970 der Moskauer Vertrag mit der Sowjetunion und im Dezember 1970 der Warschauer Vertrag mit Polen. Die Bundesrepublik verzichtete auf Gewalt und akzeptierte die bestehenden Grenzen in Europa, auch Polens Westgrenze. 1972 folgte der **Grundlagenvertrag** mit der DDR. Beide Staaten behandelten einander als Staaten, aber die Bundesrepublik sah die DDR nicht als Ausland und hielt am Ziel der Einheit fest. 1975 unterschrieben 35 Staaten in Helsinki die Schlussakte der „Konferenz über Sicherheit und Zusammenarbeit in Europa“ (KSZE). Sie betraf Menschenrechte und Grenzen.
 
             **Westsicht:** Die CDU/CSU kritisierte, die Verträge bestätigten die Teilung. **Ostsicht:** Die SED wollte Anerkennung und Handel, aber keine Öffnung. Menschen in der DDR beriefen sich später auf die Menschenrechte von Helsinki.
 
             **Merke:** Die Kurve zeigt eine Einschätzung der Lage, keine Messung.
           en: |
-            After the Cuban Missile Crisis the superpowers wanted to ease tensions. In the Federal Republic the Brandt government relied from 1969 on **détente**: people should talk to the east so that something would change there in the long run ("change through rapprochement"). The **Eastern treaties** were part of this: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. The Federal Republic renounced force and accepted the existing borders in Europe, Poland's western border included. In 1972 the **Basic Treaty** with the GDR followed. Both states recognised each other as states, but the Federal Republic held on to the aim of unity. In 1975, 35 states signed the Final Act of the "Conference on Security and Co-operation in Europe" (CSCE) in Helsinki. It dealt with human rights and borders.
+            After the Cuban Missile Crisis the superpowers wanted to ease tensions. In the Federal Republic the Brandt government relied from 1969 on **détente**: people should talk to the east so that something would change there in the long run ("change through rapprochement", a formula of Egon Bahr, 1963). The **Eastern treaties** were part of this: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. The Federal Republic renounced force and accepted the existing borders in Europe, Poland's western border included. In 1972 the **Basic Treaty** with the GDR followed. Both states treated each other as states, but the Federal Republic did not see the GDR as a foreign country and held on to the aim of unity. In 1975, 35 states signed the Final Act of the "Conference on Security and Co-operation in Europe" (CSCE) in Helsinki. It dealt with human rights and borders.
 
             **Western view:** The CDU/CSU criticised that the treaties confirmed the division. **Eastern view:** The SED wanted recognition and trade, but no opening. Later, people in the GDR referred to the human rights of Helsinki.
 
@@ -216,12 +219,12 @@ blocks:
                 de: "Man kann das als neue Krise deuten: Raketen standen sich bald wieder gegenüber.",
                 en: "It can be read as a new crisis: missiles soon faced each other again.",
               }
-          - text: { de: "Atomkrieg", en: "Nuclear war" }
+          - text: { de: "Kriegsgefahr", en: "Risk of war" }
             correct: false
             info:
               {
-                de: "Anders als 1962 stand kein unmittelbarer Atomkrieg bevor.",
-                en: "Unlike 1962 no immediate nuclear war was at hand.",
+                de: "Anders als 1962 stand kein unmittelbarer Krieg bevor.",
+                en: "Unlike 1962 no immediate war was at hand.",
               }
         explanation:
           {
@@ -231,14 +234,14 @@ blocks:
       - type: matching
         id: vertraege
         text:
-          de: "Ordne jeden Vertrag seinem Inhalt zu."
-          en: "Match each treaty to its content."
+          de: "Ordne jeden Schritt seinem Inhalt zu."
+          en: "Match each step to its content."
         pairs:
           - left: { de: Moskauer Vertrag, en: Treaty of Moscow }
             right:
               {
-                de: "Gewaltverzicht und Anerkennung der Grenzen mit der Sowjetunion",
-                en: "Renunciation of force and recognition of borders with the Soviet Union",
+                de: "Gewaltverzicht und Unverletzlichkeit der Grenzen in Europa",
+                en: "Renunciation of force and inviolability of borders in Europe",
               }
           - left: { de: Warschauer Vertrag, en: Treaty of Warsaw }
             right: { de: "Anerkennung der Westgrenze Polens", en: "Recognition of Poland's western border" }
@@ -256,25 +259,25 @@ blocks:
               }
         explanation:
           {
-            de: "Alle vier Verträge senkten Spannungen, jeder auf einem anderen Gebiet.",
-            en: "All four treaties lowered tension, each in a different area.",
+            de: "Alle vier Schritte senkten Spannungen, jeder auf einem anderen Gebiet.",
+            en: "All four steps lowered tension, each in a different area.",
           }
       - type: true-false
         id: einheit-aufgegeben
         text:
-          de: "Der Grundlagenvertrag von 1972 erkannte die DDR als eigenen Staat an."
-          en: "The Basic Treaty of 1972 recognised the GDR as a state of its own."
+          de: "Der Grundlagenvertrag von 1972 machte die DDR zu einem Staat, den die Bundesrepublik aber nicht als Ausland ansah."
+          en: "The Basic Treaty of 1972 made the GDR a state that the Federal Republic did not regard as a foreign country."
         answer: true
         explanation:
           {
-            de: "Das war der Kern des Vertrags. Die Bundesrepublik hielt trotzdem an der Einheit als Ziel fest und erklärte das ausdrücklich.",
-            en: "That was the core of the treaty. The Federal Republic nevertheless held on to unity as an aim and said so explicitly.",
+            de: "Beide Staaten tauschten Ständige Vertretungen statt Botschaften aus. Die Bundesrepublik hielt an der Einheit als Ziel fest und erklärte das ausdrücklich.",
+            en: "Both states exchanged permanent missions instead of embassies. The Federal Republic held on to unity as an aim and said so explicitly.",
           }
       - type: ordering
         id: vertragsfolge
         text:
-          de: "Bring die Verträge in die richtige Reihenfolge."
-          en: "Put the treaties in the right order."
+          de: "Bring die Schritte in die richtige Reihenfolge."
+          en: "Put the steps in the right order."
         items:
           - { de: "Der Moskauer Vertrag", en: "The Treaty of Moscow" }
           - { de: "Der Warschauer Vertrag", en: "The Treaty of Warsaw" }
@@ -289,8 +292,8 @@ blocks:
         options:
           - text:
               {
-                de: "Westdeutsche konnten Verwandte in der DDR besuchen.",
-                en: "Visits by West Germans to the GDR became possible, like Katrin's trip to Leipzig.",
+                de: "Besuche von Westdeutschen in der DDR wurden erleichtert.",
+                en: "Visits by West Germans to the GDR were made easier.",
               }
             correct: true
             info:

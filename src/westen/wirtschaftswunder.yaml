@@ -14,11 +14,11 @@ blocks:
           de: |
             **Leitfrage: Warum ging es der Bundesrepublik in den 1950er-Jahren wirtschaftlich so schnell besser?**
 
-            Katrin (erfunden) ist acht. 1958 bringt ihr Vater einen Fernseher nach Hause, den die Familie in Raten bezahlt. Fünf Jahre früher hätte sich das kaum jemand in ihrer Straße leisten können. Was war passiert?
+            Katrin (erfunden) ist acht. 1958 bringt ihr Vater einen Fernseher nach Hause, den die Familie in Raten bezahlt. Wie konnte sich die Familie das leisten?
           en: |
             **Key question: Why did things get better so quickly for the Federal Republic's economy in the 1950s?**
 
-            Katrin (invented) is eight. In 1958 her father brings home a television that the family pays for in instalments. Five years earlier hardly anyone in her street could have afforded that. What had happened?
+            Katrin (invented) is eight. In 1958 her father brings home a television that the family pays for in instalments. How could the family afford that?
   - type: section
     id: quelle
     title: { de: Ein Bild aus der Schule, en: A picture made for schools }
@@ -63,8 +63,8 @@ blocks:
               }
           - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - {
-                de: "Überrest aus der Zeit, aber eine geordnete Darstellung, kein Schnappschuss",
-                en: "A relic of its time, but a tidy picture, not a snapshot",
+                de: "Tradition: bewusst für den Unterricht gestaltete Darstellung",
+                en: "Tradition: a picture made deliberately for lessons",
               }
   - type: section
     id: erklaerung
@@ -77,8 +77,9 @@ blocks:
 
             - **Neues Geld und Markt:** Seit der Währungsreform 1948 lohnte es sich wieder, Waren herzustellen.
             - **Hilfe von außen:** Die USA gaben mit dem Marshallplan Kredite und Waren.
-            - **Arbeitskräfte:** Millionen **Vertriebene** und Flüchtlinge aus dem Osten, die nach 1945 im Westen lebten, suchten Arbeit. Ab 1955 warb die Bundesrepublik zusätzlich **„Gastarbeiter“** an, zuerst in Italien, später in Spanien, Griechenland und der Türkei. „Gast“ hieß: Man dachte, sie gingen wieder. Viele blieben.
+            - **Arbeitskräfte:** Millionen **Vertriebene** und Flüchtlinge aus dem Osten, die nach 1945 im Westen lebten, suchten Arbeit. Ab 1955 warb die Bundesrepublik zusätzlich **„Gastarbeiter“** an, zuerst in Italien, später in Spanien, Griechenland und der Türkei. Ihre Zahl wuchs vor allem in den 1960er-Jahren. „Gast“ hieß: Man dachte, sie gingen wieder. Viele blieben.
             - **Nachholbedarf:** Nach dem Krieg fehlte fast alles, von Wohnungen bis zu Möbeln.
+            - **Flüchtlinge aus der DDR:** Bis 1961 kamen rund 2,7 Millionen Menschen aus der DDR in den Westen.
 
             **Merke:** Nicht jeder profitierte gleich. Gastarbeiter bekamen oft die schwersten Arbeiten.
           en: |
@@ -86,8 +87,9 @@ blocks:
 
             - **New money and the market:** since the currency reform of 1948 it paid off again to make goods.
             - **Help from outside:** the USA gave loans and goods through the Marshall Plan.
-            - **Workers:** millions of **expellees** and refugees from the east who lived in the west after 1945 were looking for work. From 1955 the Federal Republic also recruited **"guest workers"**, first in Italy, later in Spain, Greece and Turkey. "Guest" meant: people thought they would go home again. Many stayed.
+            - **Workers:** millions of **expellees** and refugees from the east who lived in the west after 1945 were looking for work. From 1955 the Federal Republic also recruited **"guest workers"**, first in Italy, later in Spain, Greece and Turkey. Their numbers grew above all in the 1960s. "Guest" meant: people thought they would go home again. Many stayed.
             - **Catching up:** after the war almost everything was missing, from homes to furniture.
+            - **Refugees from the GDR:** until 1961 about 2.7 million people came from the GDR to the west.
 
             **Note:** not everyone gained equally. Guest workers were often given the hardest jobs.
       - type: definition
@@ -121,8 +123,8 @@ blocks:
             - { de: "Wirtschaftswunder", en: "Economic miracle" }
             - { de: "Aufbau nach Plan", en: "Rebuilding by plan" }
           - - { de: Arbeitskräfte, en: Workers }
-            - { de: "Vertriebene, Gastarbeiter", en: "Expellees, guest workers" }
-            - { de: "Vertriebene, DDR-Bürger", en: "Expellees, GDR citizens" }
+            - { de: "Vertriebene, DDR-Flüchtlinge, Gastarbeiter", en: "Expellees, GDR refugees, guest workers" }
+            - { de: "Vertriebene, später Vertragsarbeitende", en: "Expellees, later contract workers" }
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -225,8 +227,8 @@ blocks:
           - { de: "Legte in einem Plan fest, was die Betriebe herstellen", en: "Fixed in a plan what firms make" }
         explanation:
           {
-            de: "Jede Gruppe half auf ihre Weise. Pläne für Betriebe gab es nur im Osten.",
-            en: "Each group helped in its own way. Plans for firms existed only in the east.",
+            de: "Jede Gruppe half auf ihre Weise. Staatliche Pläne für Betriebe gab es nur im Osten.",
+            en: "Each group helped in its own way. State plans for firms existed only in the east.",
           }
       - type: single-choice
         id: schulwandbild

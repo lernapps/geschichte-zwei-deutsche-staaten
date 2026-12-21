@@ -112,7 +112,9 @@ blocks:
 
             Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei einer Demonstration. Das radikalisierte viele. Im April 1968 wurde auf Rudi Dutschke geschossen. Im Mai 1968 beschloss der Bundestag die Notstandsgesetze. Die Bewegung veränderte, wie Menschen miteinander umgingen: weniger Gehorsam, mehr Fragen. Frauenbewegung und Umweltbewegung bauten darauf auf. Eine kleine Gruppe ging später zur Gewalt über, die „Rote Armee Fraktion“ (**RAF**).
 
-            **Merke:** Brandts Satz „Mehr Demokratie wagen“ nahm die Forderung nach Beteiligung auf, ohne die Gewalt zu billigen.
+            **Ostsicht:** In der DDR gab es 1968 keine vergleichbare Protestbewegung. Die Niederschlagung des „Prager Frühlings“ im August 1968 löste dort vereinzelt Proteste aus.
+
+            **Merke:** Brandts Satz „Mehr Demokratie wagen“ nahm die Forderung nach Beteiligung auf.
           en: |
             The **1968 movement** was a protest movement mainly of young people and students. It had several causes:
 
@@ -123,7 +125,9 @@ blocks:
 
             On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in Berlin. That radicalised many. In April 1968 Rudi Dutschke was shot at. In May 1968 the Bundestag passed the emergency laws. The movement changed how people dealt with each other: less obedience, more questions. The women's movement and the environmental movement built on it. A small group later turned to violence, the **RAF**.
 
-            **Note:** Brandt's sentence "Dare more democracy" took up the demand for participation without approving of violence.
+            **Eastern view:** In the GDR there was no comparable protest movement in 1968. The crushing of the "Prague Spring" in August 1968 caused scattered protests there.
+
+            **Note:** Brandt's sentence "Dare more democracy" took up the demand for participation.
       - type: definition
         term: { de: 68er-Bewegung, en: 1968 movement }
         explanation:
@@ -171,8 +175,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Das steht im Auszug: Mitverantwortung ermutigen und die Arbeitsweise öffnen.",
-                en: "The text says: encourage shared responsibility and open up the way of working.",
+                de: "Der Auszug spricht von Mitverantwortung und von Geduld im Zuhören.",
+                en: "The extract speaks of shared responsibility and patience in listening.",
               }
           - text:
               {
@@ -200,8 +204,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Im Auszug steht: Mitverantwortung ermutigen und Arbeitsweise öffnen.",
-                en: "The text says the opposite: more hearings and participation.",
+                de: "Im Auszug steht das Gegenteil: Mitverantwortung ermutigen.",
+                en: "The extract says the opposite: encourage shared responsibility.",
               }
         explanation:
           {

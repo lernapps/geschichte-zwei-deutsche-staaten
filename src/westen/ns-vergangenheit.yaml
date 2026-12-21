@@ -14,11 +14,11 @@ blocks:
           de: |
             **Leitfrage: Wie gingen die Bundesrepublik und die DDR mit der NS-Zeit um, und was blieb dabei ungesagt?**
 
-            Katrin (erfunden) ist 16. In der Schule hat sie über die NS-Zeit gelernt. Beim Abendessen fragt sie ihren Großvater, was er damals gemacht hat. Er legt die Gabel hin: „Davon sprechen wir nicht.“ Dieses Schweigen gab es in vielen Familien. Dieses Gespräch ist erfunden, aber solche Szenen sind in Berichten von Zeitzeugen belegt.
+            Katrin (erfunden) ist 16. In der Schule hat sie über die NS-Zeit gelernt. Beim Abendessen fragt sie ihren Großvater, was er damals gemacht hat. Er legt die Gabel hin: „Davon sprechen wir nicht.“ Dieses Schweigen gab es in vielen Familien. Dieses Gespräch ist erfunden, aber die Forschung beschreibt solches Schweigen für viele Familien.
           en: |
             **Key question: How did the Federal Republic and the GDR deal with the Nazi period, and what was left unsaid?**
 
-            Katrin (invented) is 16. At school she has learned about the Nazi period. At dinner she asks her grandfather what he did back then. He puts down his fork: "We don't talk about that." This silence existed in many families. This conversation is invented, but such scenes are recorded in eyewitness accounts.
+            Katrin (invented) is 16. At school she has learned about the Nazi period. At dinner she asks her grandfather what he did back then. He puts down his fork: "We don't talk about that." This silence existed in many families. This conversation is invented, but research describes such silence for many families.
   - type: section
     id: vergleich
     title: { de: Zwei Wege im Vergleich, en: Two paths compared }
@@ -39,7 +39,7 @@ blocks:
             - { de: "Schuld und Verantwortung der Deutschen", en: "Guilt and responsibility of the Germans" }
             - { de: "Antifaschismus als Staatslehre", en: "Anti-fascism as state doctrine" }
           - - { de: Prozesse, en: Trials }
-            - { de: "Spät, ab Ende der 1950er", en: "Late, from the late 1950s" }
+            - { de: "Früh, dann Pause, ab 1958 wieder", en: "Early, then a pause, from 1958 again" }
             - { de: "Früh, aber politisch gelenkt", en: "Early, but steered politically" }
           - - { de: Opfer, en: Victims }
             - { de: "Wiedergutmachung, oft spät", en: "Compensation, often late" }
@@ -51,17 +51,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Westen:** Die Alliierten hatten nach 1945 viele Nationalsozialisten überprüft (**Entnazifizierung**). In den 1950er-Jahren wollten viele einen **Schlussstrich** ziehen, also nicht mehr darüber reden. Nicht wenige frühere Nationalsozialisten arbeiteten wieder in Behörden, Gerichten und Firmen. Das war auch **Wiedergutmachung**: Die Bundesrepublik zahlte seit 1952 mit dem Luxemburger Abkommen Geld an Israel und später an Überlebende. Seit 1958 sammelte die Zentrale Stelle in Ludwigsburg Beweise gegen NS-Täter. Der **Frankfurter Auschwitz-Prozess** von 1963 bis 1965 machte den Massenmord vor Gericht öffentlich.
+            **Westen:** Die Alliierten hatten nach 1945 viele Nationalsozialisten überprüft (**Entnazifizierung**). In den 1950er-Jahren wollten viele einen **Schlussstrich** ziehen, also nicht mehr darüber reden. Nicht wenige frühere Nationalsozialisten arbeiteten wieder in Behörden, Gerichten und Firmen. Das war auch **Wiedergutmachung**: Die Bundesrepublik zahlte seit 1952 mit dem Luxemburger Abkommen Geld an Israel und an eine Organisation jüdischer Verfolgter, später auch Entschädigung an einzelne Überlebende. Seit 1958 sammelte die Zentrale Stelle in Ludwigsburg Beweise gegen NS-Täter. Der **Frankfurter Auschwitz-Prozess** von 1963 bis 1965 machte den Massenmord vor Gericht öffentlich.
 
-            **Osten:** Die DDR nannte sich einen **antifaschistischen** Staat. Sie sah sich als Erbe des Widerstands, vor allem des kommunistischen. Die Schuld suchte die SED beim Kapitalismus und beim Westen. Das entlastete die Menschen in der DDR, auch frühere Mitläufer. Die Verfolgung der Jüdinnen und Juden trat dabei zurück.
+            **Osten:** Die DDR nannte sich einen **antifaschistischen** Staat. Sie sah sich als Erbe des Widerstands, vor allem des kommunistischen. Die Schuld suchte die SED beim Kapitalismus. Die DDR zahlte weder Israel noch jüdischen Überlebenden Wiedergutmachung. Das entlastete die Menschen in der DDR, auch frühere Mitläufer. Die Verfolgung der Jüdinnen und Juden trat dabei zurück.
 
-            **Merke:** In beiden Staaten blieb etwas ungesagt, nur an verschiedenen Stellen.
+            **Merke:** In beiden Staaten blieb etwas ungesagt: Im Westen schwiegen viele, und die Aufarbeitung kam langsam. Im Osten entlastete die Staatslehre die Menschen von Schuld.
           en: |
-            **West:** After 1945 the Allies had screened many Nazis. The process was called **denazification**. In the 1950s many wanted to draw a **final line**. Quite a few former Nazis worked again in offices, courts and firms. At the same time the Federal Republic paid money to Israel from 1952 under the Luxembourg Agreement, and later to survivors. From 1958 the Central Office in Ludwigsburg collected evidence against Nazi perpetrators. The **Frankfurt Auschwitz trial** from 1963 to 1965 made the mass murder public in court.
+            **West:** After 1945 the Allies had screened many Nazis. The process was called **denazification**. In the 1950s many wanted to **draw a line under the past**. Quite a few former Nazis worked again in offices, courts and firms. At the same time the Federal Republic paid money to Israel and to an organisation of Jewish victims from 1952 under the Luxembourg Agreement, and later compensation to individual survivors. From 1958 the Central Office in Ludwigsburg collected evidence against Nazi perpetrators. The **Frankfurt Auschwitz trial** from 1963 to 1965 made the mass murder public in court.
 
-            **East:** The GDR called itself an **anti-fascist** state. It saw itself as heir to the resistance, above all the communist one. The SED looked for the guilt in capitalism and in the west. That relieved the people of the GDR, former followers included. The persecution of Jews moved into the background.
+            **East:** The GDR called itself an **anti-fascist** state. It saw itself as heir to the resistance, above all the communist one. The SED looked for the guilt in capitalism. The GDR paid neither Israel nor Jewish survivors compensation. That relieved the people of the GDR, former followers included. The persecution of Jews moved into the background.
 
-            **Note:** in both states something was left unsaid, only in different places.
+            **Note:** in both states something was left unsaid: in the west many stayed silent and the reckoning came slowly; in the east the state doctrine relieved people of guilt.
       - type: definition
         term: { de: Antifaschismus (DDR), en: Anti-fascism (GDR) }
         explanation:
@@ -98,8 +98,8 @@ blocks:
       - type: single-choice
         id: warum-spaet
         text:
-          de: "Warum begann die Bundesrepublik erst spät, die NS-Verbrechen vor Gericht zu bringen?"
-          en: "Why did the Federal Republic only late begin to bring Nazi crimes to court?"
+          de: "Warum wurden NS-Verbrechen in der Bundesrepublik in den 1950er-Jahren kaum noch verfolgt?"
+          en: "Why were Nazi crimes hardly prosecuted any more in the Federal Republic in the 1950s?"
         options:
           - text:
               {

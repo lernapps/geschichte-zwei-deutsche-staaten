@@ -14,11 +14,11 @@ blocks:
           de: |
             **Leitfrage: Wer herrschte in der DDR, und wie sicherte die Partei ihre Macht?**
 
-            Anke (erfunden) darf 1967 mit 17 nicht wählen, aber ihre Eltern gehen zur Wahl. Auf dem Zettel steht eine Liste. Wer sie nicht ändern will, faltet den Zettel und wirft ihn ein. Ankes Vater sagt: „Wer in die Kabine geht, fällt auf.“ Die Szene ist erfunden, die Praxis ist belegt.
+            Anke (erfunden) darf 1967 mit 17 nicht wählen, aber ihre Eltern gehen zur Wahl. Auf dem Zettel steht eine Liste. Wer sie nicht ändern will, faltet den Zettel und wirft ihn ein. Ankes Vater sagt: „Wer in die Kabine geht, fällt auf.“ Die Szene ist erfunden. Dass offenes Ablehnen auffiel, beschreiben Forschung und Zeitzeugen.
           en: |
             **Key question: Who ruled in the GDR, and how did the party secure its power?**
 
-            Anke (invented) is 17 in 1967 and may not vote, but her parents go to the polls. The ballot paper carries one list. Whoever does not want to change it folds the paper and drops it in. Anke's father says: "Anyone who goes into the booth stands out." The scene is invented, the practice is documented.
+            Anke (invented) is 17 in 1967 and may not vote, but her parents go to the polls. The ballot paper carries one list. Whoever does not want to change it folds the paper and drops it in. Anke's father says: "Anyone who goes into the booth stands out." The scene is invented. That open refusal stood out is described by research and eyewitnesses.
   - type: section
     id: quelle
     title: { de: Ein Foto aus einem Staatsbetrieb, en: A photo from a state firm }
@@ -32,12 +32,12 @@ blocks:
           }
         caption:
           {
-            de: "Walter Ulbricht spricht 1954 im Werk für Fernmeldewesen in Berlin-Oberschöneweide. Er führte die SED und die DDR.",
-            en: "Walter Ulbricht speaks in 1954 at the telecommunications works in Berlin-Oberschöneweide. He led the SED and the GDR.",
+            de: "Walter Ulbricht spricht 1954 im Werk für Fernmeldewesen in Berlin-Oberschöneweide. Er war Chef der SED und der mächtigste Mann der DDR.",
+            en: "Walter Ulbricht speaks in 1954 at the telecommunications works in Berlin-Oberschöneweide. He was head of the SED and the most powerful man in the GDR.",
           }
         source: { de: "global.museum-digital.org", en: "global.museum-digital.org" }
         author: "Fotograf unbekannt (Werk für Fernmeldewesen, Auftraggeber)"
-        licence: "CC-BY-SA-4.0"
+        licence: "CC BY-SA (Version ungeklärt)"
       - type: table
         caption:
           {
@@ -66,12 +66,12 @@ blocks:
                 en: "It shows the party leader close to the workers",
               }
           - - {
-                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
-                en: "Relic (from the time) or tradition (told later)?",
+                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
+                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - {
-                de: "Überrest aus der Zeit, aber vom Staat gewollt",
-                en: "A relic of its time, but wanted by the state",
+                de: "Tradition: bewusst für die Öffentlichkeit gemacht",
+                en: "Tradition: made deliberately for the public",
               }
   - type: section
     id: erklaerung
@@ -80,23 +80,23 @@ blocks:
       - type: text
         text:
           de: |
-            Die **SED** (Sozialistische Einheitspartei Deutschlands) entstand 1946 aus dem Zusammenschluss von KPD und SPD in der sowjetischen Zone. Sie beanspruchte die Führung in Staat und Gesellschaft, seit 1968 sogar in der Verfassung.
+            Die **SED** (Sozialistische Einheitspartei Deutschlands) entstand 1946 aus dem Zusammenschluss von KPD und SPD in der sowjetischen Zone, unter dem Druck der Besatzungsmacht. Sie beanspruchte die Führung in Staat und Gesellschaft, seit 1968 sogar in der Verfassung.
 
-            - **Wahlen:** Es gab eine **Einheitsliste** der „Nationalen Front“. Die Sitze waren vorher verteilt. Echte Wahl zwischen Parteien gab es nicht.
+            - **Wahlen:** Es gab neben der SED weitere Parteien, aber alle standen auf einer **Einheitsliste** der „Nationalen Front“. Die Sitze waren vorher verteilt. Echte Wahl zwischen Parteien gab es nicht.
             - **Zensur:** Zeitungen, Rundfunk und Fernsehen folgten der Parteilinie.
-            - **Stasi:** Das Ministerium für Staatssicherheit gab es seit 1950. Es nannte sich „Schild und Schwert der Partei“. Es hatte zehntausende hauptamtliche und mehr als hunderttausend **inoffizielle Mitarbeiter (IM)**: Menschen, die ihre Nachbarn, Kollegen oder Freunde heimlich meldeten. Die Stasi legte über Menschen dicke Akten an. Heute kann jeder seine Akte beim Stasi-Unterlagen-Archiv beantragen.
+            - **Stasi:** Das Ministerium für Staatssicherheit gab es seit 1950. Es verstand sich als Schutz und Waffe der Partei. Es hatte zehntausende hauptamtliche und mehr als hunderttausend **inoffizielle Mitarbeiter (IM)**: Menschen, die ihre Nachbarn, Kollegen oder Freunde heimlich meldeten. Die Stasi legte über Menschen dicke Akten an. Heute kann jeder seine Akte beim Stasi-Unterlagen-Archiv beantragen.
 
-            **Ostsicht und Westsicht:** Die SED nannte die DDR eine „Demokratie des Volkes“. Westliche Beobachter und viele Menschen in der DDR sprachen von einer Diktatur. Der Grund: Man konnte die Partei nicht abwählen.
+            **Ostsicht und Westsicht:** Die SED nannte die DDR eine sozialistische Demokratie. Westliche Beobachter und viele Menschen in der DDR sprachen von einer Diktatur. Der Grund: Man konnte die Partei nicht abwählen.
 
             **Merke:** Eine Stasi-Akte zeigt, wie die Stasi eine Person sah, nicht, wie die Person war.
           en: |
-            The **SED** (Socialist Unity Party of Germany) came into being in 1946 from the merger of the KPD and SPD in the Soviet zone. It claimed leadership in state and society, from 1968 even in the constitution.
+            The **SED** (Socialist Unity Party of Germany) came into being in 1946 from the merger of the KPD and SPD in the Soviet zone, under pressure from the occupying power. It claimed leadership in state and society, from 1968 even in the constitution.
 
-            - **Elections:** There was a **single list** of the "National Front". The seats were distributed beforehand. There was no real choice between parties.
+            - **Elections:** Besides the SED there were other parties, but all stood on a **single list** of the "National Front". The seats were distributed beforehand. There was no real choice between parties.
             - **Censorship:** Newspapers, radio and television followed the party line.
-            - **Stasi:** The Ministry for State Security existed from 1950. It called itself the "shield and sword of the party". It had tens of thousands of full-time staff and more than a hundred thousand **unofficial collaborators (IM)**: people who secretly reported on their neighbours, colleagues or friends. The Stasi kept thick files on people. Today anyone can apply for their file at the Stasi Records Archive.
+            - **Stasi:** The Ministry for State Security existed from 1950. It saw itself as protector and weapon of the party. It had tens of thousands of full-time staff and more than a hundred thousand **unofficial collaborators (IM)**: people who secretly reported on their neighbours, colleagues or friends. The Stasi kept thick files on people. Today anyone can apply for their file at the Stasi Records Archive.
 
-            **Eastern view and western view:** The SED called the GDR a "democracy of the people". Western observers and many people in the GDR spoke of a dictatorship. The reason: the party could not be voted out.
+            **Eastern view and western view:** The SED called the GDR a socialist democracy. Western observers and many people in the GDR spoke of a dictatorship. The reason: the party could not be voted out.
 
             **Note:** A Stasi file shows how the Stasi saw a person, not what the person was like.
       - type: definition
@@ -118,8 +118,8 @@ blocks:
         rowHeaders: true
         rows:
           - - { de: Wahlen, en: Elections }
-            - { de: "Mehrere Parteien", en: "Several parties" }
-            - { de: "Einheitsliste", en: "Single list" }
+            - { de: "Wettbewerb mehrerer Parteien", en: "Competition between several parties" }
+            - { de: "Einheitsliste, Sitze vorher verteilt", en: "Single list, seats distributed beforehand" }
           - - { de: Presse, en: Press }
             - { de: "Frei, mit Grenzen", en: "Free, with limits" }
             - { de: "Parteilinie", en: "Party line" }
@@ -192,8 +192,8 @@ blocks:
       - type: single-choice
         id: akte-lesen
         text:
-          de: "Du liest in einer Stasi-Akte, dass ein Nachbar „unzuverlässig“ sei. Was weißt du dadurch?"
-          en: 'In a Stasi file you read that a neighbour is "unreliable". What do you know from that?'
+          de: "Stell dir ein erfundenes Beispiel vor: In einer Stasi-Akte steht, ein Nachbar sei „unzuverlässig“. Was weißt du dadurch?"
+          en: 'Imagine an invented example: a Stasi file says a neighbour is "unreliable". What do you know from that?'
         options:
           - text:
               {

@@ -14,11 +14,11 @@ blocks:
           de: |
             **Leitfrage: Wie sah das Leben von Kindern und Erwachsenen in der DDR aus, und was war dabei nicht frei?**
 
-            Anke (erfunden) ist 14. Im Frühjahr 1964 nimmt sie an der **Jugendweihe** teil, einer staatlichen Feier, die in der DDR an die Stelle der Konfirmation trat. Ihre Eltern sind nicht begeistert, aber sie wollen keinen Ärger. Anke war Jungpionierin und ist nun in der FDJ. Ihre Eltern sind beide berufstätig, und die Kinderkrippe hat sie schon als Baby gekannt.
+            Anke (erfunden) ist 14. Im Frühjahr 1964 nimmt sie an der **Jugendweihe** teil, einer staatlichen Feier, die in der DDR für viele an die Stelle der Konfirmation trat. Ihre Eltern sind nicht begeistert, aber sie wollen keinen Ärger. Anke war Pionierin und ist nun in der FDJ. Ihre Eltern sind beide berufstätig.
           en: |
             **Key question: What was life like for children and adults in the GDR, and what was not free about it?**
 
-            Anke (invented) is 14. In spring 1964 she takes part in the **Jugendweihe**, a state ceremony that took the place of confirmation in the GDR. Her parents are not thrilled, but they want no trouble. Anke was a Young Pioneer and is now in the FDJ. Both her parents work, and she knew the nursery from babyhood.
+            Anke (invented) is 14. In spring 1964 she takes part in the **Jugendweihe**, a state ceremony that in the GDR took the place of confirmation for many. Her parents are not thrilled, but they want no trouble. Anke was a Pioneer and is now in the FDJ. Both her parents work.
   - type: section
     id: quelle
     title: { de: Ein Werksfoto, en: A factory photo }
@@ -37,7 +37,7 @@ blocks:
           }
         source: { de: "global.museum-digital.org", en: "global.museum-digital.org" }
         author: "Fotograf unbekannt (Werk für Fernmeldewesen)"
-        licence: "CC-BY-SA-4.0"
+        licence: "CC BY-SA (Version ungeklärt)"
       - type: table
         caption: { de: "Quellenkärtchen zum Werksfoto", en: "Source card for the factory photo" }
         header:
@@ -62,12 +62,12 @@ blocks:
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es zeigt ein Produkt des Werks", en: "It shows a product of the works" }
           - - {
-                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
-                en: "Relic (from the time) or tradition (told later)?",
+                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
+                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - {
-                de: "Überrest aus der Zeit, aber ein gestelltes Werksfoto",
-                en: "A relic of its time, but a staged factory photo",
+                de: "Überrest aus der Zeit, aber wohl gestellt (Foto von 1953/54, Szene von 1964: andere Zeit)",
+                en: "A relic of its time, but probably staged (photo of 1953/54, scene of 1964: a different time)",
               }
   - type: section
     id: erklaerung
@@ -76,7 +76,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Schule und Jugend:** Alle Kinder gingen zehn Jahre in dieselbe Schule. Es gab die Kinderorganisation der **Jungpioniere** und danach die Jugendorganisation **FDJ**. Das Fach Staatsbürgerkunde lehrte die Sicht der SED. Wer sich verweigerte, konnte Nachteile bei Studium und Beruf haben.
+            **Schule und Jugend:** Alle Kinder gingen zehn Jahre in dieselbe Schule. Es gab die Kinderorganisation der **Pioniere** (Jungpioniere und Thälmannpioniere) und danach die Jugendorganisation **FDJ**. Das Fach Staatsbürgerkunde lehrte die Sicht der SED. Wer sich verweigerte, konnte Nachteile bei Studium und Beruf haben.
 
             **Arbeit:** Fast alle hatten Arbeit, auch die meisten Frauen. Betriebe boten oft Kinderkrippen und Ferienplätze. Das war eine soziale Sicherheit.
 
@@ -84,7 +84,7 @@ blocks:
 
             **Ostsicht und Westsicht:** Die SED sprach von sozialer Sicherheit und Gemeinschaft. Im Westen wurde vor allem der Mangel an Freiheit und Auswahl gesehen. Viele Menschen in der DDR erlebten beides.
           en: |
-            **School and youth:** All children went to the same school for ten years. There was the children's organisation of the **Young Pioneers** and then the youth organisation **FDJ**. The subject civics taught the SED's view. Those who refused could face disadvantages at university and at work.
+            **School and youth:** All children went to the same school for ten years. There was the children's organisation of the **Pioneers** (Young Pioneers and Thälmann Pioneers) and then the youth organisation **FDJ**. The subject civics taught the SED's view. Those who refused could face disadvantages at university and at work.
 
             **Work:** Almost everyone had a job, most women too. Firms often offered nurseries and holiday places. That was social security.
 
@@ -94,8 +94,8 @@ blocks:
       - type: definition
         term: { de: Jugendweihe, en: Jugendweihe }
         explanation:
-          de: "Eine staatliche Feier für 14-Jährige in der DDR, die an die Stelle der Konfirmation trat."
-          en: "A state ceremony for 14-year-olds in the GDR that took the place of confirmation."
+          de: "Eine staatliche Feier für 14-Jährige in der DDR, die für viele an die Stelle der Konfirmation trat."
+          en: "A state ceremony for 14-year-olds in the GDR that took the place of confirmation for many."
       - type: table
         caption:
           {
@@ -110,10 +110,10 @@ blocks:
         rows:
           - - { de: Jugend, en: Youth }
             - { de: "Vereine, Kirchen, Freizeit", en: "Clubs, churches, leisure" }
-            - { de: "Pioniere und FDJ", en: "Pioneers and FDJ" }
+            - { de: "Pioniere und FDJ, Kirchen unter Druck", en: "Pioneers and FDJ, churches under pressure" }
           - - { de: Arbeit, en: Work }
-            - { de: "Arbeitsmarkt", en: "Job market" }
-            - { de: "Arbeit für fast alle", en: "Work for almost all" }
+            - { de: "Arbeit für die meisten", en: "Work for most" }
+            - { de: "Recht und Pflicht zur Arbeit", en: "Right and duty to work" }
           - - { de: Konsum, en: Shopping }
             - { de: "Viel Auswahl", en: "Wide choice" }
             - { de: "Oft Mangel", en: "Often shortages" }
@@ -127,9 +127,12 @@ blocks:
           de: "Ordne jede Einrichtung der DDR ihrer Aufgabe zu."
           en: "Match each GDR institution to its task."
         pairs:
-          - left: { de: Jungpioniere, en: Young Pioneers }
+          - left: { de: Pionierorganisation, en: Pioneer organisation }
             right:
-              { de: "Kinderorganisation der Partei in der Schule", en: "The party's children's organisation at school" }
+              {
+                de: "Kinderorganisation, die in der Schule auftrat",
+                en: "Children's organisation that appeared at school",
+              }
           - left: { de: FDJ, en: FDJ }
             right:
               {
@@ -141,7 +144,10 @@ blocks:
           - left: { de: Staatsbürgerkunde, en: Civics }
             right: { de: "Unterrichtsfach mit der Sicht der SED", en: "School subject with the SED's view" }
         distractors:
-          - { de: "Eine Kirche, die Jugendliche aufnahm", en: "A church that took in young people" }
+          - {
+              de: "Ein Sportverein, in den man nach Leistung aufgenommen wurde",
+              en: "A sports club that admitted people by performance",
+            }
         explanation:
           {
             de: "Alle vier Einrichtungen banden Kinder früh an den Staat.",
@@ -207,15 +213,14 @@ blocks:
           de: "Bring Ankes Weg durch die Einrichtungen der DDR in die richtige Reihenfolge."
           en: "Put Anke's path through the institutions of the GDR in the right order."
         items:
-          - { de: "Kinderkrippe", en: "Nursery" }
-          - { de: "Jungpionierin in der Schule", en: "Young Pioneer at school" }
+          - { de: "Eintritt in die Pionierorganisation", en: "Joining the Pioneer organisation" }
           - { de: "Jugendweihe", en: "Jugendweihe" }
-          - { de: "Mitglied der FDJ", en: "Member of the FDJ" }
+          - { de: "Berufsausbildung", en: "Vocational training" }
           - { de: "Arbeit im Betrieb", en: "Work in a firm" }
         explanation:
           {
-            de: "Der Staat begleitete das Leben von der Krippe bis zum Betrieb.",
-            en: "The state accompanied life from the nursery to the firm.",
+            de: "Der Staat begleitete das Leben von der Schule bis zum Betrieb.",
+            en: "The state accompanied life from school to the firm.",
           }
       - type: single-choice
         id: werksfoto
@@ -231,7 +236,7 @@ blocks:
             correct: true
             info:
               {
-                de: "Das Kärtchen nennt: Werksdokumentation, gestellt.",
+                de: "Das Kärtchen nennt: Werksdokumentation, wohl gestellt.",
                 en: "The card says: factory documentation, staged.",
               }
           - text:

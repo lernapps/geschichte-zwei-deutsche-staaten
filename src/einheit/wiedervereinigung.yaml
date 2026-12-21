@@ -70,8 +70,8 @@ blocks:
             author: { de: "Willy Brandt (Altbundeskanzler)", en: "Willy Brandt (former Federal Chancellor)" },
             work:
               {
-                de: "Interview des SFB am 10. November 1989",
-                en: "Interview with the broadcaster SFB, 10 November 1989",
+                de: "Radiointerview des SFB am 10. November 1989",
+                en: "Radio interview with the broadcaster SFB, 10 November 1989",
               },
           }
         source: { de: "willy-brandt-biografie.de", en: "willy-brandt-biografie.de" }
@@ -86,8 +86,8 @@ blocks:
         rows:
           - - { de: "Was?", en: "What?" }
             - {
-                de: "Ein Satz aus einem Fernsehinterview, kein Satz aus der Rede am Rathaus",
-                en: "A sentence from a television interview, not from the speech at the town hall",
+                de: "Ein Satz aus einem Radiointerview, kein Satz aus der Rede am Rathaus",
+                en: "A sentence from a radio interview, not from the speech at the town hall",
               }
           - - { de: "Wer?", en: "Who?" }
             - { de: "Willy Brandt, früherer Bundeskanzler", en: "Willy Brandt, former Federal Chancellor" }
@@ -97,12 +97,12 @@ blocks:
                 en: "10 November 1989, one day after the fall of the Wall",
               }
           - - { de: "Für wen?", en: "For whom?" }
-            - { de: "Für das Fernsehpublikum", en: "For the television audience" }
+            - { de: "Für Radiohörer", en: "For radio listeners" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Er ordnete den Tag ein", en: "He put the day in context" }
           - - {
-                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
-                en: "Relic (from the time) or tradition (told later)?",
+                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
+                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
       - type: quote
@@ -156,8 +156,8 @@ blocks:
                 en: "It fixed the borders of united Germany",
               }
           - - {
-                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
-                en: "Relic (from the time) or tradition (told later)?",
+                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
+                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - { de: "Überrest aus der Zeit, ein amtlicher Text", en: "A relic of its time, an official text" }
       - type: figure
@@ -169,8 +169,8 @@ blocks:
           }
         caption:
           {
-            de: "Abschiedszeremonie der alliierten Stadtkommandanten vor Schloss Charlottenburg, 1990, zur Deutschen Einheit.",
-            en: "Farewell ceremony of the Allied city commandants in front of Charlottenburg Palace, 1990, for German unity.",
+            de: "Verabschiedung der westlichen Stadtkommandanten vor Schloss Charlottenburg, 1990, im Zusammenhang mit der Deutschen Einheit (genaues Datum ungeklärt).",
+            en: "Farewell ceremony of the western city commandants in front of Charlottenburg Palace, 1990, in connection with German unity (exact date unclear).",
           }
         source: { de: "europeana.eu", en: "europeana.eu" }
         author: "Fotograf unbekannt (AlliiertenMuseum, US-Army-Fotoarchiv)"
@@ -199,12 +199,12 @@ blocks:
             - { de: "Für Archiv und Presse", en: "For archive and press" }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Es hielt das Ende der alliierten Rechte in Berlin fest",
-                en: "It recorded the end of Allied rights in Berlin",
+                de: "Es hielt die Verabschiedung der Stadtkommandanten fest",
+                en: "It recorded the farewell of the city commandants",
               }
           - - {
-                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
-                en: "Relic (from the time) or tradition (told later)?",
+                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
+                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
   - type: section
@@ -214,13 +214,13 @@ blocks:
       - type: text
         text:
           de: |
-            Am 18. März 1990 fand in der DDR die erste freie Wahl zur Volkskammer statt. Am 1. Juli 1990 kam die D-Mark in die DDR. Das war die **Währungsunion**. Am 31. August 1990 schlossen beide Staaten den Einigungsvertrag. Dazu mussten auch die vier Siegermächte zustimmen, denn sie hatten seit 1945 Rechte in Deutschland. Das regelte der **Zwei-plus-Vier-Vertrag** vom 12. September 1990: Die beiden deutschen Staaten verhandelten mit USA, Sowjetunion, Großbritannien und Frankreich. Die Grenzen, auch zu Polen, wurden anerkannt. Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei.
+            Am 18. März 1990 fand in der DDR die erste freie Wahl zur Volkskammer statt. Am 1. Juli 1990 kam die D-Mark in die DDR. Das war die **Währungsunion**. Am 31. August 1990 schlossen beide Staaten den Einigungsvertrag. Dazu mussten auch die vier Siegermächte zustimmen, denn sie hatten seit 1945 Rechte in Deutschland. Das regelte der **Zwei-plus-Vier-Vertrag** vom 12. September 1990: Die beiden deutschen Staaten verhandelten mit USA, Sowjetunion, Großbritannien und Frankreich. Die Grenzen wurden bestätigt. Die Grenze zu Polen wurde im November 1990 in einem eigenen Vertrag festgeschrieben. Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei.
 
             **Westsicht und Ostsicht:** Im Westen feierten viele die Einheit, sorgten sich aber um Kosten. Im Osten verbanden viele die Einheit mit Freiheit und Reisen, aber auch mit Betriebsschließungen und Arbeitslosigkeit.
 
             **Rückblick:** Die Tabelle fasst beide Staaten zusammen.
           en: |
-            On 18 March 1990 the first free election of the Volkskammer took place in the GDR. On 1 July 1990 the D-Mark came to the GDR. That was the **currency union**. On 31 August 1990 both states concluded the Unification Treaty. The four victorious powers also had to agree, because they had held rights in Germany since 1945. That was settled by the **Two-Plus-Four Treaty** of 12 September 1990: the two German states negotiated with the USA, the Soviet Union, Britain and France. The borders, including that with Poland, were recognised. On 3 October 1990 the GDR joined the Federal Republic.
+            On 18 March 1990 the first free election of the Volkskammer took place in the GDR. On 1 July 1990 the D-Mark came to the GDR. That was the **currency union**. On 31 August 1990 both states concluded the Unification Treaty. The four victorious powers also had to agree, because they had held rights in Germany since 1945. That was settled by the **Two-Plus-Four Treaty** of 12 September 1990: the two German states negotiated with the USA, the Soviet Union, Britain and France. The borders were confirmed. The border with Poland was fixed in November 1990 in a treaty of its own. On 3 October 1990 the GDR joined the Federal Republic.
 
             **Western view and eastern view:** In the west many celebrated unity but worried about costs. In the east many linked unity with freedom and travel, but also with closing firms and unemployment.
 
@@ -250,9 +250,9 @@ blocks:
           - - { de: Jugend, en: Youth }
             - { de: "Freie Vereine", en: "Free clubs" }
             - { de: "Pioniere und FDJ", en: "Pioneers and FDJ" }
-          - - { de: Heute, en: Today }
-            - { de: "Gilt weiter", en: "Still in force" }
-            - { de: "Beendet 1990", en: "Ended 1990" }
+          - - { de: Schwäche, en: Weakness }
+            - { de: "Ungleichheit und Arbeitslosigkeit", en: "Inequality and unemployment" }
+            - { de: "Mangel und Zwang", en: "Shortages and pressure" }
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -326,8 +326,8 @@ blocks:
       - type: single-choice
         id: brandt-quelle
         text:
-          de: "Der Satz „Jetzt wächst zusammen, was zusammengehört“ wird oft Brandts Rede am Rathaus Schöneberg zugeschrieben. Brandt sagte in einem Fernsehinterview am Tag nach dem Mauerfall etwas Ähnliches. Was folgt für deine Quellenarbeit?"
-          en: 'The sentence "Now what belongs together is growing together" is often credited to Brandt''s speech at the Schöneberg town hall. Brandt said something similar in a television interview the day after the Wall fell. What follows for your work with sources?'
+          de: "Der Satz „Jetzt wächst zusammen, was zusammengehört“ wird oft Brandts Rede am Rathaus Schöneberg zugeschrieben. Brandt sagte den Satz in einem Radiointerview am Tag nach dem Mauerfall. Was folgt für deine Quellenarbeit?"
+          en: 'The sentence "Now what belongs together is growing together" is often credited to Brandt''s speech at the Schöneberg town hall. Brandt said the sentence in a radio interview the day after the Wall fell. What follows for your work with sources?'
         options:
           - text:
               {
@@ -530,6 +530,6 @@ blocks:
       - type: text
         text:
           de: |
-            Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. An der Bernauer Straße in Berlin erinnert die Gedenkstätte Berliner Mauer an die Teilung und an die Menschen, die dabei starben. Das Stasi-Unterlagen-Archiv bewahrt die Akten der Stasi, und Betroffene können sie einsehen. Das Grundgesetz sichert in Artikel 1 die Würde jedes Menschen und in Artikel 5 die Meinungsfreiheit. In der DDR galt Kritik an der SED nicht als geschützt.
+            Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. An der Bernauer Straße in Berlin erinnert die Gedenkstätte Berliner Mauer an die Teilung und an die Menschen, die dabei starben. Das Stasi-Unterlagen-Archiv bewahrt die Akten der Stasi, und Betroffene können sie einsehen. Das Grundgesetz sichert in Artikel 1 die Würde jedes Menschen und in Artikel 5 die Meinungsfreiheit. In der DDR wurde Kritik an der SED faktisch nicht geduldet.
           en: |
-            **3 October** is the Day of German Unity, a public holiday. On Bernauer Straße in Berlin the Berlin Wall Memorial recalls the division and the people who died in it. The Stasi Records Archive keeps the Stasi files, and those affected can look at them. The Basic Law secures in Article 1 the dignity of every person and in Article 5 freedom of opinion. In the GDR criticism of the SED was not protected.
+            **3 October** is the Day of German Unity, a public holiday. On Bernauer Straße in Berlin the Berlin Wall Memorial recalls the division and the people who died in it. The Stasi Records Archive keeps the Stasi files, and those affected can look at them. The Basic Law secures in Article 1 the dignity of every person and in Article 5 freedom of opinion. In the GDR criticism of the SED was in practice not tolerated.

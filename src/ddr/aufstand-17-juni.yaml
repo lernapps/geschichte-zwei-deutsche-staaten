@@ -71,10 +71,13 @@ blocks:
                 en: "They wanted to stop the increase of work norms",
               }
           - - {
-                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
-                en: "Relic (from the time) or tradition (told later)?",
+                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
+                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
-            - { de: "Überrest aus der Zeit", en: "A relic of its time" }
+            - {
+                de: "Überrest aus der Zeit, unabsichtlich überliefert",
+                en: "A relic of its time, passed on unintentionally",
+              }
       - type: quote
         text:
           {
@@ -117,8 +120,8 @@ blocks:
           - - { de: "Warum?", en: "Why?" }
             - { de: "Erinnerung an einen Tag festhalten", en: "To record the memory of a day" }
           - - {
-                de: "Überrest (aus der Zeit) oder Tradition (später erzählt)?",
-                en: "Relic (from the time) or tradition (told later)?",
+                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
+                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - {
                 de: "Tradition: später aufgeschrieben, aus der Erinnerung",
@@ -133,9 +136,9 @@ blocks:
           de: |
             Die DDR-Regierung verlangte 1953 von den Arbeitern, die **Arbeitsnormen** um zehn Prozent zu erhöhen. Eine Norm sagt, wie viel Arbeit für einen Lohn zu leisten ist. Am 16. Juni zogen Bauarbeiter durch Ost-Berlin zum Regierungsgebäude. Am 17. Juni wurde daraus ein **Aufstand** in vielen Orten der DDR. Die Forderungen gingen weiter: Die Menschen riefen nach Rücktritt der Regierung und freien Wahlen.
 
-            Sowjetische Truppen und Panzer beendeten den Aufstand noch am 17. Juni. Die Forschung nennt mindestens 55 belegte Todesopfer. Viele wurden verhaftet.
+            Sowjetische Truppen und Panzer beendeten den Aufstand in Berlin noch am 17. Juni. In anderen Orten dauerten Proteste noch einige Tage. Die Forschung nennt mindestens 55 belegte Todesopfer, weitere Fälle sind ungeklärt. Viele wurden verhaftet.
 
-            **Ostsicht:** Die SED nannte den Aufstand einen „faschistischen Putschversuch“, den der Westen gesteuert habe.
+            **Ostsicht:** Die SED deutete den Aufstand als einen vom Westen gesteuerten faschistischen Putschversuch.
 
             **Westsicht:** In der Bundesrepublik wurde der 17. Juni bis 1990 ein Feiertag, der „Tag der deutschen Einheit“. Heute sieht die Forschung einen Aufstand von Arbeitern, der aus Protest gegen Normen zu einer Forderung nach Freiheit wurde.
 
@@ -143,9 +146,9 @@ blocks:
           en: |
             In 1953 the GDR government demanded that workers raise their **work norms** by ten per cent. A norm says how much work must be done for a wage. On 16 June building workers marched through East Berlin to the government building. On 17 June this became an **uprising** in many places in the GDR. The demands went further: people called for the government to resign and for free elections.
 
-            Soviet troops and tanks ended the uprising on 17 June itself. Research names at least 55 documented deaths. Many were arrested.
+            Soviet troops and tanks ended the uprising in Berlin on 17 June itself. In other places protests lasted a few more days. Research names at least 55 documented deaths, further cases are unclear. Many were arrested.
 
-            **Eastern view:** The SED called the uprising a "fascist coup attempt" steered by the west.
+            **Eastern view:** The SED interpreted the uprising as a fascist coup attempt steered by the west.
 
             **Western view:** In the Federal Republic 17 June became a public holiday until 1990, the "Day of German Unity". Today research sees an uprising of workers that grew from a protest against norms into a demand for freedom.
 
@@ -258,7 +261,11 @@ blocks:
               { de: "Die Menschen wollten mehr Freiheit, nicht weniger.", en: "People wanted more freedom, not less." }
           - text: { de: "Es soll freie Wahlen geben.", en: "There should be free elections." }
             correct: true
-            info: { de: "Die Forderung ging über die Arbeit hinaus.", en: "The demand went beyond work." }
+            info:
+              {
+                de: "Das belegen weitere Quellen wie die Streikkomitees. Die beiden Quellen hier zeigen es nicht.",
+                en: "Further sources such as the strike committees show this. The two sources here do not.",
+              }
           - text:
               {
                 de: "Die Betriebe sollen in Privatbesitz zurückgegeben werden.",
@@ -299,8 +306,8 @@ blocks:
       - type: single-choice
         id: ende
         text:
-          de: "Warum endete der Aufstand schon am 17. Juni?"
-          en: "Why did the uprising end on 17 June itself?"
+          de: "Warum endete der Aufstand in Berlin schon am 17. Juni?"
+          en: "Why did the uprising in Berlin end on 17 June itself?"
         options:
           - text:
               {
