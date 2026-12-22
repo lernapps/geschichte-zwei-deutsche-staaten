@@ -87,10 +87,7 @@ blocks:
                 de: "Sie wollten die Erhöhung der Arbeitsnormen verhindern",
                 en: "They wanted to stop the increase of work norms",
               }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - {
                 de: "Überrest: Der Brief sollte damals etwas erreichen, nicht die Nachwelt belehren",
                 en: "A relic: the letter was meant to achieve something then, not to teach later readers",
@@ -140,10 +137,7 @@ blocks:
             - { de: "Für Leserinnen und Leser eines Sammelbandes", en: "For readers of a collected volume" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Er wollte festhalten, was er erlebt hat", en: "He wanted to record what he had experienced" }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - {
                 de: "Tradition: später aufgeschrieben, aus der Erinnerung",
                 en: "Tradition: written down later, from memory",

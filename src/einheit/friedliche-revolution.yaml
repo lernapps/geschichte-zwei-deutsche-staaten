@@ -90,10 +90,7 @@ blocks:
                 de: "Sie sollten Gewalt verhindern und einen Dialog beginnen",
                 en: "They wanted to prevent violence and start a dialogue",
               }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
       - type: figure
         image: images/montagsdemo-transparent-bald-ddrepublik-1989.jpg
@@ -130,10 +127,7 @@ blocks:
             - { de: "Für die Demonstration auf der Straße", en: "For the demonstration in the street" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es drückte eine Forderung der Straße aus", en: "It expressed a demand of the street" }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
       - type: quote
         text:
@@ -179,10 +173,7 @@ blocks:
             - { de: "Für Journalisten und das Fernsehpublikum", en: "For journalists and the television audience" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Er sollte eine neue Regel für Reisen bekannt geben", en: "He was to announce a new travel rule" }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - {
                 de: "Tradition: bewusst für die Öffentlichkeit gesprochen, wenn auch unsicher",
                 en: "Tradition: said deliberately for the public, even if uncertainly",

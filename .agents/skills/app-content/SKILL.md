@@ -36,6 +36,16 @@ Kurze Sätze, klare Zusammenhänge (weil, deshalb, trotzdem), Motive aller Betei
 
 Fotos und Dokumente im Original, Nachweis aus der Bilder-Session (Branch `bilder/geschichte`, `geschichte-zwei-deutsche-staaten/nachweis.yaml`) im `figure` mit `source`, `author`, `licence`. Keine Fotos von Maueropfern im Sterben. Komponenten: `ZeitstrahlAnzeige` (G-01) am Kapitelanfang, `KarteAnzeige` (G-02, Daten `deutschland-*`, `osteuropa-*`), `VerlaufskurveAnzeige` (G-04). Kopien aus lernapps/app-templates, Branch `konzepte/geschichte`, mit Herkunft im Dateikopf.
 
+## Component uses
+
+Die erste Seite einer Komponente erklärt in einer kleinen Szene, was man sieht und was man bedienen kann; spätere Seiten nennen nur die Aufgabe. Legende, Orte und Markierungen zeigen nur, was die Seite braucht. Quellenkärtchen: letzte Zeile immer „Überrest oder Tradition?“. Vergleichstabellen heißen „Vergleichstabelle Ost – West: <Thema>“.
+
+| Name | Einführung | Bedienung | Begriffe | Beschriftungen |
+|---|---|---|---|---|
+| Zeitstrahl (`ZeitstrahlAnzeige`) | `westen/das-brauchst-du` | nur ablesen | Zeitstrahl, Ausschnitt | „Maßstab: großer Zeitstrahl“, „Kapitel n: …“, „Ausschnitt“, „Eingetragen:“, „Davor schon eingetragen:“ |
+| Karte (`KarteAnzeige`) | `ddr/mauerbau` (dicker Rand „neu“: `einheit/umbruch-osteuropa`) | Knöpfe wählen den Stand | Karte, Gebiete, Orte | „Stand der Karte“, „Gebiete:“, „Orte:“, „neu“; „Bundesrepublik“, „DDR“ mit je gleicher Farbe, gleichem Muster und Buchstaben (B, D) |
+| Kurve (`VerlaufskurveAnzeige`) | `einheit/entspannung` | nur ablesen | Kurve, Einschätzung; Stufen Entspannung, Annäherung, Misstrauen, Krise, Kriegsgefahr | Titel mit „(Einschätzung)“, „Dein Urteil fehlt noch:“ |
+
 ## Sources
 
 Wortlaute aus `texte.yaml` der Bilder-Session, genau zitiert und mit Nachweis; keine Zitate aus dem Gedächtnis. Brandts Satz „was zusammengehört“ stammt aus dem SFB-Interview vom 10.11.1989, nicht aus der Rede am Rathaus Schöneberg. „Wer zu spät kommt …“ ist nicht belegt und steht nicht in der App. Ein echtes Zeitzeugeninterview im Wortlaut wurde nicht geliefert; die App lässt Fragen an Zeitzeugen entwickeln.

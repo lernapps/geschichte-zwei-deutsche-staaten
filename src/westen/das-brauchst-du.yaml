@@ -23,9 +23,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wann spielt dieses Kapitel? Der Zeitstrahl zeigt die Jahre und die wichtigsten Ereignisse.
+            Wann spielt dieses Kapitel? Das zeigt der **Zeitstrahl**. Oben siehst du die großen Epochen, der dunkle Strich darunter markiert die Zeit des Kapitels. Der **Ausschnitt** vergrößert diese Jahre: Die Zahlen in den Kreisen stehen für die Ereignisse in der Liste. Ganz unten stehen frühere Ereignisse. Am Zeitstrahl kannst du nichts antippen, du liest ihn nur ab.
           en: |
-            When does this chapter take place? The timeline shows the years and the most important events.
+            When does this chapter take place? The **timeline** shows it. At the top you see the great eras, and the dark mark below them shows the time of the chapter. The **close-up** enlarges these years: the numbers in the circles stand for the events in the list. Earlier events are listed at the very bottom. There is nothing to tap on the timeline, you just read it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -34,11 +34,10 @@ blocks:
             {
               von: 1948,
               bis: 1969,
-              name: { de: "Kapitel 1: Aufbruch im Westen", en: "Chapter 1: new start in the west" },
+              name: { de: "Kapitel 1: Aufbruch im Westen", en: "Chapter 1: New beginnings in the west" },
             }
           frueher:
             [
-              { name: { de: "Erster Weltkrieg", en: "First World War" }, jahr: 1914 },
               { name: { de: "NS-Diktatur", en: "Nazi dictatorship" }, jahr: 1933 },
               { name: { de: "Kriegsende", en: "End of the war" }, jahr: 1945 },
             ]
@@ -51,7 +50,7 @@ blocks:
             ]
           texte:
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
+            massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: large timeline" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
               {

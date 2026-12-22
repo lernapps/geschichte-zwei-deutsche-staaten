@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 6
-failedChecks: { checks-pass: 6, usable-at-360px: 5 }
+failedChecks: { checks-pass: 8, usable-at-360px: 5 }
 ---
 
 # Plan: geschichte-zwei-deutsche-staaten, first version

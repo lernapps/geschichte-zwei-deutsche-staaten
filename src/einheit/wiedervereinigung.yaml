@@ -61,14 +61,14 @@ blocks:
             - id: zwei
               name: { de: "Bis 1990", en: "Until 1990" }
               gebiete: [brd, ddr]
-              orte: [berlin, bonn, leipzig]
+              orte: [berlin, leipzig]
               satz:
                 de: "Bis 1990: zwei Staaten, Bundesrepublik und DDR."
                 en: "Until 1990: two states, the Federal Republic and the GDR."
             - id: eins
               name: { de: "Seit dem 3. Oktober 1990", en: "Since 3 October 1990" }
               gebiete: [deutschland]
-              orte: [berlin, bonn, leipzig]
+              orte: [berlin, leipzig]
               satz:
                 de: "Seit dem 3. Oktober 1990: ein Staat, mit Berlin als Hauptstadt."
                 en: "Since 3 October 1990: one state, with Berlin as its capital."
@@ -77,7 +77,7 @@ blocks:
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
@@ -137,10 +137,7 @@ blocks:
             - { de: "Für Radiohörer", en: "For radio listeners" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Er wollte erklären, was der Tag bedeutete", en: "He wanted to explain what the day meant" }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - { de: "Für das Jahr 1989 ein Überrest aus der Zeit", en: "For the year 1989 a relic of its time" }
       - type: quote
         text:
@@ -192,10 +189,7 @@ blocks:
                 de: "Die Staaten wollten die Grenzen des vereinten Deutschland festlegen",
                 en: "The states wanted to fix the borders of united Germany",
               }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - { de: "Überrest aus der Zeit, ein amtlicher Text", en: "A relic of its time, an official text" }
       - type: figure
         image: images/abschiedszeremonie-stadtkommandanten-charlottenburg-1990.jpg
@@ -239,10 +233,7 @@ blocks:
                 de: "Es hielt die Verabschiedung der Stadtkommandanten fest",
                 en: "It recorded the farewell of the city commandants",
               }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
   - type: section
     id: erklaerung
@@ -476,13 +467,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**. Sie erzählen lebendig, aber aus der Sicht einer einzelnen Person.
+            **Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**. Sie erzählen lebendig, aber aus der Sicht einer einzelnen Person, und Erinnerungen können sich irren. Vergleiche sie deshalb mit weiteren Quellen und mit Darstellungen, also Texten, die später darüber geschrieben wurden.
 
-            Eine gute Frage ist offen: Sie legt die Antwort nicht in den Mund. Veröffentlichte Gespräche findest du im Zeitzeugenportal. Führst du selbst ein Gespräch, frage vorher, ob du mitschreiben darfst.
+            Eine gute Frage ist offen: Sie legt die Antwort nicht in den Mund. Sie fragt nach dem, was die Person selbst erlebt hat. Veröffentlichte Gespräche findest du im Zeitzeugenportal. Führst du selbst ein Gespräch, frage vorher, ob du mitschreiben darfst.
           en: |
-            **Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**. They are vivid, but they show one person's view.
+            **Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**. They are vivid, but they show one person's view, and memories can be wrong. So compare them with further sources and with accounts, that is, texts written about the events later.
 
-            A good question is open: it does not put the answer in the other person's mouth. You can find published interviews in the eyewitness portal. If you hold a conversation yourself, ask first whether you may take notes.
+            A good question is open: it does not put the answer in the other person's mouth. It asks about what the person experienced themselves. You can find published interviews in the eyewitness portal. If you hold a conversation yourself, ask first whether you may take notes.
       - type: multiple-choice
         id: fragen
         text:

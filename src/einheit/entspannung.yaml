@@ -39,9 +39,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wie gespannt war das Verhältnis zwischen Ost und West von 1961 bis 1972? Die Kurve zeigt eine Einschätzung, keine Messung.
+            Wie gespannt war das Verhältnis zwischen Ost und West von 1961 bis 1972? Das zeigt die **Kurve**: Von links nach rechts vergeht die Zeit. Je höher ein Punkt liegt, desto gespannter war die Lage, von „Entspannung“ unten bis „Kriegsgefahr“ oben. Die Nummern gehören zu den Sätzen unter der Kurve. Die Kurve zeigt eine Einschätzung, keine Messung. Du kannst sie nicht antippen. Den Punkt mit dem Fragezeichen (1979) beurteilst du in der ersten Übung.
           en: |
-            How tense was the relationship between east and west from 1961 to 1972? The curve shows an assessment, not a measurement.
+            How tense was the relationship between east and west from 1961 to 1972? The **curve** shows it: time runs from left to right. The higher a point is, the more tense things were, from "Détente" at the bottom to "Risk of war" at the top. The numbers belong to the sentences below the curve. The curve shows an assessment, not a measurement. There is nothing to tap. You judge the point with the question mark (1979) in the first exercise.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -55,7 +55,7 @@ blocks:
             - { jahr: 1961, name: { de: Mauerbau, en: Building of the Wall }, stufe: 4 }
             - { jahr: 1962, name: { de: Kubakrise, en: Cuban Missile Crisis }, stufe: 5 }
             - { jahr: 1970, name: { de: Ostverträge, en: Eastern treaties }, stufe: 2 }
-            - { jahr: 1972, name: { de: Grundlagenvertrag, en: Basic Treaty }, stufe: 1 }
+            - { jahr: 1972, name: { de: "Grundlagen\u00ADvertrag", en: Basic Treaty }, stufe: 1 }
           offen: { jahr: 1979, name: { de: NATO-Doppelbeschluss, en: NATO Double-Track Decision } }
           texte:
             titel:
@@ -127,10 +127,7 @@ blocks:
                 de: "Er sollte das Verhältnis der beiden Staaten regeln",
                 en: "It was to settle the relationship between the two states",
               }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - { de: "Überrest aus der Zeit, ein amtlicher Text", en: "A relic of its time, an official text" }
       - type: figure
         image: images/brandt-paris-1971.jpg
@@ -164,10 +161,7 @@ blocks:
             - { de: "Für Zeitungen und Archive", en: "For newspapers and archives" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es hielt einen Auftritt des Kanzlers fest", en: "It recorded an appearance of the chancellor" }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
   - type: section
     id: erklaerung
@@ -180,7 +174,7 @@ blocks:
 
             In der Bundesrepublik setzte die Regierung von Willy Brandt ab 1969 auf **Entspannungspolitik**. Denn die Mauer trennte viele Familien, und mit Härte hatte sich daran nichts geändert. Die Regierung wollte deshalb mit dem Osten reden. Sie hoffte, dass sich dort mit der Zeit etwas ändert. Egon Bahr, ein Berater Brandts, hatte dafür 1963 die Formel „Wandel durch Annäherung“ geprägt.
 
-            Dazu schloss die Bundesrepublik die **Ostverträge**: im August 1970 mit der Sowjetunion den Moskauer Vertrag und im Dezember 1970 mit Polen den Warschauer Vertrag. Verwechsle ihn nicht mit dem „Warschauer Pakt“: Das war das Militärbündnis der Sowjetunion und ihrer Verbündeten. Bei seinem Besuch in Warschau kniete Brandt nieder, um der Opfer der deutschen Verbrechen zu gedenken. Sie versprach, keine Gewalt anzuwenden, und akzeptierte die bestehenden Grenzen in Europa. Dazu gehörte Polens Westgrenze. Der Sowjetunion und Polen war das wichtig, weil sie sichere Grenzen wollten.
+            Dazu schloss die Bundesrepublik die **Ostverträge**: im August 1970 mit der Sowjetunion den Moskauer Vertrag und im Dezember 1970 mit Polen den Warschauer Vertrag. Verwechsle ihn nicht mit dem „Warschauer Pakt“: Das war das Militärbündnis der Sowjetunion und ihrer Verbündeten. In diesen Verträgen versprach die Bundesrepublik, keine Gewalt anzuwenden, und akzeptierte die bestehenden Grenzen in Europa. Dazu gehörte Polens Westgrenze. Der Sowjetunion und Polen war das wichtig, weil sie sichere Grenzen wollten. Bei seinem Besuch in Warschau kniete Brandt nieder, um der Opfer der deutschen Verbrechen zu gedenken.
 
             1972 folgte der **Grundlagenvertrag** mit der DDR. Darin behandelten sich beide als Staaten. Trotzdem sah die Bundesrepublik die DDR nicht als Ausland, denn sie wollte weiterhin die Einheit.
 
@@ -196,7 +190,7 @@ blocks:
 
             In the Federal Republic Willy Brandt's government relied on **détente** from 1969. The Wall separated many families, and being tough had changed nothing about that. So the government wanted to talk to the east. It hoped that things there would change over time. Egon Bahr, an adviser to Brandt, had coined the formula "change through rapprochement" for this in 1963.
 
-            To do this the Federal Republic concluded the **Eastern treaties**: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. Do not confuse this treaty with the "Warsaw Pact": that was the military alliance of the Soviet Union and its allies. During his visit to Warsaw Brandt knelt down to remember the victims of German crimes. It promised not to use force and accepted the existing borders in Europe. These included Poland's western border. This mattered to the Soviet Union and Poland because they wanted secure borders.
+            To do this the Federal Republic concluded the **Eastern treaties**: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. Do not confuse this treaty with the "Warsaw Pact": that was the military alliance of the Soviet Union and its allies. In these treaties the Federal Republic promised not to use force and accepted the existing borders in Europe. These included Poland's western border. This mattered to the Soviet Union and Poland because they wanted secure borders. During his visit to Warsaw Brandt knelt down to remember the victims of German crimes.
 
             In 1972 the **Basic Treaty** with the GDR followed. In it both treated each other as states. Still, the Federal Republic did not see the GDR as a foreign country, because it still wanted unity.
 

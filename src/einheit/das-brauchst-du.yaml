@@ -17,9 +17,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wann spielt dieses Kapitel? Das zeigt der Zeitstrahl.
+            Wann spielt dieses Kapitel? Sieh auf den Zeitstrahl.
           en: |
-            When does this chapter take place? The timeline shows it.
+            When does this chapter take place? Look at the timeline.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -44,7 +44,7 @@ blocks:
             ]
           texte:
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
+            massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: large timeline" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
               {

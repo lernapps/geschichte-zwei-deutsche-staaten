@@ -86,10 +86,7 @@ blocks:
                 de: "Es soll zeigen: Der Chef der SED ist den Arbeitern nah",
                 en: "It is meant to show: the head of the SED is close to the workers",
               }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - {
                 de: "Tradition: bewusst für die Öffentlichkeit gemacht",
                 en: "Tradition: made deliberately for the public",
@@ -143,11 +140,7 @@ blocks:
           de: "Die Tabelle stellt die Bundesrepublik und die DDR nebeneinander. In der Bundesrepublik setzen Gesetze der Presse und der Überwachung Grenzen. Kein Gesetz darf dabei die Grundrechte aufheben. „Parteilinie“ heißt: Es gilt, was die Partei vorgibt."
           en: "The table puts the Federal Republic and the GDR side by side. In the Federal Republic laws set limits to the press and to surveillance. No law may abolish the basic rights in doing so. 'Party line' means: what the party lays down applies."
       - type: table
-        caption:
-          {
-            de: "Wer konnte in West und Ost politisch mitbestimmen und kontrollieren?",
-            en: "Who could have a say and exercise control in politics, west and east?",
-          }
+        caption: { de: "Vergleichstabelle Ost – West: Politik", en: "Comparison table east – west: politics" }
         header:
           - { de: Merkmal, en: Feature }
           - { de: Westen, en: West }

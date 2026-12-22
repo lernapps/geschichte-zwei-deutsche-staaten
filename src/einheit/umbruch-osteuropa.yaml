@@ -39,9 +39,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wo und wann veränderte sich 1989 etwas? Die Karte zeigt es in vier Schritten.
+            Wo und wann veränderte sich 1989 etwas? Tippe die vier Knöpfe über der Karte nacheinander an. Ein dicker Rand und der Zusatz „neu“ zeigen, was seit dem Schritt davor dazugekommen ist.
           en: |
-            Where and when did things change in 1989? The map shows it in four steps.
+            Where and when did things change in 1989? Tap the four buttons above the map one after another. A thick edge and the word "new" show what has been added since the step before.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -57,7 +57,7 @@ blocks:
               satz:
                 de: "Juni 1989: Polen wählt teilweise frei."
                 en: "June 1989: Poland holds a partly free election."
-              ausschnitt: { west: 8, ost: 30, sued: 42, nord: 56 }
+              ausschnitt: { west: 8, ost: 30, sued: 41, nord: 56 }
             - id: sommer
               name: { de: "Sommer 1989", en: "Summer 1989" }
               gebiete: [polen, ungarn]
@@ -65,7 +65,7 @@ blocks:
               satz:
                 de: "Sommer 1989: Ungarn öffnet seine Grenze zu Österreich, im September auch für DDR-Bürger."
                 en: "Summer 1989: Hungary opens its border to Austria, in September also for GDR citizens."
-              ausschnitt: { west: 8, ost: 30, sued: 42, nord: 56 }
+              ausschnitt: { west: 8, ost: 30, sued: 41, nord: 56 }
             - id: herbst
               name: { de: "Herbst 1989", en: "Autumn 1989" }
               gebiete: [polen, ungarn, ddr-eu]
@@ -73,7 +73,7 @@ blocks:
               satz:
                 de: "Herbst 1989: In der DDR demonstrieren Hunderttausende, am 9. November fällt die Mauer."
                 en: "Autumn 1989: Hundreds of thousands demonstrate in the GDR, the Wall falls on 9 November."
-              ausschnitt: { west: 8, ost: 30, sued: 42, nord: 56 }
+              ausschnitt: { west: 8, ost: 30, sued: 41, nord: 56 }
             - id: winter
               name: { de: "Ende 1989", en: "End of 1989" }
               gebiete: [polen, ungarn, ddr-eu, tschechoslowakei, bulgarien, rumaenien]
@@ -81,13 +81,13 @@ blocks:
               satz:
                 de: "Ende 1989: Die Tschechoslowakei, Bulgarien und Rumänien folgen, Rumänien mit Gewalt."
                 en: "End of 1989: Czechoslovakia, Bulgaria and Romania follow, Romania with violence."
-              ausschnitt: { west: 8, ost: 30, sued: 42, nord: 56 }
+              ausschnitt: { west: 8, ost: 30, sued: 41, nord: 56 }
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
@@ -149,10 +149,7 @@ blocks:
                 de: "Historiker deuten das so: Er wollte zeigen, dass die Sowjetunion anderen keinen Weg mehr aufzwingt",
                 en: "Historians read it this way: he wanted to show that the Soviet Union would no longer force a path on others",
               }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - { de: "Überrest aus der Zeit, ein amtlicher UN-Text", en: "A relic of its time, an official UN text" }
   - type: section
     id: erklaerung
@@ -161,7 +158,7 @@ blocks:
       - type: text
         text:
           de: |
-            Seit 1985 führte **Michail Gorbatschow** die Sowjetunion. Er war Generalsekretär, also Chef, der Kommunistischen Partei (KPdSU). Die Wirtschaft seines Landes war schwach, und im Streit mit dem Westen bauten beide Seiten immer mehr Waffen. Das kostete viel Geld. Deshalb wollte er das Land erneuern: mit **Glasnost** (Offenheit) und **Perestroika** (Umbau).
+            Seit 1985 führte **Michail Gorbatschow** die Sowjetunion. Er war Generalsekretär, also Chef, der Kommunistischen Partei (KPdSU). Die Wirtschaft seines Landes war schwach, und im Streit mit dem Westen bauten beide Seiten immer mehr Waffen. Das kostete viel Geld. Deshalb wollte er das Land erneuern: mit **Glasnost** (Offenheit) und **Perestroika** (Umbau). Den Ostblock wollte er dabei nicht auflösen.
 
             1988 sagte er vor der UNO, jedes Volk dürfe seinen Weg frei wählen. Für den **Ostblock**, die Staaten unter Führung der Sowjetunion, hieß das: Moskau würde keine Panzer mehr schicken, um sie zu zwingen. Nun konnten die Menschen dort Reformen fordern.
 
@@ -175,7 +172,7 @@ blocks:
 
             **Merke:** Gorbatschows Reformen machten den Umbruch möglich. Die Menschen auf der Straße setzten ihn durch.
           en: |
-            From 1985 **Mikhail Gorbachev** led the Soviet Union. He was General Secretary, that is the head, of the Communist Party (CPSU). His country's economy was weak, and in the conflict with the west both sides built more and more weapons. That cost a lot of money. So he wanted to renew the country: with **glasnost** (openness) and **perestroika** (restructuring).
+            From 1985 **Mikhail Gorbachev** led the Soviet Union. He was General Secretary, that is the head, of the Communist Party (CPSU). His country's economy was weak, and in the conflict with the west both sides built more and more weapons. That cost a lot of money. So he wanted to renew the country: with **glasnost** (openness) and **perestroika** (restructuring). He did not want to dissolve the eastern bloc.
 
             In 1988 he told the UN that every people could freely choose its own path. For the **eastern bloc**, the states led by the Soviet Union, this meant: Moscow would no longer send tanks to force them. Now people there could demand reforms.
 

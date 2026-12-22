@@ -35,7 +35,7 @@ blocks:
           en: |
             This is about how East and West dealt with the Nazi past. The table answers three questions: how did each state explain the Nazi period? How were perpetrators brought to court? What happened to the victims? You can read the reasons in the next section.
       - type: table
-        caption: { de: "Umgang mit der NS-Zeit in Ost und West", en: "Dealing with the Nazi period in east and west" }
+        caption: { de: "Vergleichstabelle Ost – West: NS-Zeit", en: "Comparison table east – west: Nazi period" }
         header:
           - { de: Frage, en: Question }
           - { de: Westen, en: West }

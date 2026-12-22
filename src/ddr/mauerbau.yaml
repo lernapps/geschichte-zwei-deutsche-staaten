@@ -32,6 +32,12 @@ blocks:
             **Key question: Why did the GDR build the Wall in 1961, and what did it mean for people?**
 
             Anke's Aunt Ruth (invented) lives in West Berlin. On Sunday, 13 August 1961, Anke's mother wants to visit her. To do so she has to travel from East Berlin to West Berlin. At the station a soldier says: "GDR citizens cannot go to West Berlin today."
+      - type: text
+        text:
+          de: |
+            Die **Karte** zeigt, wo Berlin lag. Jedes Gebiet hat eine Farbe, ein Muster und seinen Namen oder einen Buchstaben, Punkte sind Orte. Mit den Knöpfen über der Karte wechselst du zwischen „Zwei Staaten“ und dem Ausschnitt „Berlin“. Unter der Karte stehen ein Satz dazu und die Liste der Gebiete.
+          en: |
+            The **map** shows where Berlin was. Each area has a colour, a pattern and its name or a letter, and dots are places. With the buttons above the map you switch between "Two states" and the section "Berlin". Below the map there is a sentence about it and the list of areas.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -43,7 +49,7 @@ blocks:
             - id: zwei-staaten
               name: { de: "Zwei Staaten", en: "Two states" }
               gebiete: [brd, ddr]
-              orte: [berlin, bonn, leipzig]
+              orte: [berlin, leipzig]
               satz:
                 de: "Seit 1949 gibt es die Bundesrepublik im Westen und die DDR im Osten. Berlin liegt mitten in der DDR."
                 en: "Since 1949 there has been the Federal Republic in the west and the GDR in the east. Berlin lies in the middle of the GDR."
@@ -52,15 +58,15 @@ blocks:
               gebiete: [ddr]
               orte: [berlin]
               satz:
-                de: "Ausschnitt um Berlin: West-Berlin war eine Insel im Gebiet der DDR. Ab dem 13. August 1961 sperrte die DDR die Grenze ab."
-                en: "Section around Berlin: West Berlin was an island inside GDR territory. From 13 August 1961 the GDR sealed the border."
+                de: "Ausschnitt um Berlin: West-Berlin, der Westteil der Stadt, war wie eine Insel in der DDR. Seine Grenze ist hier nicht eingezeichnet. Ab dem 13. August 1961 sperrte die DDR sie ab."
+                en: "Section around Berlin: West Berlin, the western part of the city, was like an island inside the GDR. Its border is not drawn here. From 13 August 1961 the GDR sealed it."
               ausschnitt: { west: 11.5, ost: 15.5, sued: 51.5, nord: 53.5 }
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               de: "Die Kürzel stehen in der Karte, die Namen in der Liste."
               en: "The letters are in the map, the names in the list."
@@ -70,8 +76,8 @@ blocks:
                 en: "Map of Germany with the Federal Republic and the GDR.",
               }
         nojs:
-          de: "Karte von Deutschland: Im Westen liegt die Bundesrepublik mit Bonn, im Osten die DDR mit Leipzig. Berlin liegt mitten in der DDR; der Westteil war von DDR-Gebiet umgeben."
-          en: "Map of Germany: in the west lies the Federal Republic with Bonn, in the east the GDR with Leipzig. Berlin lies in the middle of the GDR; the western part was surrounded by GDR territory."
+          de: "Karte von Deutschland: Im Westen liegt die Bundesrepublik, im Osten die DDR mit Leipzig. Berlin liegt mitten in der DDR; der Westteil war von DDR-Gebiet umgeben."
+          en: "Map of Germany: in the west lies the Federal Republic, in the east the GDR with Leipzig. Berlin lies in the middle of the GDR; the western part was surrounded by GDR territory."
   - type: section
     id: quelle
     title: { de: "Vier Quellen, zwei Sichten", en: "Four sources, two views" }
@@ -128,10 +134,7 @@ blocks:
                 de: "Historiker vermuten: Er wollte die Pläne verbergen, damit nicht noch schnell viele fliehen",
                 en: "Historians suppose: he wanted to hide the plans so that many would not flee quickly before it was too late",
               }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - {
                 de: "Tradition: bewusst für die Öffentlichkeit gesprochen",
                 en: "Tradition: said deliberately for the public",
@@ -180,10 +183,7 @@ blocks:
                 de: "Er sollte die Sperrung als Schutz vor dem Westen begründen",
                 en: "It was meant to justify the closing as protection against the west",
               }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - {
                 de: "Tradition: bewusst für die Öffentlichkeit verfasst",
                 en: "Tradition: written deliberately for the public",
@@ -226,10 +226,7 @@ blocks:
               }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es hält den Beginn der Absperrung fest", en: "It records the start of the sealing off" }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
       - type: text
         text:
@@ -283,10 +280,7 @@ blocks:
                 de: "Er erinnerte daran, wie zornig und machtlos sich viele 1961 fühlten",
                 en: "He recalled how angry and powerless many felt in 1961",
               }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - {
                 de: "Überrest: ein Zeugnis aus dem Herbst 1989. Für 1961 ist es eine spätere Erinnerung",
                 en: "A relic: evidence from autumn 1989. For 1961 it is a later memory",

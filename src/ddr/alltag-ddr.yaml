@@ -82,10 +82,7 @@ blocks:
             - { de: "Für den Betrieb, um seine Arbeit festzuhalten", en: "For the firm, to record its work" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es zeigt ein Produkt des Werks", en: "It shows a product of the works" }
-          - - {
-                de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
-                en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
-              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - {
                 de: "Überrest aus der Zeit, aber die Szene wurde wohl für das Foto aufgebaut. Achtung: Es ist rund zehn Jahre älter als Ankes Jugendweihe",
                 en: "A relic of its time, but the scene was probably set up for the photo. Note: it is about ten years older than Anke's Jugendweihe",
@@ -97,7 +94,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Schule und Jugend:** Die SED wollte Kinder früh für den Staat gewinnen. Alle gingen zehn Jahre lang in dieselbe Art von Schule. Fast alle machten bei den **Pionieren** mit, der Organisation für Kinder (Jungpioniere und Thälmannpioniere). Danach kam die **FDJ** (Freie Deutsche Jugend), die Organisation für Jugendliche. Im Fach Staatsbürgerkunde lernte man die Sicht der SED. Wer nicht mitmachte, bekam vielleicht keinen Studienplatz oder nicht den gewünschten Beruf. Auch die Kirchen standen unter Druck, weil die SED keinen Einfluss neben ihrem eigenen wollte.
+            **Schule und Jugend:** Die SED wollte Kinder früh für den Staat gewinnen. Alle gingen zehn Jahre lang in dieselbe Art von Schule. Fast alle machten bei den **Pionieren** mit, der Organisation für Kinder. Danach kam die **FDJ** (Freie Deutsche Jugend), die Organisation für Jugendliche. Im Fach Staatsbürgerkunde lernte man die Sicht der SED. Wer nicht mitmachte, bekam vielleicht keinen Studienplatz oder nicht den gewünschten Beruf. Auch die Kirchen standen unter Druck, weil die SED keinen Einfluss neben ihrem eigenen wollte.
 
             **Arbeit:** Fast alle hatten Arbeit, auch die meisten Frauen. Der Staat brauchte sie als Arbeitskräfte. Deshalb boten viele Betriebe Kinderkrippen an, dazu oft Ferienplätze. Das gab den Familien Sicherheit. In der DDR gab es ein Recht auf Arbeit, aber auch die Pflicht zu arbeiten.
 
@@ -109,7 +106,7 @@ blocks:
 
             **Merke:** Der Alltag in der DDR bot Sicherheit bei Arbeit und Miete. Dafür verlangte der Staat, dass man mitmachte, und vieles fehlte.
           en: |
-            **School and youth:** The SED wanted to win children over to the state early. All went to the same kind of school for ten years. Almost all joined the **Pioneers**, the organisation for children (Young Pioneers and Thälmann Pioneers). After that came the **FDJ** (Free German Youth), the organisation for young people. In the subject civics pupils learned the SED's view. Those who did not take part might not get a university place or the job they wanted. The churches, too, were under pressure, because the SED wanted no influence besides its own.
+            **School and youth:** The SED wanted to win children over to the state early. All went to the same kind of school for ten years. Almost all joined the **Pioneers**, the organisation for children. After that came the **FDJ** (Free German Youth), the organisation for young people. In the subject civics pupils learned the SED's view. Those who did not take part might not get a university place or the job they wanted. The churches, too, were under pressure, because the SED wanted no influence besides its own.
 
             **Work:** Almost everyone had a job, most women too. The state needed them as workers. That is why many firms offered nurseries, and often holiday places as well. This gave families security. In the GDR there was a right to work, but also a duty to work.
 
@@ -128,8 +125,8 @@ blocks:
       - type: table
         caption:
           {
-            de: "Wie sahen Jugend, Arbeit und Einkaufen in West und Ost aus?",
-            en: "What were youth, work and shopping like in west and east?",
+            de: "Vergleichstabelle Ost – West: Alltag und Jugend",
+            en: "Comparison table east – west: daily life and youth",
           }
         header:
           - { de: Merkmal, en: Feature }
