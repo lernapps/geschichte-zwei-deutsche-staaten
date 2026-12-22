@@ -10,6 +10,11 @@ recap:
     geschichte/entnazifizierung,
     geschichte/erinnerung-an-den-ns,
   ]
+scope:
+  de: |
+    Die Seite wiederholt vor dem Kapitel Westen vier Dinge. Erstens die Gründung der zwei deutschen Staaten: Im Mai 1949 trat im Westen das Grundgesetz der Bundesrepublik in Kraft, im Oktober 1949 entstand im Osten die DDR. Zweitens den Alltag nach 1945 mit Hunger, Trümmern, Wohnungsnot, Lebensmittelkarten und Schwarzmarkt. Drittens die Entnazifizierung, mit der die Siegermächte Nationalsozialisten aus Ämtern und Einfluss entfernen wollten. Viertens, warum die Erinnerung an die NS-Verbrechen bis heute wichtig ist, etwa in Gedenkstätten. Ein Zeitstrahl zeigt die Jahre 1948 bis 1969 mit Währungsreform, Staatsgründungen, Beginn des Auschwitz-Prozesses und Studentenprotesten.
+  en: |
+    Before the chapter on the west, this page revises four things. First, the founding of the two German states: in May 1949 the Basic Law of the Federal Republic came into force in the west, and in October 1949 the GDR was founded in the east. Second, daily life after 1945 with hunger, rubble, a shortage of homes, ration cards and the black market. Third, denazification, by which the victorious powers wanted to remove Nazis from offices and influence. Fourth, why remembering Nazi crimes still matters today, for example at memorial sites. A timeline shows the years 1948 to 1969 with the currency reform, the founding of the states, the start of the Auschwitz trial and the student protests.
 blocks:
   - type: section
     id: einstieg

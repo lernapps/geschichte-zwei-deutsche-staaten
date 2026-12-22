@@ -4,6 +4,19 @@ description:
   de: "Den Alltag in der DDR beschreiben: Schule, Freizeit, Arbeit und Einkaufen, mit Ost- und Westsicht."
   en: "Describe daily life in the GDR: school, leisure, work and shopping, with eastern and western views."
 competencies: [alltag-in-der-ddr]
+scope:
+  de: |
+    Leitfrage: Wie sah das Leben von Kindern und Erwachsenen in der DDR aus, und was war dabei nicht frei? Die SED wollte Kinder früh für den Staat gewinnen. Alle gingen zehn Jahre in dieselbe Art von Schule; fast alle waren bei den Pionieren (für Kinder), danach in der FDJ (Freie Deutsche Jugend). Staatsbürgerkunde lehrte die Sicht der SED. Die Jugendweihe war eine Feier des Staates für 14-Jährige, die für viele die Konfirmation ersetzte. Wer nicht mitmachte, musste mit Nachteilen bei Studium und Beruf rechnen; viele Eltern machten mit, um Ärger zu vermeiden. Die Kirchen standen unter Druck. Fast alle hatten Arbeit, auch die meisten Frauen, weil der Staat Arbeitskräfte brauchte; es gab ein Recht und eine Pflicht zu arbeiten, Kinderkrippen und oft Ferienplätze. Mieten und Grundnahrungsmittel waren billig, weil der Staat die Preise festlegte, doch Wohnungen, Autos (auf einen Trabant wartete man viele Jahre) und Alltagsdinge fehlten. Viele sahen Westfernsehen und suchten Orte, wo der Staat wenig mitredete, etwa den Schrebergarten. Die SED lobte soziale Sicherheit und Gemeinschaft, im Westen sah man fehlende Freiheit und Auswahl; viele Menschen erlebten beides. In der Bundesrepublik gab es Vereine, Kirchen, Arbeit für die meisten und viel Auswahl.
+
+    Quelle: ein Werksfoto von 1953/54 mit Menschen vor einem im Werk gebauten Fernseher, wohl für das Foto aufgebaut, ein Überrest, rund zehn Jahre älter als die erfundene Jugendweihe von 1964. Ein Foto belegt nur, was es zeigt, nicht den ganzen Alltag.
+
+    Am Kapitelende geht es noch einmal um den Aufstand vom Juni 1953: Die Arbeiter sollten für denselben Lohn mehr arbeiten, Geld und Waren fehlten; nach der Rücknahme der Normen verlangten viele den Rücktritt der Regierung und freie Wahlen. Mit genug Waren, ohne höhere Normen oder mit freien Wahlen (dafür hätte die Sowjetunion zustimmen müssen) hätten die Menschen wohl anders gehandelt; das sind Vermutungen.
+  en: |
+    Key question: what was life like for children and adults in the GDR, and what was not free about it? The SED wanted to win children over to the state early. All went to the same kind of school for ten years; almost all were in the Pioneers (for children) and then in the FDJ (Free German Youth). Civics taught the SED's view. The Jugendweihe was a ceremony of the state for 14-year-olds that replaced confirmation for many. Those who did not take part had to expect disadvantages at university and work; many parents went along to avoid trouble. The churches were under pressure. Almost everyone had a job, most women too, because the state needed workers; there was a right and a duty to work, nurseries and often holiday places. Rents and basic foods were cheap because the state fixed the prices, but homes, cars (people waited many years for a Trabant) and everyday things were lacking. Many watched western television and looked for places where the state had little say, such as an allotment garden. The SED praised social security and community, in the west people saw the lack of freedom and choice; many people experienced both. In the Federal Republic there were clubs, churches, work for most and a wide choice.
+
+    Source: a works photo of 1953/54 showing people in front of a television built in the factory, probably set up for the photo, a relic, about ten years older than the invented Jugendweihe of 1964. A photo proves only what it shows, not the whole of daily life.
+
+    The chapter ends by returning to the uprising of June 1953: the workers were to work more for the same wage, money and goods were lacking; after the norms were withdrawn many demanded that the government resign and free elections. With enough goods, without higher norms or with free elections (for which the Soviet Union would have had to agree) people would probably have acted differently; these are guesses.
 blocks:
   - type: section
     id: einstieg
@@ -197,6 +210,13 @@ blocks:
                 de: "Auf einen Trabant wartete man viele Jahre, nicht Monate.",
                 en: "People waited many years for a Trabant.",
               }
+          - text:
+              {
+                de: "Die Schule hielt die Meinung der Partei aus dem Unterricht heraus.",
+                en: "School kept the party's opinion out of lessons.",
+              }
+            correct: false
+            info: { de: "Staatsbürgerkunde lehrte die Sicht der SED.", en: "Civics taught the SED's view." }
           - text: { de: "Miete und Grundnahrungsmittel waren billig.", en: "Rent and basic foods were cheap." }
             correct: true
             info: { de: "Der Staat legte diese Preise fest.", en: "The state fixed these prices." }
@@ -211,13 +231,6 @@ blocks:
                 de: "Das zeigt, wie stark der Staat in den Alltag eingriff.",
                 en: "That shows how much the state intervened in daily life.",
               }
-          - text:
-              {
-                de: "Die Schule hielt die Meinung der Partei aus dem Unterricht heraus.",
-                en: "School kept the party's opinion out of lessons.",
-              }
-            correct: false
-            info: { de: "Staatsbürgerkunde lehrte die Sicht der SED.", en: "Civics taught the SED's view." }
         explanation:
           {
             de: "Der Staat gab Sicherheit und verlangte zugleich, dass man mitmachte.",
@@ -246,17 +259,6 @@ blocks:
         options:
           - text:
               {
-                de: "Dass das Werk Fernseher baute und gestellte Fotos dazu machte",
-                en: "That the works built televisions and took staged photos of them",
-              }
-            correct: true
-            info:
-              {
-                de: "Das Werk ließ das Foto für sich machen, und die Szene wurde wohl dafür aufgebaut.",
-                en: "The works had the photo made for itself, and the scene is probably staged.",
-              }
-          - text:
-              {
                 de: "Dass jede Familie in der DDR 1954 einen Fernseher besaß",
                 en: "That every family in the GDR owned a television in 1954",
               }
@@ -273,6 +275,17 @@ blocks:
               }
             correct: false
             info: { de: "Das Foto sagt dazu nichts.", en: "The photo says nothing about that." }
+          - text:
+              {
+                de: "Dass das Werk Fernseher baute und gestellte Fotos dazu machte",
+                en: "That the works built televisions and took staged photos of them",
+              }
+            correct: true
+            info:
+              {
+                de: "Das Werk ließ das Foto für sich machen, und die Szene wurde wohl dafür aufgebaut.",
+                en: "The works had the photo made for itself, and the scene is probably staged.",
+              }
           - text:
               {
                 de: "Dass das Fernsehen in der DDR nur aus dem Westen kam",

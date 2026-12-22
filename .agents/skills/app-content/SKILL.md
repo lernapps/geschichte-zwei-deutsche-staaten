@@ -26,7 +26,7 @@ Katrin (Westen) und Anke (Osten) sind erfundene Cousinen und werden im Text so g
 
 ## Exercise patterns
 
-Keine trivialen Übungen: Falsche Optionen sind typische Fehlvorstellungen und gleich lang. `ordering` ohne Zahlen in den Optionen. Muster: (1) Quelle einordnen (`single-choice`, Quelle im Text), (2) Aussagen zum Begriff (`multiple-choice`), (3) Begriffe zuordnen (`matching`), (4) Urteil zur Leitfrage (`single-choice`). Beispiel: `src/westen/markt-plan.yaml`, Ids `plakat-einordnen`, `planwirtschaft-folgen`, `begriffe-zuordnen`, `urteil`. Am Ende jedes Kapitels stehen offene Aufgaben (`open-task`) zu Lage und Motiven und dazu, was sich von außen hätte ändern müssen, mit Punkten und Musterantwort.
+Keine trivialen Übungen: Falsche Optionen sind typische Fehlvorstellungen und gleich lang. `ordering` ohne Zahlen in den Optionen. Muster: (1) Quelle einordnen (`single-choice`, Quelle im Text), (2) Aussagen zum Begriff (`multiple-choice`), (3) Begriffe zuordnen (`matching`), (4) Urteil zur Leitfrage (`single-choice`). Beispiel: `src/westen/markt-plan.yaml`, Ids `plakat-einordnen`, `planwirtschaft-folgen`, `begriffe-zuordnen`, `urteil`. Am Ende jedes Kapitels stehen offene Aufgaben (`open-task`) zu Lage und Motiven und dazu, was sich von außen hätte ändern müssen, mit Punkten und Musterantwort. Die App mischt Einfach- und Mehrfachwahl nicht: Die richtigen Optionen stehen auf wechselnden Plätzen, nie alle oben. Wegen der offenen Aufgaben hat jede Seite ein `scope` (de, en), `src/app.yaml` ein `scope` mit `text` und `out`.
 
 ## Language
 

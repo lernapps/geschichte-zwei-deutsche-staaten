@@ -4,6 +4,19 @@ description:
   de: "Erklären, warum die DDR 1961 die Mauer baute und was das für die Menschen bedeutete, mit Karte und vier Quellen."
   en: "Explain why the GDR built the Wall in 1961 and what it meant for people, with a map and four sources."
 competencies: [mauerbau-1961]
+scope:
+  de: |
+    Leitfrage: Warum baute die DDR 1961 die Mauer, und was bedeutete sie für die Menschen? Seit 1949 gab es die Bundesrepublik und die DDR; West-Berlin lag wie eine Insel in der DDR, die Grenze in Berlin war offen. Viele verließen die DDR, weil sie unter dem Druck der SED litten (etwa Bauern, die ihren Hof aufgeben mussten) oder im Westen mehr Freiheit, bessere Löhne und mehr Waren erhofften: zwischen 1949 und 1961 rund 2,7 Millionen (Schätzung 2,6 bis 2,8 Millionen), im Schnitt etwa 225 000 im Jahr. Viele waren jung und gut ausgebildet und fehlten in Betrieben und Krankenhäusern, deshalb fürchtete die SED um Wirtschaft und Macht. Die Sowjetunion wollte nicht, dass die DDR zusammenbricht; sie und der Warschauer Pakt (ihr Militärbündnis) stimmten der Sperrung zu. In der Nacht zum 13. August 1961 sperrte die DDR die Grenze, erst mit Stacheldraht, dann mit einer Mauer. Die Westmächte protestierten, griffen aber nicht ein, weil sie keinen Krieg wollten.
+
+    Die SED sprach vom „Schutzwall“ gegen den Westen und begründete die Sperrung mit „Wühltätigkeit“ (heimliches Arbeiten gegen die DDR); im Westen hieß es, die Mauer sperre die eigene Bevölkerung ein. Folgen: keine freie Reise, getrennte Familien und Freunde, Lebensgefahr bei Flucht; mindestens 140 Menschen starben an der Berliner Mauer im Zusammenhang mit der Grenzbewachung, die meisten beim Fluchtversuch (Forschungsstand der Stiftung Berliner Mauer, kann sich ändern).
+
+    Quellen: Ulbricht sagte am 15. Juni 1961 auf einer Pressekonferenz, niemand habe die Absicht, eine Mauer zu errichten; Historiker vermuten, er wollte die Pläne verbergen. Der Ministerrat (Regierung) beschloss am 12. August, dass DDR-Bürger die Grenze nur mit besonderer Genehmigung passieren dürfen (beides Tradition). Ein Foto von Hans-Joachim Grimm zeigt den Zaunbau am Potsdamer Platz (Überrest). Willy Brandt, 1961 Regierender Bürgermeister von West-Berlin, erinnerte sich am 10. November 1989 im Radio an Zorn und Ohnmacht von 1961; für 1989 ein Überrest, für 1961 eine spätere Erinnerung. Bei SED-Quellen fragt man auch, was sie verschweigen.
+  en: |
+    Key question: why did the GDR build the Wall in 1961, and what did it mean for people? Since 1949 there had been the Federal Republic and the GDR; West Berlin lay like an island inside the GDR, and the border in Berlin was open. Many left the GDR because they suffered under pressure from the SED (for example farmers who had to give up their farms) or hoped for more freedom, better wages and more goods in the west: about 2.7 million between 1949 and 1961 (estimates 2.6 to 2.8 million), on average about 225,000 a year. Many were young and well trained and were missing in firms and hospitals, so the SED feared for the economy and its power. The Soviet Union did not want the GDR to collapse; it and the Warsaw Pact (its military alliance) agreed to the closing. In the night of 12 to 13 August 1961 the GDR sealed the border, first with barbed wire, then with a wall. The western powers protested but did not intervene because they did not want a war.
+
+    The SED spoke of a "protective wall" against the west and justified the closing with "subversive activity" (secretly working against the GDR); in the west people said the Wall locked up the GDR's own population. Consequences: no free travel, separated families and friends, mortal danger when fleeing; at least 140 people died at the Berlin Wall in connection with the guarding of the border, most of them trying to flee (research of the Berlin Wall Foundation, the figure may change).
+
+    Sources: on 15 June 1961 Ulbricht said at a press conference that nobody had the intention of building a wall; historians suppose he wanted to hide the plans. On 12 August the Council of Ministers (government) decided that GDR citizens could cross the border only with special permission (both tradition). A photo by Hans-Joachim Grimm shows the fence being built at Potsdamer Platz (relic). Willy Brandt, in 1961 Governing Mayor of West Berlin, remembered on the radio on 10 November 1989 the anger and powerlessness of 1961; a relic for 1989, a later memory for 1961. With SED sources you also ask what they leave unsaid.
 blocks:
   - type: section
     id: einstieg
@@ -329,17 +342,6 @@ blocks:
         options:
           - text:
               {
-                de: "Ulbricht sagte öffentlich etwas, das zwei Monate später nicht mehr galt.",
-                en: "Ulbricht said something in public that no longer held two months later.",
-              }
-            correct: true
-            info:
-              {
-                de: "Am 15. Juni bestreitet Ulbricht eine Mauer, am 12. August wird die Sperrung beschlossen.",
-                en: "On 15 June Ulbricht denies a wall, on 12 August the closing is decided.",
-              }
-          - text:
-              {
                 de: "Ulbricht kündigte im Juni den Plan an, der im August umgesetzt wurde.",
                 en: "In June Ulbricht announced the plan that was carried out in August.",
               }
@@ -348,6 +350,17 @@ blocks:
               {
                 de: "Im Juni bestritt Ulbricht ausdrücklich, dass es einen solchen Plan gebe.",
                 en: "In June Ulbricht explicitly denied any such plan.",
+              }
+          - text:
+              {
+                de: "Ulbricht sagte öffentlich etwas, das zwei Monate später nicht mehr galt.",
+                en: "Ulbricht said something in public that no longer held two months later.",
+              }
+            correct: true
+            info:
+              {
+                de: "Am 15. Juni bestreitet Ulbricht eine Mauer, am 12. August wird die Sperrung beschlossen.",
+                en: "On 15 June Ulbricht denies a wall, on 12 August the closing is decided.",
               }
           - text:
               {
@@ -412,13 +425,6 @@ blocks:
                 de: "Dafür gibt es keinen Beleg. Die Menschen gingen aus eigenen Gründen.",
                 en: "There is no evidence for this. People left for reasons of their own.",
               }
-          - text: { de: "Die SED wollte ihre Macht sichern.", en: "The SED wanted to secure its power." }
-            correct: true
-            info:
-              {
-                de: "Liefen noch mehr Menschen davon, geriet die Macht der SED in Gefahr.",
-                en: "If even more people had run away, the power of the SED would have been in danger.",
-              }
           - text:
               {
                 de: "Die Sowjetunion hatte 1961 die Grenze zum Westen geöffnet.",
@@ -429,6 +435,13 @@ blocks:
               {
                 de: "Die Grenze in Berlin war schon vorher offen. 1961 wurde sie nicht geöffnet, sondern gesperrt.",
                 en: "The border in Berlin had been open before. In 1961 it was not opened but closed.",
+              }
+          - text: { de: "Die SED wollte ihre Macht sichern.", en: "The SED wanted to secure its power." }
+            correct: true
+            info:
+              {
+                de: "Liefen noch mehr Menschen davon, geriet die Macht der SED in Gefahr.",
+                en: "If even more people had run away, the power of the SED would have been in danger.",
               }
         explanation:
           {
@@ -475,8 +488,8 @@ blocks:
             right: { de: "Brandt, 1989 zurückblickend", en: "Brandt, looking back in 1989" }
         explanation:
           {
-            de: "Zwei Aussagen stammen von 1961 aus der DDR-Führung. Die dritte ist eine Erinnerung aus dem Westen von 1989.",
-            en: "Two statements come from the GDR leadership in 1961. The third is a memory from the west, from 1989.",
+            de: "Zwei Aussagen stammen von 1961 aus der DDR-Führung, eine ist eine Erinnerung aus dem Westen von 1989.",
+            en: "Two statements come from the GDR leadership in 1961, one is a memory from the west, from 1989.",
           }
       - type: ordering
         id: ablauf

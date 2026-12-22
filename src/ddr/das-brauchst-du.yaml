@@ -4,6 +4,11 @@ description:
   de: "Wiederholung: Woran erkennt man eine totalitäre Diktatur?"
   en: "Revision: how do you recognise a totalitarian dictatorship?"
 recap: geschichte/totalitaere-diktatur
+scope:
+  de: |
+    Die Seite wiederholt die Merkmale einer totalitären Diktatur am NS-Staat. Totalitär heißt: Der Staat will das ganze Leben der Menschen lenken. Eine Partei herrscht allein, es gibt keine freien Wahlen, der Staat bestimmt durch Zensur, was Zeitungen und Rundfunk sagen, und eine Geheimpolizei überwacht die Menschen. Nach diesen Merkmalen fragt das Kapitel auch bei der DDR. Die DDR war nicht der NS-Staat, aber auch in ihr herrschte eine Partei, die man nicht abwählen konnte. Ein Zeitstrahl zeigt das Kapitel von 1949 bis 1989: Gründung der DDR 1949, Aufstand 1953, Mauerbau 1961, Mauerfall 1989.
+  en: |
+    The page revises the features of a totalitarian dictatorship using the Nazi state. Totalitarian means that the state wants to steer the whole life of the people. One party rules alone, there are no free elections, the state decides through censorship what newspapers and radio say, and a secret police watches the people. The chapter looks for these features in the GDR too. The GDR was not the Nazi state, but there too a party ruled that could not be voted out. A timeline shows the chapter from 1949 to 1989: founding of the GDR 1949, uprising 1953, building of the Wall 1961, fall of the Wall 1989.
 blocks:
   - type: section
     id: einstieg

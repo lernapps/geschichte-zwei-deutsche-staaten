@@ -4,6 +4,19 @@ description:
   de: "Beschreiben, wie die SED in der DDR herrschte, zum Beispiel mit der Überwachung durch die Stasi."
   en: "Describe how the SED ruled the GDR, for example through surveillance by the Stasi."
 competencies: [sed-diktatur]
+scope:
+  de: |
+    Leitfrage: Wer herrschte in der DDR, und wie sicherte die Partei ihre Macht? Die SED (Sozialistische Einheitspartei Deutschlands) entstand 1946 in der sowjetischen Besatzungszone, weil die sowjetische Besatzungsmacht Druck machte, dass sich die kommunistische KPD und die sozialdemokratische SPD zusammenschließen. Die KPD wollte Betriebe und Land in gemeinsames Eigentum überführen und allein führen, die SPD wollte Verbesserungen für die Arbeiter durch freie Wahlen. Die SED hielt sich für die einzige Partei, die den richtigen Weg kenne, und wollte Staat und Gesellschaft allein führen; seit 1968 stand dieser Anspruch in der Verfassung.
+
+    Wahlen: Weitere Parteien gab es, doch alle standen auf einer Einheitsliste der Nationalen Front. Die Sitzverteilung in der Volkskammer stand vor der Wahl fest. Die meisten gingen trotzdem hin, auch aus Furcht vor Nachteilen. Wer Namen streichen wollte, musste in die Wahlkabine und fiel dabei auf. Zensur: Zeitungen, Rundfunk und Fernsehen mussten berichten, was die Partei wollte. Stasi (Ministerium für Staatssicherheit, seit 1950): Schutz und Waffe der Partei, Geheimpolizei und Nachrichtendienst, mit zehntausenden hauptamtlichen und mehr als hunderttausend inoffiziellen Mitarbeitern (IM), die aus Überzeugung, für Vorteile oder unter Druck heimlich über andere berichteten. Akten zeigen, wie die Stasi einen Menschen sah, nicht, wie er war; heute kann man die eigene Akte beim Stasi-Unterlagen-Archiv beantragen. Die SED nannte die DDR eine sozialistische Demokratie, viele Menschen und westliche Beobachter nannten sie eine Diktatur, weil man die Partei nicht abwählen konnte.
+
+    Die Quelle ist ein Foto von Walter Ulbricht, Chef der SED, bei einer Rede 1954 in einem staatlichen Werk in Berlin, bewusst für die Öffentlichkeit gemacht (Tradition), um ihn nah an den Arbeitern zu zeigen. Eine Tabelle vergleicht Wahlen, Presse und Überwachung in Bundesrepublik und DDR: Wettbewerb mehrerer Parteien, freie Presse mit Grenzen und gesetzlich begrenzte Überwachung gegenüber Einheitsliste, Parteilinie und Stasi mit IM.
+  en: |
+    Key question: who ruled in the GDR, and how did the party secure its power? The SED (Socialist Unity Party of Germany) was founded in 1946 in the Soviet occupation zone, because the Soviet occupying power pressed the communist KPD and the social democratic SPD to merge. The KPD wanted to turn firms and land into common property and to lead alone, the SPD wanted to improve workers' lives through free elections. The SED believed only it knew the right way and wanted to lead state and society alone; from 1968 this claim was in the constitution.
+
+    Elections: there were other parties, but all stood on a single list of the National Front. The distribution of seats in the Volkskammer was settled before the election. Most people still voted, partly for fear of disadvantages. Whoever wanted to cross out names had to go into the booth and stood out. Censorship: newspapers, radio and television had to report what the party wanted. Stasi (Ministry for State Security, from 1950): protector and weapon of the party, secret police and intelligence service, with tens of thousands of full-time staff and more than a hundred thousand unofficial collaborators (IM) who secretly reported on others out of conviction, for advantages or under pressure. Files show how the Stasi saw a person, not what the person was like; today people can apply for their own file at the Stasi Records Archive. The SED called the GDR a socialist democracy, many people and western observers called it a dictatorship because the party could not be voted out.
+
+    The source is a photo of Walter Ulbricht, head of the SED, giving a speech in 1954 in a state-owned works in Berlin, made deliberately for the public (tradition) to show him close to the workers. A table compares elections, press and surveillance in the Federal Republic and the GDR: competition between several parties, a free press with limits and surveillance limited by law against a single list, the party line and the Stasi with IMs.
 blocks:
   - type: section
     id: einstieg
@@ -162,17 +175,6 @@ blocks:
         options:
           - text:
               {
-                de: "Bei Wahlen konnte niemand zwischen verschiedenen Parteien wählen.",
-                en: "At elections nobody could choose between different parties.",
-              }
-            correct: true
-            info:
-              {
-                de: "Auf der Einheitsliste standen die Sitze schon vorher fest.",
-                en: "With the single list the seats were settled beforehand.",
-              }
-          - text:
-              {
                 de: "Die SED musste sich alle vier Jahre in freien Wahlen behaupten.",
                 en: "The SED had to prove itself in free elections every four years.",
               }
@@ -184,11 +186,15 @@ blocks:
               }
           - text:
               {
-                de: "Die Stasi ließ Menschen heimlich von ihren Mitmenschen beobachten.",
-                en: "The Stasi had people secretly watched by those around them.",
+                de: "Bei Wahlen konnte niemand zwischen verschiedenen Parteien wählen.",
+                en: "At elections nobody could choose between different parties.",
               }
             correct: true
-            info: { de: "Das waren die inoffiziellen Mitarbeiter.", en: "These were the unofficial collaborators." }
+            info:
+              {
+                de: "Auf der Einheitsliste standen die Sitze schon vorher fest.",
+                en: "With the single list the seats were settled beforehand.",
+              }
           - text:
               {
                 de: "Die Stasi war eine normale Polizei, die nur Verbrechen aufklärte.",
@@ -200,6 +206,13 @@ blocks:
                 de: "Die Stasi überwachte Menschen und legte Akten über sie an. Sie schützte die Macht der SED.",
                 en: "The Stasi monitored people and kept files on them. It protected the power of the SED.",
               }
+          - text:
+              {
+                de: "Die Stasi ließ Menschen heimlich von ihren Mitmenschen beobachten.",
+                en: "The Stasi had people secretly watched by those around them.",
+              }
+            correct: true
+            info: { de: "Das waren die inoffiziellen Mitarbeiter.", en: "These were the unofficial collaborators." }
           - text:
               {
                 de: "Die SED beanspruchte die Führung in Staat und Gesellschaft.",
@@ -221,17 +234,6 @@ blocks:
         options:
           - text:
               {
-                de: "Wie die Stasi den Nachbarn damals einschätzte",
-                en: "How the Stasi judged the neighbour at the time",
-              }
-            correct: true
-            info:
-              {
-                de: "Die Akte ist eine Quelle dafür, wie die Stasi dachte.",
-                en: "The file is a source for how the Stasi thought.",
-              }
-          - text:
-              {
                 de: "Dass der Nachbar gegen den Staat gearbeitet hatte",
                 en: "That the neighbour really had worked against the state",
               }
@@ -251,6 +253,17 @@ blocks:
               {
                 de: "Eine Akte zeigt nur, was die Stasi und ihre Berichterstatter meinten.",
                 en: "A file only shows what the Stasi and its informers thought.",
+              }
+          - text:
+              {
+                de: "Wie die Stasi den Nachbarn damals einschätzte",
+                en: "How the Stasi judged the neighbour at the time",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Akte ist eine Quelle dafür, wie die Stasi dachte.",
+                en: "The file is a source for how the Stasi thought.",
               }
           - text:
               {

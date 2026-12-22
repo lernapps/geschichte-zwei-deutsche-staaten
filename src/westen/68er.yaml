@@ -4,6 +4,11 @@ description:
   de: "Beschreiben, was die 68er-Bewegung wollte, warum sie protestierte und wie sie die Bundesrepublik veränderte."
   en: "Describe what the 1968 movement wanted, why it protested and how it changed the Federal Republic."
 competencies: [68er-bewegung]
+scope:
+  de: |
+    Die Seite erklärt, was die 68er-Bewegung wollte, warum sie protestierte und was sie veränderte. Vor allem Junge und Studierende, oft nach dem Krieg aufgewachsen, fanden die Ordnung der Älteren zu streng, die nach Krieg und Not Ruhe wollten. Anlässe: der Vietnamkrieg der USA, das Schweigen der Elterngeneration über die NS-Zeit, fehlende Mitbestimmung an den Hochschulen und die Notstandsgesetze. Mit diesen wollte die Regierung in Krisen wie einem Krieg handeln können und Grundrechte einschränken dürfen, Gegner fürchteten Missbrauch, der Bundestag beschloss sie im Mai 1968. Der Tod Benno Ohnesorgs durch einen Polizisten im Juni 1967 verschärfte den Protest, im April 1968 wurde auf Rudi Dutschke geschossen. Willy Brandt kündigte 1969 in seiner Regierungserklärung an, mehr Demokratie zu wagen. Folgen: weniger Gehorsam, mehr Fragen, Grundlage für Frauen- und Umweltbewegung; eine kleine Gruppe (RAF) wurde gewalttätig. In der DDR gab es keine vergleichbare Bewegung, nur einzelne Proteste gegen das Ende des Prager Frühlings durch Panzer der Sowjetunion und Verbündeter. Am Ende beschreiben die Lernenden Lage und Gründe der Jungen und überlegen, welche Änderung von außen den Protest hätte mindern können, etwa ein Kriegsende, offene Gespräche, mehr Mitbestimmung oder ein Eingehen auf die Sorgen.
+  en: |
+    This page explains what the 1968 movement wanted, why it protested and what it changed. Mainly young people and students, many of whom had grown up after the war, found the older generation's order too strict, while older people wanted calm after war and hardship. Causes: the USA's Vietnam War, the parents' silence about the Nazi period, too little say at universities and the emergency laws. With these laws the government wanted to be able to act in crises such as war and to restrict basic rights, opponents feared misuse, and the Bundestag passed them in May 1968. The death of Benno Ohnesorg, shot by a policeman in June 1967, sharpened the protest, and in April 1968 Rudi Dutschke was shot at. In his government statement of 1969 Willy Brandt announced that he wanted to dare more democracy. Results: less obedience, more questions, a basis for the women's and environmental movements; a small group (RAF) turned violent. In the GDR there was no comparable movement, only individual protests against the end of the Prague Spring by tanks of the Soviet Union and its allies. At the end learners describe the young people's situation and reasons and consider what change around them might have lessened the protest, such as an end to the war, open talk, more say or a response to their worries.
 blocks:
   - type: section
     id: einstieg
@@ -200,17 +205,6 @@ blocks:
         options:
           - text:
               {
-                de: "Bürgerinnen und Bürger sollten mehr Mitverantwortung bekommen.",
-                en: "Citizens were to get more shared responsibility.",
-              }
-            correct: true
-            info:
-              {
-                de: "Der Auszug spricht von Mitverantwortung und von Geduld im Zuhören.",
-                en: "The extract speaks of shared responsibility and patience in listening.",
-              }
-          - text:
-              {
                 de: "Die Regierung wollte die Proteste der Studierenden verbieten.",
                 en: "The government wanted to ban the protests of the students.",
               }
@@ -219,6 +213,17 @@ blocks:
               {
                 de: "Brandt sprach von mehr Mitverantwortung, nicht von Verboten.",
                 en: "Brandt spoke of more shared responsibility, not of bans.",
+              }
+          - text:
+              {
+                de: "Bürgerinnen und Bürger sollten mehr Mitverantwortung bekommen.",
+                en: "Citizens were to get more shared responsibility.",
+              }
+            correct: true
+            info:
+              {
+                de: "Der Auszug spricht von Mitverantwortung und von Geduld im Zuhören.",
+                en: "The extract speaks of shared responsibility and patience in listening.",
               }
           - text:
               {

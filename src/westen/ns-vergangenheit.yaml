@@ -4,6 +4,11 @@ description:
   de: "Vergleichen, wie und warum die Bundesrepublik und die DDR verschieden mit der NS-Vergangenheit umgingen."
   en: "Compare how and why the Federal Republic and the GDR dealt differently with the Nazi past."
 competencies: [aufarbeitung-der-ns-zeit]
+scope:
+  de: |
+    Die Seite vergleicht, wie und warum Bundesrepublik und DDR verschieden mit der NS-Zeit umgingen. Westen: Die Siegermächte überprüften nach 1945 viele Menschen (Entnazifizierung) und stellten Täter vor Gericht. In den 1950er-Jahren forderten viele einen Schlussstrich, weil sie mitgemacht hatten oder nur noch aufbauen wollten. Nicht wenige frühere Nationalsozialisten kamen wieder in Behörden, Gerichte und Firmen, auch weil die Regierung ihre Erfahrung zu brauchen meinte, und es gab nur noch wenige Verfahren. Trotzdem zahlte die Bundesrepublik ab 1952 nach dem Luxemburger Abkommen an Israel und eine jüdische Organisation, später an Überlebende (Wiedergutmachung), um Verantwortung zu zeigen und Vertrauen zu gewinnen. Ab 1958 ermittelte die Zentrale Stelle Ludwigsburg, 1963 bis 1965 lief der Frankfurter Auschwitz-Prozess, um 1968 fragten Junge nach. Osten: Die DDR verstand sich als antifaschistischer Staat und Erbin vor allem des kommunistischen Widerstands. Die SED gab dem Kapitalismus die Schuld, lenkte Prozesse politisch, zahlte Israel und jüdischen Überlebenden nichts, wollte als besserer deutscher Staat erscheinen und entlastete so auch Mitläufer. Die Verfolgung der Juden trat zurück.
+  en: |
+    This page compares how and why the Federal Republic and the GDR dealt differently with the Nazi period. West: after 1945 the victorious powers screened many people (denazification) and put perpetrators on trial. In the 1950s many called for a line to be drawn, because they had taken part or only wanted to rebuild. Quite a few former Nazis returned to offices, courts and firms, also because the government thought it needed their experience, and there were only few proceedings. Still, from 1952 the Federal Republic paid Israel and a Jewish organisation under the Luxembourg Agreement, and later survivors (compensation), to show responsibility and win trust. From 1958 the Central Office in Ludwigsburg investigated, the Frankfurt Auschwitz trial ran from 1963 to 1965, and around 1968 the young asked questions. East: the GDR saw itself as an anti-fascist state and heir above all to the communist resistance. The SED blamed capitalism, steered trials politically, paid nothing to Israel or Jewish survivors, wanted to appear as the better German state and so also relieved followers of blame. The persecution of Jews moved into the background.
 blocks:
   - type: section
     id: einstieg
@@ -126,17 +131,6 @@ blocks:
         options:
           - text:
               {
-                de: "Viele wollten die Zeit ruhen lassen, und frühere Nationalsozialisten saßen wieder in Ämtern.",
-                en: "Many wanted to leave the past alone, and former Nazis were back in offices.",
-              }
-            correct: true
-            info:
-              {
-                de: "Deshalb ging die Verfolgung erst mit der Zentralen Stelle und dem Auschwitz-Prozess wieder voran.",
-                en: "So prosecution only moved forward again with the Central Office and the Auschwitz trial.",
-              }
-          - text:
-              {
                 de: "Die Siegermächte hatten den deutschen Gerichten in den 1950er-Jahren solche Prozesse verboten.",
                 en: "The victorious powers had banned German courts from holding such trials in the 1950s.",
               }
@@ -145,6 +139,17 @@ blocks:
               {
                 de: "Ein solches Verbot gab es in den 1950er-Jahren nicht. Deutsche Gerichte durften diese Prozesse führen.",
                 en: "There was no such ban in the 1950s. German courts were allowed to hold these trials.",
+              }
+          - text:
+              {
+                de: "Viele wollten die Zeit ruhen lassen, und frühere Nationalsozialisten saßen wieder in Ämtern.",
+                en: "Many wanted to leave the past alone, and former Nazis were back in offices.",
+              }
+            correct: true
+            info:
+              {
+                de: "Deshalb ging die Verfolgung erst mit der Zentralen Stelle und dem Auschwitz-Prozess wieder voran.",
+                en: "So prosecution only moved forward again with the Central Office and the Auschwitz trial.",
               }
           - text:
               {

@@ -4,6 +4,19 @@ description:
   de: "Beschreiben, warum es am 17. Juni 1953 in der DDR zum Aufstand kam und wie er endete, mit zwei Quellen und zwei Sichten."
   en: "Describe why the uprising of 17 June 1953 happened in the GDR and how it ended, with two sources and two views."
 competencies: [aufstand-17-juni-1953]
+scope:
+  de: |
+    Leitfrage: Warum erhoben sich 1953 Menschen in der DDR, und warum endete der Aufstand? 1953 fehlten Geld und viele Waren. Die SED wollte, dass die Arbeiter mehr herstellen, ohne mehr zu verdienen; die Regierung erhöhte die Arbeitsnormen (festgelegte Arbeitsmenge für den Lohn) um zehn Prozent, sodass man sonst weniger Geld bekam. Viele waren schon unzufrieden. Am 16. Juni zogen Bauarbeiter in Ost-Berlin zum Regierungsgebäude. Die Regierung nahm die höheren Normen zurück, doch das genügte vielen nicht. Am 17. Juni wurde daraus ein Aufstand in vielen Orten, mit Forderungen nach Rücktritt der Regierung und freien Wahlen. Die Sowjetunion wollte die DDR und die Herrschaft der SED nicht verlieren und schickte Truppen und Panzer; in Berlin endete der Aufstand noch am 17. Juni, anderswo nach einigen Tagen. Es gab Verhaftungen und mindestens 55 belegte Todesopfer, weitere Fälle sind ungeklärt. Die Westmächte griffen nicht militärisch ein. Die SED konnte ihre Macht nur mit der sowjetischen Armee halten.
+
+    Deutungen: Die SED behauptete, der Westen habe einen faschistischen Putschversuch gesteuert. In der Bundesrepublik war der 17. Juni bis 1990 der Feiertag „Tag der deutschen Einheit“; seit 1990 ist es der 3. Oktober. Die Forschung sieht einen Protest von Arbeitern gegen höhere Normen, der zur Forderung nach Freiheit wurde.
+
+    Quellen: eine Resolution einer Berliner Baustelle vom 15. Juni 1953 an den Ministerpräsidenten gegen die Normenerhöhung (Überrest) und der 2004 veröffentlichte Bericht des Maurers Berthold Falkenthal über den 16. Juni mit Rufen gegen Präsident Wilhelm Pieck und Ministerpräsident Otto Grotewohl (Tradition, aus der Erinnerung). Wann und wozu eine Quelle entstand, bestimmt, was man aus ihr erfahren kann.
+  en: |
+    Key question: why did people rise up in the GDR in 1953, and why did the uprising end? In 1953 money and many goods were lacking. The SED wanted workers to produce more without earning more; the government raised the work norms (the fixed amount of work for a wage) by ten per cent, so that otherwise people got less money. Many were already unhappy. On 16 June building workers in East Berlin marched to the government building. The government withdrew the higher norms, but that was not enough for many. On 17 June it became an uprising in many places, with demands that the government resign and for free elections. The Soviet Union did not want to lose the GDR and the rule of the SED and sent troops and tanks; in Berlin the uprising ended on 17 June itself, elsewhere after a few days. There were arrests and at least 55 documented deaths, further cases are unclear. The western powers did not intervene militarily. The SED could only keep its power with the Soviet army.
+
+    Interpretations: the SED claimed the west had steered a fascist coup attempt. In the Federal Republic 17 June was the public holiday "Day of German Unity" until 1990; since 1990 it has been 3 October. Research sees a workers' protest against higher norms that became a demand for freedom.
+
+    Sources: a resolution of a Berlin building site of 15 June 1953 to the prime minister against the rise in norms (relic) and the account, published in 2004, by the bricklayer Berthold Falkenthal about 16 June, with shouts against President Wilhelm Pieck and Prime Minister Otto Grotewohl (tradition, from memory). When and why a source came about decides what you can learn from it.
 blocks:
   - type: section
     id: einstieg
@@ -204,17 +217,6 @@ blocks:
         options:
           - text:
               {
-                de: "Die Resolution entstand vor dem Aufstand, der Bericht erschien 2004 und beruht auf Erinnerung.",
-                en: "The resolution was written before the uprising, the account was only published in 2004 and rests on memory.",
-              }
-            correct: true
-            info:
-              {
-                de: "Die Resolution ist ein Überrest aus der Zeit, der Bericht wurde erst später aufgeschrieben.",
-                en: "The resolution is a relic of its time, the account was written down only later.",
-              }
-          - text:
-              {
                 de: "Die Resolution wurde erst lange danach geschrieben, der Bericht schon im Juni 1953.",
                 en: "The resolution was written only long afterwards, the account already in June 1953.",
               }
@@ -234,6 +236,17 @@ blocks:
               {
                 de: "Beide stammen von Bauarbeitern, nicht von der SED.",
                 en: "Both come from building workers, not the SED.",
+              }
+          - text:
+              {
+                de: "Die Resolution entstand vor dem Aufstand, der Bericht erschien 2004 und beruht auf Erinnerung.",
+                en: "The resolution was written before the uprising, the account was only published in 2004 and rests on memory.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Resolution ist ein Überrest aus der Zeit, der Bericht wurde erst später aufgeschrieben.",
+                en: "The resolution is a relic of its time, the account was written down only later.",
               }
           - text:
               {
@@ -328,6 +341,13 @@ blocks:
         options:
           - text:
               {
+                de: "Die Regierung erfüllte alle wichtigen Forderungen der Streikenden.",
+                en: "The government met all important demands of the strikers.",
+              }
+            correct: false
+            info: { de: "Sie nahm nur die höheren Normen zurück.", en: "It only withdrew the higher norms." }
+          - text:
+              {
                 de: "Sowjetisches Militär griff ein und schlug ihn nieder.",
                 en: "Soviet military intervened and put it down.",
               }
@@ -337,13 +357,6 @@ blocks:
                 de: "Die Sowjetunion wollte die DDR nicht verlieren. Allein hätte die DDR-Regierung den Aufstand nicht beenden können.",
                 en: "The Soviet Union did not want to lose the GDR. The GDR government alone could not have ended the uprising.",
               }
-          - text:
-              {
-                de: "Die Regierung erfüllte alle wichtigen Forderungen der Streikenden.",
-                en: "The government met all important demands of the strikers.",
-              }
-            correct: false
-            info: { de: "Sie nahm nur die höheren Normen zurück.", en: "It only withdrew the higher norms." }
           - text:
               {
                 de: "Die Streikenden zogen sich nach Verhandlungen freiwillig zurück.",

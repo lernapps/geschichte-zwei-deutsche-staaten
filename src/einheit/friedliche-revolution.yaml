@@ -4,6 +4,23 @@ description:
   de: "Beschreiben, wie die Friedliche Revolution in der DDR 1989 zum Fall der Mauer führte, anhand von drei Quellen."
   en: "Describe how the Peaceful Revolution in the GDR in 1989 led to the fall of the Wall, with three sources."
 competencies: [friedliche-revolution]
+scope:
+  de: |
+    Viele Menschen in der DDR waren unzufrieden: Sie durften nicht frei reisen und nicht frei wählen, die Stasi überwachte sie, oft fehlten Waren. Als Ungarn die Grenze öffnete, verließen im Spätsommer und Herbst 1989 Zehntausende die DDR über Ungarn oder über die Botschaften der Bundesrepublik in Prag und Warschau, von wo sie am Ende ausreisen durften. Wer blieb, forderte Reformen. In Leipzig zogen Menschen montags nach dem Friedensgebet in der Nikolaikirche durch die Stadt (Montagsdemonstrationen).
+
+    Die SED wollte ihre Macht behalten und ging zunächst mit der Polizei gegen Proteste vor. Am 9. Oktober fürchteten viele Gewalt. Trotzdem gingen nach Schätzungen etwa 70 000 (Angaben bis etwa 100 000) durch Leipzig. Sechs Leipziger, darunter Kurt Masur und drei SED-Funktionäre, baten in einem Aufruf um Besonnenheit und um einen Dialog über die Weiterführung des Sozialismus. Sie wollten Reformen, noch kein Ende der DDR. Die Demonstrierenden blieben friedlich, die Sicherheitskräfte griffen nicht ein. Das war der Durchbruch, nun trauten sich immer mehr auf die Straße. Im Oktober trat Erich Honecker als Staats- und Parteichef zurück. Am 4. November demonstrierten in Ost-Berlin nach Schätzungen mehrere Hunderttausend.
+
+    Die SED wollte die Menschen mit einer neuen Reiseregel beruhigen. Am 9. November stellte Günter Schabowski vom Politbüro, der kleinen Spitze der SED, sie vor Journalisten vor und sagte auf die Frage nach dem Beginn unsicher „sofort, unverzüglich“. Tausende gingen zu den Grenzübergängen, die Grenzsoldaten öffneten die Schlagbäume, die Mauer war gefallen, 31 Tage nach dem 9. Oktober. Historiker deuten den Satz als Versehen, denn die Regel sollte erst am nächsten Tag gelten. Die Sowjetunion griff nicht ein. Danach riefen viele auch nach der Einheit, wie das Transparent „Bald DDRepublik Deutschland“ vom 27. November zeigt. Friedliche Revolution heißt der Sturz der SED-Herrschaft durch Menschen, die ohne Gewalt demonstrierten, obwohl der Staat Gewalt angewandt hatte.
+
+    Quellen mit Quellenkärtchen: der Aufruf und das Transparent (Überrest), Schabowskis Antwort (SED-Quelle, Tradition). Zur Quellenarbeit gehört: Ein Aufruf zeigt, was die Verfasser damals wollten, nicht, was später geschah.
+  en: |
+    Many people in the GDR were unhappy: they could not travel or vote freely, the Stasi watched them, goods were often missing. When Hungary opened the border, tens of thousands left the GDR in late summer and autumn 1989 via Hungary or via the Federal Republic's embassies in Prague and Warsaw, from where they were allowed to leave in the end. Those who stayed demanded reforms. In Leipzig people marched through the city on Mondays after the peace prayer in the Nikolai church (Monday demonstrations).
+
+    The SED wanted to keep its power and at first used the police against protests. On 9 October many feared violence. Still, an estimated 70,000 (estimates up to about 100,000) walked through Leipzig. Six people from Leipzig, among them Kurt Masur and three SED officials, appealed for calm and for a dialogue on how to continue socialism. They wanted reforms, not yet an end of the GDR. The demonstrators stayed peaceful and the security forces did not intervene. That was the breakthrough, and more and more dared to take to the streets. In October Erich Honecker resigned as head of state and party. On 4 November an estimated several hundred thousand demonstrated in East Berlin.
+
+    The SED wanted to calm people with a new travel rule. On 9 November Günter Schabowski of the Politburo, the small group at the top of the SED, presented it to journalists and, asked when it would start, answered uncertainly "immediately, without delay". Thousands went to the border crossings, the border guards opened the barriers, the Wall had fallen, 31 days after 9 October. Historians read the sentence as a slip, because the rule was meant to apply only the next day. The Soviet Union did not intervene. Afterwards many also called for unity, as the banner "Soon DDRepublic Germany" of 27 November shows. The Peaceful Revolution is the fall of SED rule brought about by people who demonstrated without violence, although the state had used violence.
+
+    Sources with source cards: the appeal and the banner (relics), Schabowski's answer (SED source, tradition). Working with sources includes: an appeal shows what its authors wanted at the time, not what happened later.
 blocks:
   - type: section
     id: einstieg
@@ -293,6 +310,14 @@ blocks:
           en: "What led to the fall of the Wall in 1989? Choose all correct ones."
         options:
           - text:
+              { de: "Die Sowjetunion zwang die SED zum Rücktritt.", en: "The Soviet Union forced the SED to resign." }
+            correct: false
+            info:
+              {
+                de: "Sie griff nicht ein und zwang auch niemanden zum Rücktritt.",
+                en: "It did not intervene and did not force anyone to resign.",
+              }
+          - text:
               {
                 de: "Viele verließen die DDR über Ungarn und Botschaften.",
                 en: "Many left the GDR via Hungary and embassies.",
@@ -311,12 +336,15 @@ blocks:
                 en: "The security forces did not intervene on 9 October.",
               }
           - text:
-              { de: "Die Sowjetunion zwang die SED zum Rücktritt.", en: "The Soviet Union forced the SED to resign." }
+              {
+                de: "Honecker erlaubte am 9. Oktober freie Ausreise.",
+                en: "Honecker allowed people to leave freely on 9 October.",
+              }
             correct: false
             info:
               {
-                de: "Sie griff nicht ein und zwang auch niemanden zum Rücktritt.",
-                en: "It did not intervene and did not force anyone to resign.",
+                de: "Er erlaubte das nicht. Wenig später trat er zurück.",
+                en: "He did not allow that. A short time later he resigned.",
               }
           - text:
               {
@@ -328,17 +356,6 @@ blocks:
               {
                 de: "Sie löste den Ansturm auf die Grenzübergänge aus.",
                 en: "It triggered the rush on the border crossings.",
-              }
-          - text:
-              {
-                de: "Honecker erlaubte am 9. Oktober freie Ausreise.",
-                en: "Honecker allowed people to leave freely on 9 October.",
-              }
-            correct: false
-            info:
-              {
-                de: "Er erlaubte das nicht. Wenig später trat er zurück.",
-                en: "He did not allow that. A short time later he resigned.",
               }
         explanation:
           {
@@ -366,6 +383,14 @@ blocks:
         options:
           - text:
               {
+                de: "Die Unterzeichner forderten die sofortige Einheit mit der Bundesrepublik.",
+                en: "The signatories demanded immediate unity with the Federal Republic.",
+              }
+            correct: false
+            info:
+              { de: "Das Wort Einheit kommt im Aufruf nicht vor.", en: "The word unity does not appear in the appeal." }
+          - text:
+              {
                 de: "Die Unterzeichner wollten Gespräche über Reformen, noch kein Ende der DDR.",
                 en: "The signatories wanted talks about reforms, not yet an end of the GDR.",
               }
@@ -375,14 +400,6 @@ blocks:
                 de: "Sie wollten den Sozialismus weiterführen. Die Forderung nach Einheit kam erst später.",
                 en: "They wanted to continue socialism. The demand for unity came only later.",
               }
-          - text:
-              {
-                de: "Die Unterzeichner forderten die sofortige Einheit mit der Bundesrepublik.",
-                en: "The signatories demanded immediate unity with the Federal Republic.",
-              }
-            correct: false
-            info:
-              { de: "Das Wort Einheit kommt im Aufruf nicht vor.", en: "The word unity does not appear in the appeal." }
           - text:
               {
                 de: "Die Unterzeichner sprachen für die SED-Führung und stützten deren Kurs.",

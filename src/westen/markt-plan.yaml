@@ -4,6 +4,11 @@ description:
   de: "Die soziale Marktwirtschaft im Westen mit der Planwirtschaft im Osten vergleichen, mit zwei Quellen und einer Tabelle."
   en: "Compare the social market economy in the west with the planned economy in the east, using two sources and a table."
 competencies: [marktwirtschaft-und-planwirtschaft]
+scope:
+  de: |
+    Die Seite erklärt, wer in Ost und West entschied, was hergestellt wurde. In der sozialen Marktwirtschaft der Bundesrepublik gehören die meisten Unternehmen Privatleuten, sie entscheiden selbst, Preise entstehen aus Angebot und Nachfrage, und der Staat macht Regeln und hilft Bedürftigen, etwa mit Renten. Die Währungsreform brachte im Juni 1948 die D-Mark in die Westzonen, danach gab es wieder Waren. Erhard nannte die staatliche Lenkung davor abwertend Zwangswirtschaft. In der Planwirtschaft der DDR legte eine Plankommission Mengen fest, große Betriebe waren volkseigen (VEB), viele Preise wie Mieten und Brot setzte der Staat niedrig an, und was nicht im Plan stand, fehlte oft. Die SED hielt privaten Besitz großer Betriebe für ungerecht und wollte alle versorgen. Beispiel für einen Plan ist der Siebenjahrplan 1959 bis 1965. An einem SED-Plakat und einer Rede Erhards wird gefragt, wer eine Quelle wann und wozu gemacht hat und ob sie Überrest (unabsichtlich erhalten) oder Tradition (bewusst für andere gestaltet) ist. Das Plakat belegt Ziele der Partei, nicht den Erfolg. Die erfundenen Cousinen Katrin und Anke zeigen den Unterschied beim Puppenkauf 1959.
+  en: |
+    This page explains who decided in east and west what was made. In the Federal Republic's social market economy most companies belong to private owners, they decide for themselves, prices come from supply and demand, and the state sets rules and helps people in need, for example with pensions. In June 1948 the currency reform brought the D-Mark to the western zones, after which goods were available again. Erhard disparagingly called the earlier state control a controlled economy. In the GDR's planned economy a planning commission fixed quantities, big firms were people-owned (VEB), the state set many prices such as rents and bread low, and what was not in the plan was often missing. The SED thought private ownership of big firms unfair and wanted to provide for everyone. One example of a plan is the Seven-Year Plan from 1959 to 1965. With an SED poster and a speech by Erhard, learners ask who made a source, when and for what, and whether it is a relic (survived unintentionally) or a tradition (made deliberately for others). The poster proves the party's goals, not their success. The invented cousins Katrin and Anke show the difference when a doll is bought in 1959.
 blocks:
   - type: section
     id: einstieg
@@ -215,17 +220,6 @@ blocks:
         options:
           - text:
               {
-                de: "Dass 1959 die Partei diese Bauten als ihre Ziele zeigte",
-                en: "That in 1959 the party presented these buildings as goals",
-              }
-            correct: true
-            info:
-              {
-                de: "Genau das zeigen Karte und Kärtchen: Ziele der Partei.",
-                en: "The map and its card show exactly that: the party's goals.",
-              }
-          - text:
-              {
                 de: "Dass alle gezeigten Bauten bis 1965 wirklich fertig wurden",
                 en: "That all the buildings shown were finished by 1965",
               }
@@ -234,6 +228,17 @@ blocks:
               {
                 de: "Die Karte erschien 1959 und zeigt Geplantes, nicht Fertiges.",
                 en: "The map appeared in 1959 and shows plans, not finished work.",
+              }
+          - text:
+              {
+                de: "Dass 1959 die Partei diese Bauten als ihre Ziele zeigte",
+                en: "That in 1959 the party presented these buildings as goals",
+              }
+            correct: true
+            info:
+              {
+                de: "Genau das zeigen Karte und Kärtchen: Ziele der Partei.",
+                en: "The map and its card show exactly that: the party's goals.",
               }
           - text:
               {
@@ -270,19 +275,19 @@ blocks:
         options:
           - text:
               {
-                de: "Der Staat bestimmte viele Preise, auch für Brot und Mieten.",
-                en: "The state fixed many prices, including bread and rents.",
-              }
-            correct: true
-            info: { de: "So blieben Grundbedarf und Miete billig.", en: "So basic goods and rents stayed cheap." }
-          - text:
-              {
                 de: "Der Staat legte nur die Preise fest, die Mengen bestimmten die Betriebe.",
                 en: "The state fixed only the prices, the firms set the quantities.",
               }
             correct: false
             info:
               { de: "Auch die Mengen standen im staatlichen Plan.", en: "The quantities too were in the state plan." }
+          - text:
+              {
+                de: "Der Staat bestimmte viele Preise, auch für Brot und Mieten.",
+                en: "The state fixed many prices, including bread and rents.",
+              }
+            correct: true
+            info: { de: "So blieben Grundbedarf und Miete billig.", en: "So basic goods and rents stayed cheap." }
           - text:
               {
                 de: "Waren, die nicht im Plan standen, fehlten oft in den Läden.",
@@ -329,17 +334,6 @@ blocks:
         options:
           - text:
               {
-                de: "Fernseher bleiben liegen, und Kühlschränke fehlen weiter.",
-                en: "Televisions stay unsold, and fridges stay in short supply.",
-              }
-            correct: true
-            info:
-              {
-                de: "Der Plan ändert sich nicht von selbst, wenn die Kundschaft etwas anderes sucht.",
-                en: "The plan does not change by itself when customers are looking for something else.",
-              }
-          - text:
-              {
                 de: "Der Staat ändert den Plan sofort, und die Läden füllen sich mit Kühlschränken.",
                 en: "The state changes the plan at once, and the shops fill with fridges.",
               }
@@ -356,6 +350,17 @@ blocks:
               }
             correct: false
             info: { de: "Viele Preise legte der Staat fest.", en: "The state fixed many prices." }
+          - text:
+              {
+                de: "Fernseher bleiben liegen, und Kühlschränke fehlen weiter.",
+                en: "Televisions stay unsold, and fridges stay in short supply.",
+              }
+            correct: true
+            info:
+              {
+                de: "Der Plan ändert sich nicht von selbst, wenn die Kundschaft etwas anderes sucht.",
+                en: "The plan does not change by itself when customers are looking for something else.",
+              }
           - text:
               {
                 de: "Kühlschränke werden aus dem Westen eingeführt und billig verteilt.",

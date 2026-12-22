@@ -4,6 +4,11 @@ description:
   de: "Wiederholung: die Kubakrise 1962."
   en: "Revision: the Cuban Missile Crisis of 1962."
 recap: geschichte/kuba-krise
+scope:
+  de: |
+    Die Seite wiederholt die Kubakrise von 1962. Die USA und die Sowjetunion standen sich mit Atomraketen gegenüber, die Welt stand am Rand eines Atomkriegs, und die Krise wurde gelöst. Danach wollten beide verhindern, dass es noch einmal beinahe zum Krieg kommt, und redeten wieder mehr miteinander. Das ist der Hintergrund der Entspannungspolitik. Ein Zeitstrahl ordnet das Kapitel ein: Mauerbau 1961, Kubakrise 1962, Ostverträge 1970, Grundlagenvertrag 1972, Fall der Mauer 1989, Einheit 1990.
+  en: |
+    This page revises the Cuban Missile Crisis of 1962. The USA and the Soviet Union faced each other with nuclear missiles, the world was on the brink of a nuclear war, and the crisis was resolved. Afterwards both wanted to stop war from coming so close again and talked to each other more. That is the background of the policy of détente. A timeline places the chapter: building of the Wall 1961, Cuban Missile Crisis 1962, Eastern treaties 1970, Basic Treaty 1972, fall of the Wall 1989, unity 1990.
 blocks:
   - type: section
     id: einstieg

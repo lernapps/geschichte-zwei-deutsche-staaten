@@ -4,6 +4,11 @@ description:
   de: "Erklären, warum die Wirtschaft der Bundesrepublik in den 1950er-Jahren so stark wuchs und was Vertriebene und Gastarbeiter dazu beitrugen."
   en: "Explain why the Federal Republic's economy grew so strongly in the 1950s and what expellees and guest workers contributed."
 competencies: [wirtschaftswunder]
+scope:
+  de: |
+    Die Seite erklärt, warum die Wirtschaft der Bundesrepublik in den 1950er-Jahren so stark wuchs und fast alle Arbeit fanden (Wirtschaftswunder). Gründe: die D-Mark seit 1948 und der Markt; Kredite und Waren der USA aus dem Marshallplan ab April 1948, weil die USA ein starkes, nicht kommunistisches Westeuropa wollten; großer Nachholbedarf nach dem Krieg; viele Arbeitskräfte. Vertriebene und Flüchtlinge aus dem Osten suchten einen neuen Anfang, rund 2,7 Millionen Menschen kamen bis 1961 aus der DDR, oft für ein freieres und besseres Leben. Ab 1955 warb die Bundesrepublik Gastarbeiter an, zuerst in Italien, später in Spanien, Griechenland und der Türkei. Sie kamen wegen niedriger Löhne oder fehlender Arbeit zu Hause, bekamen oft die schwersten Arbeiten, und viele blieben. In der DDR sollte ein Plan den Aufbau lenken, später kamen Vertragsarbeitende, etwa aus Vietnam, für einige Jahre. Ein Schulwandbild von 1952 zur Fließarbeit wird als bewusst gestaltete Quelle (Tradition) eingeordnet.
+  en: |
+    This page explains why the Federal Republic's economy grew so strongly in the 1950s and almost everyone found work (economic miracle). Reasons: the D-Mark from 1948 and the market; US loans and goods from the Marshall Plan from April 1948, because the USA wanted a strong western Europe that was not communist; a great need to catch up after the war; many workers. Expellees and refugees from the east were looking for a new start, and about 2.7 million people came from the GDR until 1961, often for a freer and better life. From 1955 the Federal Republic recruited guest workers, first in Italy, later in Spain, Greece and Turkey. They came because of low pay or no work at home, were often given the hardest jobs, and many stayed. In the GDR a plan was to steer the rebuilding, and later contract workers came for a few years, for example from Vietnam. A school wall chart of 1952 about assembly-line work is judged as a deliberately designed source (tradition).
 blocks:
   - type: section
     id: einstieg
@@ -166,14 +171,6 @@ blocks:
                 en: "The loans and goods made rebuilding faster.",
               }
           - text:
-              { de: "Vertriebene und Flüchtlinge, die Arbeit suchten", en: "Expellees and refugees looking for work" }
-            correct: true
-            info:
-              {
-                de: "Die wachsende Industrie brauchte diese Menschen als Arbeitskräfte.",
-                en: "The growing industry needed these people as workers.",
-              }
-          - text:
               {
                 de: "Die Siegermächte bezahlten alle neuen Fabriken im Westen",
                 en: "The victorious powers paid for all new factories in the west",
@@ -183,6 +180,14 @@ blocks:
               {
                 de: "Die USA halfen mit Krediten und Waren. Sie bezahlten aber nicht alle Fabriken.",
                 en: "The USA helped with loans and goods. But it did not pay for all factories.",
+              }
+          - text:
+              { de: "Vertriebene und Flüchtlinge, die Arbeit suchten", en: "Expellees and refugees looking for work" }
+            correct: true
+            info:
+              {
+                de: "Die wachsende Industrie brauchte diese Menschen als Arbeitskräfte.",
+                en: "The growing industry needed these people as workers.",
               }
           - text:
               {
@@ -260,17 +265,6 @@ blocks:
         options:
           - text:
               {
-                de: "Ein für Schulklassen gedrucktes Bild, das die Arbeit geordnet zeigt.",
-                en: "It is a picture printed for school classes that shows the work as tidy.",
-              }
-            correct: true
-            info:
-              {
-                de: "Laut Kärtchen ist es für Schulklassen gemacht. Die Macher haben also ausgewählt, was es zeigt.",
-                en: "The card says it was made for school classes. So its makers chose what it shows.",
-              }
-          - text:
-              {
                 de: "Ein zufälliger Schnappschuss, den ein Arbeiter heimlich aufnahm.",
                 en: "It is a chance snapshot that a worker took in secret.",
               }
@@ -290,6 +284,17 @@ blocks:
               {
                 de: "Dafür gibt es keinen Hinweis. Es wurde für den Unterricht gedruckt.",
                 en: "There is no sign of that. It was printed for lessons.",
+              }
+          - text:
+              {
+                de: "Ein für Schulklassen gedrucktes Bild, das die Arbeit geordnet zeigt.",
+                en: "It is a picture printed for school classes that shows the work as tidy.",
+              }
+            correct: true
+            info:
+              {
+                de: "Laut Kärtchen ist es für Schulklassen gemacht. Die Macher haben also ausgewählt, was es zeigt.",
+                en: "The card says it was made for school classes. So its makers chose what it shows.",
               }
           - text:
               {
