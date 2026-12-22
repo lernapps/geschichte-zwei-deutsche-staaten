@@ -49,7 +49,9 @@ Explain why the GDR built the Wall in 1961 and what it meant for people, with a 
 
 Anke's Aunt Ruth (invented) lives in West Berlin. On Sunday, 13 August 1961, Anke's mother wants to visit her. To do so she has to travel from East Berlin to West Berlin. At the station a soldier says: "GDR citizens cannot go to West Berlin today."
 
-Interactive: Map of Germany: in the west lies the Federal Republic with Bonn, in the east the GDR with Leipzig. Berlin lies in the middle of the GDR; the western part was surrounded by GDR territory.
+The **map** shows where Berlin was. Each area has a colour, a pattern and its name or a letter, and dots are places. With the buttons above the map you switch between "Two states" and the section "Berlin". Below the map there is a sentence about it and the list of areas.
+
+Interactive: Map of Germany: in the west lies the Federal Republic, in the east the GDR with Leipzig. Berlin lies in the middle of the GDR; the western part was surrounded by GDR territory.
 
 ### Four sources, two views
 
@@ -66,7 +68,7 @@ Source card for Ulbricht's answer (SED source):
 - When? | 15 June 1961, two months before the Wall
 - For whom? | For journalists and the world public
 - Why? | Historians suppose: he wanted to hide the plans so that many would not flee quickly before it was too late
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: said deliberately for the public
+- Relic or tradition? | Tradition: said deliberately for the public
 
 > "At the Berlin borders with the western sectors reliable guarding and effective control are to be ensured, in order to block the way for subversive activity. These borders may only be crossed by citizens of the German Democratic Republic with special permission." (own translation)
 >
@@ -79,7 +81,7 @@ Source card for the Council of Ministers decision (SED source):
 - When? | 12 August 1961, published on 13 August
 - For whom? | For the population and the border authorities
 - Why? | It was meant to justify the closing as protection against the west
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: written deliberately for the public
+- Relic or tradition? | Tradition: written deliberately for the public
 
 Picture: Soldiers stand at a barbed-wire fence on a street with tram rails, trees and a lorry in the background. Caption: Armed GDR units put up a barbed-wire fence at Potsdamer Platz in August 1961. Tram rails are still visible in the street.
 
@@ -90,7 +92,7 @@ Source card for the photo:
 - When? | August 1961
 - For whom? | Not known. Today it is in the archive of the Berlin Wall Foundation
 - Why? | It records the start of the sealing off
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time
+- Relic or tradition? | A relic of its time
 
 In 1961 Willy Brandt headed the city government of West Berlin. In 1989 he speaks about the Wall and remembers the protest of 1961.
 
@@ -105,7 +107,7 @@ Source card for Brandt's look back (western view):
 - When? | 10 November 1989, that is 28 years later
 - For whom? | For radio listeners
 - Why? | He recalled how angry and powerless many felt in 1961
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic: evidence from autumn 1989. For 1961 it is a later memory
+- Relic or tradition? | A relic: evidence from autumn 1989. For 1961 it is a later memory
 
 ### Why the Wall, and what followed?
 

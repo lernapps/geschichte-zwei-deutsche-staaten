@@ -49,7 +49,7 @@ Erklären, wie die Entspannungspolitik und die Ostverträge das Verhältnis zwis
 
 1973 darf Katrin (erfunden) zum ersten Mal nach Leipzig fahren. Dafür braucht sie ein Visum, also eine Erlaubnis zur Einreise. Außerdem muss sie D-Mark, das Geld der Bundesrepublik, in Geld der DDR tauschen. Die DDR verlangt das, weil sie D-Mark braucht. Anke (erfunden) holt sie am Bahnhof ab. Seit dem Mauerbau 1961 haben sich die beiden nicht gesehen. Jetzt ist die Reise möglich, weil die beiden Regierungen miteinander verhandelt und Besuche erleichtert haben.
 
-Wie gespannt war das Verhältnis zwischen Ost und West von 1961 bis 1972? Die Kurve zeigt eine Einschätzung, keine Messung.
+Wie gespannt war das Verhältnis zwischen Ost und West von 1961 bis 1972? Das zeigt die **Kurve**: Von links nach rechts vergeht die Zeit. Je höher ein Punkt liegt, desto gespannter war die Lage, von „Entspannung“ unten bis „Kriegsgefahr“ oben. Die Nummern gehören zu den Sätzen unter der Kurve. Die Kurve zeigt eine Einschätzung, keine Messung. Du kannst sie nicht antippen. Den Punkt mit dem Fragezeichen (1979) beurteilst du in der ersten Übung.
 
 Interaktiv: Kurve der Spannung zwischen Ost und West: 1961 Mauerbau (Krise), 1962 Kubakrise (Kriegsgefahr), 1970 Ostverträge (Annäherung), 1972 Grundlagenvertrag (Entspannung). Offen: 1979 NATO-Doppelbeschluss.
 
@@ -68,7 +68,7 @@ Quellenkärtchen zum Grundlagenvertrag:
 - Wann? | 21. Dezember 1972
 - Für wen? | Für beide Regierungen, die Staatenwelt und die Bevölkerung
 - Warum? | Er sollte das Verhältnis der beiden Staaten regeln
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit, ein amtlicher Text
+- Überrest oder Tradition? | Überrest aus der Zeit, ein amtlicher Text
 
 Bild: Willy Brandt spricht lächelnd in ein Mikrofon, hinter ihm ein Gebäude mit hohen Fenstern und ein Wachsoldat. Bildunterschrift: Bundeskanzler Willy Brandt in Paris, 26. Januar 1971. Seine Regierung verhandelte die Ostverträge.
 
@@ -79,7 +79,7 @@ Quellenkärtchen zum Brandt-Foto:
 - Wann? | 26. Januar 1971
 - Für wen? | Für Zeitungen und Archive
 - Warum? | Es hielt einen Auftritt des Kanzlers fest
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit
+- Überrest oder Tradition? | Überrest aus der Zeit
 
 ### Wandel durch Annäherung
 
@@ -87,7 +87,7 @@ Nach der Kubakrise wollten die USA und die Sowjetunion die Spannungen verringern
 
 In der Bundesrepublik setzte die Regierung von Willy Brandt ab 1969 auf **Entspannungspolitik**. Denn die Mauer trennte viele Familien, und mit Härte hatte sich daran nichts geändert. Die Regierung wollte deshalb mit dem Osten reden. Sie hoffte, dass sich dort mit der Zeit etwas ändert. Egon Bahr, ein Berater Brandts, hatte dafür 1963 die Formel „Wandel durch Annäherung“ geprägt.
 
-Dazu schloss die Bundesrepublik die **Ostverträge**: im August 1970 mit der Sowjetunion den Moskauer Vertrag und im Dezember 1970 mit Polen den Warschauer Vertrag. Verwechsle ihn nicht mit dem „Warschauer Pakt“: Das war das Militärbündnis der Sowjetunion und ihrer Verbündeten. Bei seinem Besuch in Warschau kniete Brandt nieder, um der Opfer der deutschen Verbrechen zu gedenken. Sie versprach, keine Gewalt anzuwenden, und akzeptierte die bestehenden Grenzen in Europa. Dazu gehörte Polens Westgrenze. Der Sowjetunion und Polen war das wichtig, weil sie sichere Grenzen wollten.
+Dazu schloss die Bundesrepublik die **Ostverträge**: im August 1970 mit der Sowjetunion den Moskauer Vertrag und im Dezember 1970 mit Polen den Warschauer Vertrag. Verwechsle ihn nicht mit dem „Warschauer Pakt“: Das war das Militärbündnis der Sowjetunion und ihrer Verbündeten. In diesen Verträgen versprach die Bundesrepublik, keine Gewalt anzuwenden, und akzeptierte die bestehenden Grenzen in Europa. Dazu gehörte Polens Westgrenze. Der Sowjetunion und Polen war das wichtig, weil sie sichere Grenzen wollten. Bei seinem Besuch in Warschau kniete Brandt nieder, um der Opfer der deutschen Verbrechen zu gedenken.
 
 1972 folgte der **Grundlagenvertrag** mit der DDR. Darin behandelten sich beide als Staaten. Trotzdem sah die Bundesrepublik die DDR nicht als Ausland, denn sie wollte weiterhin die Einheit.
 

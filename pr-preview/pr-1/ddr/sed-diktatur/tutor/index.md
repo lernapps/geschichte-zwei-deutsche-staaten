@@ -64,7 +64,7 @@ Quellenkärtchen zum Ulbricht-Foto (aus einem Staatsbetrieb):
 - Wann? | Januar 1954
 - Für wen? | Für das Werk und die Öffentlichkeit der DDR
 - Warum? | Es soll zeigen: Der Chef der SED ist den Arbeitern nah
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Tradition: bewusst für die Öffentlichkeit gemacht
+- Überrest oder Tradition? | Tradition: bewusst für die Öffentlichkeit gemacht
 
 ### Partei, Wahlen, Stasi
 
@@ -88,7 +88,7 @@ Quellenkärtchen zum Ulbricht-Foto (aus einem Staatsbetrieb):
 
 Die Tabelle stellt die Bundesrepublik und die DDR nebeneinander. In der Bundesrepublik setzen Gesetze der Presse und der Überwachung Grenzen. Kein Gesetz darf dabei die Grundrechte aufheben. „Parteilinie“ heißt: Es gilt, was die Partei vorgibt.
 
-Wer konnte in West und Ost politisch mitbestimmen und kontrollieren?:
+Vergleichstabelle Ost – West: Politik:
 - Merkmal | Westen | Osten
 - Wahlen | Wettbewerb mehrerer Parteien | Einheitsliste, Sitze vorher verteilt
 - Presse | Frei, mit Grenzen | Parteilinie

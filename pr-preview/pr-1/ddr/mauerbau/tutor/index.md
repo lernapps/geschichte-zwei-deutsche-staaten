@@ -49,7 +49,9 @@ Erklären, warum die DDR 1961 die Mauer baute und was das für die Menschen bede
 
 Ankes Tante Ruth (erfunden) wohnt in West-Berlin. Am Sonntag, dem 13. August 1961, will Ankes Mutter sie besuchen. Dazu muss sie von Ost-Berlin nach West-Berlin fahren. Am Bahnhof sagt ein Soldat: „Für DDR-Bürger geht es heute nicht mehr nach West-Berlin.“
 
-Interaktiv: Karte von Deutschland: Im Westen liegt die Bundesrepublik mit Bonn, im Osten die DDR mit Leipzig. Berlin liegt mitten in der DDR; der Westteil war von DDR-Gebiet umgeben.
+Die **Karte** zeigt, wo Berlin lag. Jedes Gebiet hat eine Farbe, ein Muster und seinen Namen oder einen Buchstaben, Punkte sind Orte. Mit den Knöpfen über der Karte wechselst du zwischen „Zwei Staaten“ und dem Ausschnitt „Berlin“. Unter der Karte stehen ein Satz dazu und die Liste der Gebiete.
+
+Interaktiv: Karte von Deutschland: Im Westen liegt die Bundesrepublik, im Osten die DDR mit Leipzig. Berlin liegt mitten in der DDR; der Westteil war von DDR-Gebiet umgeben.
 
 ### Vier Quellen, zwei Sichten
 
@@ -66,7 +68,7 @@ Quellenkärtchen zu Ulbrichts Antwort (SED-Quelle):
 - Wann? | 15. Juni 1961, zwei Monate vor dem Mauerbau
 - Für wen? | Für Journalisten und die Weltöffentlichkeit
 - Warum? | Historiker vermuten: Er wollte die Pläne verbergen, damit nicht noch schnell viele fliehen
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Tradition: bewusst für die Öffentlichkeit gesprochen
+- Überrest oder Tradition? | Tradition: bewusst für die Öffentlichkeit gesprochen
 
 > Es ist an den Westberliner Grenzen eine verläßliche Bewachung und eine wirksame Kontrolle zu gewährleisten, um der Wühltätigkeit den Weg zu verlegen. Diese Grenzen dürfen von Bürgern der Deutschen Demokratischen Republik nur noch mit besonderer Genehmigung passiert werden.
 >
@@ -79,7 +81,7 @@ Quellenkärtchen zum Ministerratsbeschluss (SED-Quelle):
 - Wann? | 12. August 1961, veröffentlicht am 13. August
 - Für wen? | Für die Bevölkerung und die Grenzbehörden
 - Warum? | Er sollte die Sperrung als Schutz vor dem Westen begründen
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Tradition: bewusst für die Öffentlichkeit verfasst
+- Überrest oder Tradition? | Tradition: bewusst für die Öffentlichkeit verfasst
 
 Bild: Soldaten stehen an einem Stacheldrahtzaun auf einer Straße mit Straßenbahngleisen, im Hintergrund Bäume und ein Lastwagen. Bildunterschrift: Bewaffnete DDR-Einheiten errichten im August 1961 am Potsdamer Platz einen Stacheldrahtzaun. Auf der Straße liegen noch Straßenbahngleise.
 
@@ -90,7 +92,7 @@ Quellenkärtchen zum Foto:
 - Wann? | August 1961
 - Für wen? | Nicht bekannt. Heute liegt es im Archiv der Stiftung Berliner Mauer
 - Warum? | Es hält den Beginn der Absperrung fest
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit
+- Überrest oder Tradition? | Überrest aus der Zeit
 
 Willy Brandt leitete 1961 die Stadtregierung von West-Berlin. 1989 spricht er über die Mauer und erinnert sich an den Protest von 1961.
 
@@ -105,7 +107,7 @@ Quellenkärtchen zu Brandts Rückblick (Westsicht):
 - Wann? | 10. November 1989, also 28 Jahre später
 - Für wen? | Für Radiohörer
 - Warum? | Er erinnerte daran, wie zornig und machtlos sich viele 1961 fühlten
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest: ein Zeugnis aus dem Herbst 1989. Für 1961 ist es eine spätere Erinnerung
+- Überrest oder Tradition? | Überrest: ein Zeugnis aus dem Herbst 1989. Für 1961 ist es eine spätere Erinnerung
 
 ### Warum die Mauer, und was folgte daraus?
 

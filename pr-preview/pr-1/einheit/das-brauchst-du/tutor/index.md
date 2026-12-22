@@ -45,7 +45,7 @@ Wiederholung: die Kubakrise 1962.
 
 ### Wo wir stehen
 
-Wann spielt dieses Kapitel? Das zeigt der Zeitstrahl.
+Wann spielt dieses Kapitel? Sieh auf den Zeitstrahl.
 
 Interaktiv: Zeitstrahl: Dieses Kapitel reicht von 1969 bis zur Einheit 1990. Eingetragen: 1970 Ostverträge; 1972 Grundlagenvertrag; 1989 Mauerfall; 1990 Einheit.
 

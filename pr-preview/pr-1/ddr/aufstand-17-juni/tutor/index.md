@@ -64,7 +64,7 @@ Quellenkärtchen zur Resolution:
 - Wann? | 15. Juni 1953, zwei Tage vor dem Aufstand
 - Für wen? | Für die Regierung der DDR
 - Warum? | Sie wollten die Erhöhung der Arbeitsnormen verhindern
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest: Der Brief sollte damals etwas erreichen, nicht die Nachwelt belehren
+- Überrest oder Tradition? | Überrest: Der Brief sollte damals etwas erreichen, nicht die Nachwelt belehren
 
 Im nächsten Bericht rufen die Menschen zwei Namen: Wilhelm Pieck war Präsident der DDR, Otto Grotewohl Ministerpräsident, also Chef der Regierung.
 
@@ -79,7 +79,7 @@ Quellenkärtchen zum Zeitzeugenbericht:
 - Wann? | Über den 16. Juni 1953, veröffentlicht 2004
 - Für wen? | Für Leserinnen und Leser eines Sammelbandes
 - Warum? | Er wollte festhalten, was er erlebt hat
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Tradition: später aufgeschrieben, aus der Erinnerung
+- Überrest oder Tradition? | Tradition: später aufgeschrieben, aus der Erinnerung
 
 ### Von den Arbeitsnormen zum Aufstand
 

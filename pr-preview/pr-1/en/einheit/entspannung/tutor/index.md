@@ -49,7 +49,7 @@ Explain how détente and the Eastern treaties changed relations between east and
 
 In 1973 Katrin (invented) may travel to Leipzig for the first time. For this she needs a visa, which is a permit to enter. She also has to exchange D-Mark, the money of the Federal Republic, for GDR money. The GDR demands this because it needs D-Mark. Anke (invented) meets her at the station. The two have not seen each other since the Wall was built in 1961. Now the trip is possible because the two governments have negotiated and made visits easier.
 
-How tense was the relationship between east and west from 1961 to 1972? The curve shows an assessment, not a measurement.
+How tense was the relationship between east and west from 1961 to 1972? The **curve** shows it: time runs from left to right. The higher a point is, the more tense things were, from "Détente" at the bottom to "Risk of war" at the top. The numbers belong to the sentences below the curve. The curve shows an assessment, not a measurement. There is nothing to tap. You judge the point with the question mark (1979) in the first exercise.
 
 Interactive: Curve of the tension between east and west: 1961 Wall (crisis), 1962 Cuban Missile Crisis (risk of war), 1970 Eastern treaties (rapprochement), 1972 Basic Treaty (détente). Open: 1979 NATO Double-Track Decision.
 
@@ -68,7 +68,7 @@ Source card for the Basic Treaty:
 - When? | 21 December 1972
 - For whom? | For both governments, the world of states and the population
 - Why? | It was to settle the relationship between the two states
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time, an official text
+- Relic or tradition? | A relic of its time, an official text
 
 Picture: Willy Brandt smiles and speaks into a microphone, behind him a building with tall windows and a guard. Caption: Federal Chancellor Willy Brandt in Paris, 26 January 1971. His government negotiated the Eastern treaties.
 
@@ -79,7 +79,7 @@ Source card for the Brandt photo:
 - When? | 26 January 1971
 - For whom? | For newspapers and archives
 - Why? | It recorded an appearance of the chancellor
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time
+- Relic or tradition? | A relic of its time
 
 ### Change through rapprochement
 
@@ -87,7 +87,7 @@ After the Cuban Missile Crisis the USA and the Soviet Union wanted to reduce ten
 
 In the Federal Republic Willy Brandt's government relied on **détente** from 1969. The Wall separated many families, and being tough had changed nothing about that. So the government wanted to talk to the east. It hoped that things there would change over time. Egon Bahr, an adviser to Brandt, had coined the formula "change through rapprochement" for this in 1963.
 
-To do this the Federal Republic concluded the **Eastern treaties**: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. Do not confuse this treaty with the "Warsaw Pact": that was the military alliance of the Soviet Union and its allies. During his visit to Warsaw Brandt knelt down to remember the victims of German crimes. It promised not to use force and accepted the existing borders in Europe. These included Poland's western border. This mattered to the Soviet Union and Poland because they wanted secure borders.
+To do this the Federal Republic concluded the **Eastern treaties**: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. Do not confuse this treaty with the "Warsaw Pact": that was the military alliance of the Soviet Union and its allies. In these treaties the Federal Republic promised not to use force and accepted the existing borders in Europe. These included Poland's western border. This mattered to the Soviet Union and Poland because they wanted secure borders. During his visit to Warsaw Brandt knelt down to remember the victims of German crimes.
 
 In 1972 the **Basic Treaty** with the GDR followed. In it both treated each other as states. Still, the Federal Republic did not see the GDR as a foreign country, because it still wanted unity.
 

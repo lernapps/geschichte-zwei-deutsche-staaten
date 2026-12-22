@@ -68,7 +68,7 @@ Quellenkärtchen zum Schulwandbild:
 
 In den 1950er-Jahren wuchs die Industrie in der Bundesrepublik jedes Jahr stark. Bald hatten fast alle Arbeit. Deshalb nennt man diese Zeit das **Wirtschaftswunder**. Ein Wunder war es aber nicht, denn mehrere Gründe kamen zusammen:
 
-- **Neues Geld und Markt:** Seit der Währungsreform 1948 gab es die D-Mark. Nun lohnte es sich wieder, Waren herzustellen und zu verkaufen.
+- **Neues Geld und Markt:** Seit der Währungsreform im Juni 1948 gab es die D-Mark. Nun lohnte es sich wieder, Waren herzustellen und zu verkaufen.
 - **Hilfe von außen:** Die USA gaben mit dem Marshallplan Kredite und Waren. Er begann im April 1948. Die USA wollten, dass Westeuropa wieder stark wird. Es sollte nicht kommunistisch werden wie die Sowjetunion, wo nur eine Partei herrschte und die Betriebe dem Staat gehörten.
 - **Nachholbedarf:** Nach dem Krieg fehlte fast alles, von Wohnungen bis zu Möbeln. Deshalb kauften die Menschen viel, sobald sie konnten.
 - **Arbeitskräfte:** Für all diese Waren brauchten die Betriebe viele Menschen.

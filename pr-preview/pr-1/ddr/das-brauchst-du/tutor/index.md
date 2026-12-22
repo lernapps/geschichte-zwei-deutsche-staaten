@@ -45,6 +45,8 @@ Wiederholung: Woran erkennt man eine totalitäre Diktatur?
 
 ### Wo wir stehen
 
+Wann spielt dieses Kapitel? Sieh auf den Zeitstrahl.
+
 Interaktiv: Zeitstrahl: Dieses Kapitel reicht von der Gründung der DDR 1949 bis zum Herbst 1989. Eingetragen: 1949 Gründung der DDR; 1953 Aufstand; 1961 Mauerbau; 1989 Mauerfall.
 
 Kannst du das schon? Ich kann die Merkmale einer **totalitären Diktatur** nennen und am NS-Staat zeigen.

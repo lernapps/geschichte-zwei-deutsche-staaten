@@ -45,7 +45,7 @@ Revision: how two German states came about in 1949 and how Germany lived after 1
 
 ### Where we are
 
-When does this chapter take place? The timeline shows the years and the most important events.
+When does this chapter take place? The **timeline** shows it. At the top you see the great eras, and the dark mark below them shows the time of the chapter. The **close-up** enlarges these years: the numbers in the circles stand for the events in the list. Earlier events are listed at the very bottom. There is nothing to tap on the timeline, you just read it.
 
 Interactive: Timeline: this chapter runs from the currency reform in 1948 to 1969. So it takes place after the Second World War. The building of the Wall in 1961 also falls into this time. You read about it in chapter 2. Marked: 1948 Currency reform in the west; 1949 Two German states; 1963 Auschwitz trial begins; 1968 Student protests.
 

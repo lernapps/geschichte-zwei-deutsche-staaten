@@ -53,7 +53,7 @@ Katrin (invented) is 16. At school she has learned about the Nazi period, the ti
 
 This is about how East and West dealt with the Nazi past. The table answers three questions: how did each state explain the Nazi period? How were perpetrators brought to court? What happened to the victims? You can read the reasons in the next section.
 
-Dealing with the Nazi period in east and west:
+Comparison table east – west: Nazi period:
 - Question | West | East
 - Reading | Guilt and responsibility of the Germans | Anti-fascism as state doctrine
 - Trials | Early, then a pause, from 1958 again | Early, but steered politically

@@ -45,7 +45,7 @@ Wiederholung: Wie es 1949 zu zwei deutschen Staaten kam und wie Deutschland nach
 
 ### Wo wir stehen
 
-Wann spielt dieses Kapitel? Der Zeitstrahl zeigt die Jahre und die wichtigsten Ereignisse.
+Wann spielt dieses Kapitel? Das zeigt der **Zeitstrahl**. Oben siehst du die großen Epochen, der dunkle Strich darunter markiert die Zeit des Kapitels. Der **Ausschnitt** vergrößert diese Jahre: Die Zahlen in den Kreisen stehen für die Ereignisse in der Liste. Ganz unten stehen frühere Ereignisse. Am Zeitstrahl kannst du nichts antippen, du liest ihn nur ab.
 
 Interaktiv: Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969. Es spielt also nach dem Zweiten Weltkrieg. In diese Zeit fällt auch der Mauerbau 1961. Davon liest du in Kapitel 2. Eingetragen: 1948 Währungsreform im Westen; 1949 Zwei deutsche Staaten; 1963 Auschwitz-Prozess beginnt; 1968 Studentenproteste.
 

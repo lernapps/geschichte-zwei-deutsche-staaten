@@ -64,7 +64,7 @@ Source card for the Ulbricht photo (from a state firm):
 - When? | January 1954
 - For whom? | For the works and the public of the GDR
 - Why? | It is meant to show: the head of the SED is close to the workers
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: made deliberately for the public
+- Relic or tradition? | Tradition: made deliberately for the public
 
 ### Party, elections, Stasi
 
@@ -88,7 +88,7 @@ Source card for the Ulbricht photo (from a state firm):
 
 The table puts the Federal Republic and the GDR side by side. In the Federal Republic laws set limits to the press and to surveillance. No law may abolish the basic rights in doing so. 'Party line' means: what the party lays down applies.
 
-Who could have a say and exercise control in politics, west and east?:
+Comparison table east – west: politics:
 - Feature | West | East
 - Elections | Competition between several parties | Single list, seats distributed beforehand
 - Press | Free, with limits | Party line

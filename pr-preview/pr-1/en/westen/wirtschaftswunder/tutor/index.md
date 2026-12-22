@@ -68,7 +68,7 @@ Source card for the school wall chart:
 
 In the 1950s industry in the Federal Republic grew strongly every year. Soon almost everyone had work. That is why this time is called the **economic miracle**. But it was no miracle, because several reasons came together:
 
-- **New money and the market:** the currency reform of 1948 brought the D-Mark. Now it paid off again to make and sell goods.
+- **New money and the market:** the currency reform of June 1948 brought the D-Mark. Now it paid off again to make and sell goods.
 - **Help from outside:** the USA gave loans and goods through the Marshall Plan. It began in April 1948. The USA wanted western Europe to become strong again. It was not to turn communist like the Soviet Union, where only one party ruled and the firms belonged to the state.
 - **Catching up:** after the war almost everything was missing, from homes to furniture. So people bought a lot as soon as they could.
 - **Workers:** the firms needed many people to make all these goods.

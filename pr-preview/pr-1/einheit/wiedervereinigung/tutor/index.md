@@ -68,7 +68,7 @@ Quellenkärtchen zu Brandts Satz (Westsicht):
 - Wann? | 10. November 1989, einen Tag nach dem Mauerfall
 - Für wen? | Für Radiohörer
 - Warum? | Er wollte erklären, was der Tag bedeutete
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Für das Jahr 1989 ein Überrest aus der Zeit
+- Überrest oder Tradition? | Für das Jahr 1989 ein Überrest aus der Zeit
 
 > Das vereinte Deutschland wird die Gebiete der Bundesrepublik Deutschland, der Deutschen Demokratischen Republik und ganz Berlins umfassen. Seine Außengrenzen werden die Grenzen der Deutschen Demokratischen Republik und der Bundesrepublik Deutschland sein und werden am Tage des Inkrafttretens dieses Vertrags endgültig sein.
 >
@@ -81,7 +81,7 @@ Quellenkärtchen zum Zwei-plus-Vier-Vertrag:
 - Wann? | 12. September 1990
 - Für wen? | Für die Regierungen der Welt und die Bevölkerung
 - Warum? | Die Staaten wollten die Grenzen des vereinten Deutschland festlegen
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit, ein amtlicher Text
+- Überrest oder Tradition? | Überrest aus der Zeit, ein amtlicher Text
 
 Bild: Offiziere in verschiedenen Uniformen und zwei Herren im Anzug gehen über das Kopfsteinpflaster eines Schlosshofs, links Militärkapelle, rechts angetretene Soldaten. Bildunterschrift: Die Stadtkommandanten befehligten die Truppen der westlichen Siegermächte in Berlin. Mit der Einheit endete ihre Aufgabe, deshalb wurden sie 1990 vor Schloss Charlottenburg verabschiedet (genaues Datum ungeklärt).
 
@@ -92,7 +92,7 @@ Quellenkärtchen zum Foto der Abschiedszeremonie:
 - Wann? | 1990
 - Für wen? | Für Archiv und Presse
 - Warum? | Es hielt die Verabschiedung der Stadtkommandanten fest
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit
+- Überrest oder Tradition? | Überrest aus der Zeit
 
 ### Die Schritte zur Einheit
 
@@ -133,9 +133,9 @@ Rückblick: Vergleichstabelle Ost – West:
 
 ### Fragen an Zeitzeugen entwickeln
 
-**Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**. Sie erzählen lebendig, aber aus der Sicht einer einzelnen Person.
+**Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**. Sie erzählen lebendig, aber aus der Sicht einer einzelnen Person, und Erinnerungen können sich irren. Vergleiche sie deshalb mit weiteren Quellen und mit Darstellungen, also Texten, die später darüber geschrieben wurden.
 
-Eine gute Frage ist offen: Sie legt die Antwort nicht in den Mund. Veröffentlichte Gespräche findest du im Zeitzeugenportal. Führst du selbst ein Gespräch, frage vorher, ob du mitschreiben darfst.
+Eine gute Frage ist offen: Sie legt die Antwort nicht in den Mund. Sie fragt nach dem, was die Person selbst erlebt hat. Veröffentlichte Gespräche findest du im Zeitzeugenportal. Führst du selbst ein Gespräch, frage vorher, ob du mitschreiben darfst.
 
 - Aufgabe `fragen` (unten)
 

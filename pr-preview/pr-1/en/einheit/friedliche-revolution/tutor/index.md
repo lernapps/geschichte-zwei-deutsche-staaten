@@ -64,7 +64,7 @@ Source card for the appeal of the Six:
 - When? | 9 October 1989
 - For whom? | For the people of Leipzig
 - Why? | They wanted to prevent violence and start a dialogue
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time
+- Relic or tradition? | A relic of its time
 
 Picture: White banner reading "Bald DDRepublik Deutschland" in front of a dark grey background. Caption: Banner "Soon DDRepublic Germany", according to the archive carried at Leipzig Monday demonstrations, 27 November 1989. The pun joins "DDR" and "Republic of Germany".
 
@@ -75,7 +75,7 @@ Source card for the banner:
 - When? | 27 November 1989
 - For whom? | For the demonstration in the street
 - Why? | It expressed a demand of the street
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time
+- Relic or tradition? | A relic of its time
 
 > "As far as I know this takes effect immediately, without delay." (own translation)
 >
@@ -88,7 +88,7 @@ Source card for Schabowski's answer (SED source):
 - When? | 9 November 1989, in the evening
 - For whom? | For journalists and the television audience
 - Why? | He was to announce a new travel rule
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: said deliberately for the public, even if uncertainly
+- Relic or tradition? | Tradition: said deliberately for the public, even if uncertainly
 
 ### From Leipzig to 9 November
 

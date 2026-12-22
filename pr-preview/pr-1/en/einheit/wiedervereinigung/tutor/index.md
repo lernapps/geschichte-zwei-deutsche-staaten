@@ -68,7 +68,7 @@ Source card for Brandt's sentence (western view):
 - When? | 10 November 1989, one day after the fall of the Wall
 - For whom? | For radio listeners
 - Why? | He wanted to explain what the day meant
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | For the year 1989 a relic of its time
+- Relic or tradition? | For the year 1989 a relic of its time
 
 > "The united Germany shall comprise the territories of the Federal Republic of Germany, the German Democratic Republic and the whole of Berlin. Its external borders shall be the borders of the German Democratic Republic and the Federal Republic of Germany and shall be definitive from the date on which the present treaty comes into force." (own translation)
 >
@@ -81,7 +81,7 @@ Source card for the Two-Plus-Four Treaty:
 - When? | 12 September 1990
 - For whom? | For the governments of the world and the population
 - Why? | The states wanted to fix the borders of united Germany
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time, an official text
+- Relic or tradition? | A relic of its time, an official text
 
 Picture: Officers in various uniforms and two gentlemen in suits walk across the cobbled courtyard of a palace, a military band on the left and soldiers lined up on the right. Caption: The city commandants commanded the troops of the western victorious powers in Berlin. With unity their task ended, so they were given a farewell in front of Charlottenburg Palace in 1990 (exact date unclear).
 
@@ -92,7 +92,7 @@ Source card for the photo of the farewell ceremony:
 - When? | 1990
 - For whom? | For archive and press
 - Why? | It recorded the farewell of the city commandants
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time
+- Relic or tradition? | A relic of its time
 
 ### The steps to unity
 
@@ -133,9 +133,9 @@ Looking back: comparison table east – west:
 
 ### Developing questions for eyewitnesses
 
-**Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**. They are vivid, but they show one person's view.
+**Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**. They are vivid, but they show one person's view, and memories can be wrong. So compare them with further sources and with accounts, that is, texts written about the events later.
 
-A good question is open: it does not put the answer in the other person's mouth. You can find published interviews in the eyewitness portal. If you hold a conversation yourself, ask first whether you may take notes.
+A good question is open: it does not put the answer in the other person's mouth. It asks about what the person experienced themselves. You can find published interviews in the eyewitness portal. If you hold a conversation yourself, ask first whether you may take notes.
 
 - Exercise `fragen` (below)
 

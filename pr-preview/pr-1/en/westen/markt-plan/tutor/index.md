@@ -89,7 +89,7 @@ It began with the **currency reform**: in June 1948 the western zones got new mo
 
 Erhard calls the time before that the **controlled economy**. In those years the state allocated goods and fixed prices. With this word Erhard shows that he thought it was bad.
 
-**Planned economy** (GDR): a state planning commission laid down in plans what was made in what quantity. The big firms belonged to the state. They were called "people-owned", in short **VEB** ("Volkseigener Betrieb"). The **Seven-Year Plan** (1959 to 1965) was such a plan.
+**Planned economy** (GDR): a state planning commission laid down in plans what was made in what quantity. The big firms belonged to the state. They were called "people-owned", in short **VEB** ("Volkseigener Betrieb"). The **Seven-Year Plan** (1959 to 1965) was such a plan. A plan like this was fixed long in advance.
 
 The SED wanted the planned economy because it thought private ownership of big firms was unfair. The state was to provide for everyone. So it also fixed many prices. That kept rents and bread cheap. Still, goods were often missing, because the plan did not always match what people wanted. What was not in the plan could often not be bought.
 
@@ -155,10 +155,10 @@ Comparison table east – west: economy:
 - Task: A GDR firm makes more televisions than the plan provides for. But customers are looking for fridges. What is most likely to follow?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The state changes the plan at once, and the shops fill with fridges. – Plans were changed only slowly and from above.
+  - ✗ The state changes the plan at once, and the shops fill with fridges. – The plan was fixed long in advance.
   - ✗ The firm may offer the televisions cheaper until they are sold. – The state fixed many prices.
   - ✓ Televisions stay unsold, and fridges stay in short supply. – The plan does not change by itself when customers are looking for something else.
-  - ✗ Fridges are imported from the west and distributed cheaply. – The GDR lacked the money for that.
+  - ✗ The firm makes fridges of its own accord, because it earns more that way. – That is how a market economy works. In the east the plan laid down what was made.
 - Solution: Televisions stay unsold, and fridges stay in short supply.
 - Explanation: A plan is fixed long in advance. So what is on offer often does not match what people want to buy.
 - Link: [../?via=tutor#weg-des-plans](../?via=tutor#weg-des-plans)

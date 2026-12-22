@@ -64,7 +64,7 @@ Quellenkärtchen zum Aufruf der Sechs:
 - Wann? | 9. Oktober 1989
 - Für wen? | Für die Leipziger Bevölkerung
 - Warum? | Sie sollten Gewalt verhindern und einen Dialog beginnen
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit
+- Überrest oder Tradition? | Überrest aus der Zeit
 
 Bild: Weißes Transparent mit der Aufschrift „Bald DDRepublik Deutschland“ vor dunkelgrauem Hintergrund. Bildunterschrift: Transparent „Bald DDRepublik Deutschland“, nach Angabe des Archivs bei Leipziger Montagsdemonstrationen mitgeführt, 27. November 1989. Das Wortspiel verbindet „DDR“ und „Republik Deutschland“.
 
@@ -75,7 +75,7 @@ Quellenkärtchen zum Transparent:
 - Wann? | 27. November 1989
 - Für wen? | Für die Demonstration auf der Straße
 - Warum? | Es drückte eine Forderung der Straße aus
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit
+- Überrest oder Tradition? | Überrest aus der Zeit
 
 > Das tritt nach meiner Kenntnis ist das sofort, unverzüglich
 >
@@ -88,7 +88,7 @@ Quellenkärtchen zu Schabowskis Antwort (SED-Quelle):
 - Wann? | 9. November 1989, am Abend
 - Für wen? | Für Journalisten und das Fernsehpublikum
 - Warum? | Er sollte eine neue Regel für Reisen bekannt geben
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Tradition: bewusst für die Öffentlichkeit gesprochen, wenn auch unsicher
+- Überrest oder Tradition? | Tradition: bewusst für die Öffentlichkeit gesprochen, wenn auch unsicher
 
 ### Von Leipzig bis zum 9. November
 

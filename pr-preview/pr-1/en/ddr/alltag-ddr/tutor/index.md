@@ -64,11 +64,11 @@ Source card for the factory photo:
 - When? | 1953/54
 - For whom? | For the firm, to record its work
 - Why? | It shows a product of the works
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time, but the scene was probably set up for the photo. Note: it is about ten years older than Anke's Jugendweihe
+- Relic or tradition? | A relic of its time, but the scene was probably set up for the photo. Note: it is about ten years older than Anke's Jugendweihe
 
 ### School, work, shopping
 
-**School and youth:** The SED wanted to win children over to the state early. All went to the same kind of school for ten years. Almost all joined the **Pioneers**, the organisation for children (Young Pioneers and Thälmann Pioneers). After that came the **FDJ** (Free German Youth), the organisation for young people. In the subject civics pupils learned the SED's view. Those who did not take part might not get a university place or the job they wanted. The churches, too, were under pressure, because the SED wanted no influence besides its own.
+**School and youth:** The SED wanted to win children over to the state early. All went to the same kind of school for ten years. Almost all joined the **Pioneers**, the organisation for children. After that came the **FDJ** (Free German Youth), the organisation for young people. In the subject civics pupils learned the SED's view. Those who did not take part might not get a university place or the job they wanted. The churches, too, were under pressure, because the SED wanted no influence besides its own.
 
 **Work:** Almost everyone had a job, most women too. The state needed them as workers. That is why many firms offered nurseries, and often holiday places as well. This gave families security. In the GDR there was a right to work, but also a duty to work.
 
@@ -82,7 +82,7 @@ Source card for the factory photo:
 
 - **Jugendweihe**: A state ceremony for 14-year-olds in the GDR that took the place of confirmation for many.
 
-What were youth, work and shopping like in west and east?:
+Comparison table east – west: daily life and youth:
 - Feature | West | East
 - Youth | Clubs, churches, leisure | Pioneers and FDJ, churches under pressure
 - Work | Work for most | Right and duty to work

@@ -64,7 +64,7 @@ Source card for the resolution:
 - When? | 15 June 1953, two days before the uprising
 - For whom? | For the government of the GDR
 - Why? | They wanted to stop the increase of work norms
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic: the letter was meant to achieve something then, not to teach later readers
+- Relic or tradition? | A relic: the letter was meant to achieve something then, not to teach later readers
 
 In the next account the people shout two names: Wilhelm Pieck was president of the GDR, Otto Grotewohl prime minister, that is head of the government.
 
@@ -79,7 +79,7 @@ Source card for the eyewitness account:
 - When? | About 16 June 1953, published 2004
 - For whom? | For readers of a collected volume
 - Why? | He wanted to record what he had experienced
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: written down later, from memory
+- Relic or tradition? | Tradition: written down later, from memory
 
 ### From work norms to uprising
 

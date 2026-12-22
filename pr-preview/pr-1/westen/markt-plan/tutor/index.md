@@ -89,7 +89,7 @@ Am Anfang stand die **Währungsreform**: Im Juni 1948 bekamen die Westzonen neue
 
 Die Zeit davor nennt Erhard **Zwangswirtschaft**. Damals teilte der Staat Waren zu und legte Preise fest. Mit dem Wort „Zwang“ zeigt Erhard, dass er das schlecht fand.
 
-**Planwirtschaft** (DDR): Eine staatliche Plankommission schreibt in Plänen vor, was in welcher Menge hergestellt wird. Die großen Betriebe gehörten dem Staat. Sie hießen „volkseigen“, kurz **VEB** („Volkseigener Betrieb“). Der **Siebenjahrplan** (1959 bis 1965) war so ein Plan.
+**Planwirtschaft** (DDR): Eine staatliche Plankommission schreibt in Plänen vor, was in welcher Menge hergestellt wird. Die großen Betriebe gehörten dem Staat. Sie hießen „volkseigen“, kurz **VEB** („Volkseigener Betrieb“). Der **Siebenjahrplan** (1959 bis 1965) war so ein Plan. Ein solcher Plan stand lange im Voraus fest.
 
 Die SED wollte die Planwirtschaft, weil sie den privaten Besitz großer Betriebe für ungerecht hielt. Der Staat sollte alle versorgen. Deshalb legte er auch viele Preise fest. So blieben Mieten und Brot billig. Trotzdem fehlten oft Waren, denn der Plan passte nicht immer zu den Wünschen der Menschen. Was nicht im Plan stand, gab es oft nicht zu kaufen.
 
@@ -155,10 +155,10 @@ Vergleichstabelle Ost – West: Wirtschaft:
 - Aufgabe: Ein Betrieb der DDR stellt mehr Fernseher her, als der Plan vorsieht. Die Kundschaft sucht aber Kühlschränke. Was folgt am wahrscheinlichsten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Staat ändert den Plan sofort, und die Läden füllen sich mit Kühlschränken. – Pläne wurden nur langsam und von oben geändert.
+  - ✗ Der Staat ändert den Plan sofort, und die Läden füllen sich mit Kühlschränken. – Der Plan stand lange im Voraus fest.
   - ✗ Der Betrieb darf die Fernseher billiger anbieten, bis sie verkauft sind. – Viele Preise legte der Staat fest.
   - ✓ Fernseher bleiben liegen, und Kühlschränke fehlen weiter. – Der Plan ändert sich nicht von selbst, wenn die Kundschaft etwas anderes sucht.
-  - ✗ Kühlschränke werden aus dem Westen eingeführt und billig verteilt. – Dafür fehlte der DDR das Geld.
+  - ✗ Der Betrieb baut von selbst Kühlschränke, weil er damit mehr verdient. – So läuft es in der Marktwirtschaft. Im Osten schrieb der Plan vor, was hergestellt wurde.
 - Lösung: Fernseher bleiben liegen, und Kühlschränke fehlen weiter.
 - Erklärung: Ein Plan steht lange vorher fest. Deshalb passt das Angebot oft nicht zu dem, was die Menschen kaufen wollen.
 - Link: [../?via=tutor#weg-des-plans](../?via=tutor#weg-des-plans)

@@ -64,11 +64,11 @@ Quellenkärtchen zum Werksfoto:
 - Wann? | 1953/54
 - Für wen? | Für den Betrieb, um seine Arbeit festzuhalten
 - Warum? | Es zeigt ein Produkt des Werks
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit, aber die Szene wurde wohl für das Foto aufgebaut. Achtung: Es ist rund zehn Jahre älter als Ankes Jugendweihe
+- Überrest oder Tradition? | Überrest aus der Zeit, aber die Szene wurde wohl für das Foto aufgebaut. Achtung: Es ist rund zehn Jahre älter als Ankes Jugendweihe
 
 ### Schule, Arbeit, Einkaufen
 
-**Schule und Jugend:** Die SED wollte Kinder früh für den Staat gewinnen. Alle gingen zehn Jahre lang in dieselbe Art von Schule. Fast alle machten bei den **Pionieren** mit, der Organisation für Kinder (Jungpioniere und Thälmannpioniere). Danach kam die **FDJ** (Freie Deutsche Jugend), die Organisation für Jugendliche. Im Fach Staatsbürgerkunde lernte man die Sicht der SED. Wer nicht mitmachte, bekam vielleicht keinen Studienplatz oder nicht den gewünschten Beruf. Auch die Kirchen standen unter Druck, weil die SED keinen Einfluss neben ihrem eigenen wollte.
+**Schule und Jugend:** Die SED wollte Kinder früh für den Staat gewinnen. Alle gingen zehn Jahre lang in dieselbe Art von Schule. Fast alle machten bei den **Pionieren** mit, der Organisation für Kinder. Danach kam die **FDJ** (Freie Deutsche Jugend), die Organisation für Jugendliche. Im Fach Staatsbürgerkunde lernte man die Sicht der SED. Wer nicht mitmachte, bekam vielleicht keinen Studienplatz oder nicht den gewünschten Beruf. Auch die Kirchen standen unter Druck, weil die SED keinen Einfluss neben ihrem eigenen wollte.
 
 **Arbeit:** Fast alle hatten Arbeit, auch die meisten Frauen. Der Staat brauchte sie als Arbeitskräfte. Deshalb boten viele Betriebe Kinderkrippen an, dazu oft Ferienplätze. Das gab den Familien Sicherheit. In der DDR gab es ein Recht auf Arbeit, aber auch die Pflicht zu arbeiten.
 
@@ -82,7 +82,7 @@ Quellenkärtchen zum Werksfoto:
 
 - **Jugendweihe**: Eine Feier des Staates für 14-Jährige in der DDR, die für viele an die Stelle der Konfirmation trat.
 
-Wie sahen Jugend, Arbeit und Einkaufen in West und Ost aus?:
+Vergleichstabelle Ost – West: Alltag und Jugend:
 - Merkmal | Westen | Osten
 - Jugend | Vereine, Kirchen, Freizeit | Pioniere und FDJ, Kirchen unter Druck
 - Arbeit | Arbeit für die meisten | Recht und Pflicht zur Arbeit

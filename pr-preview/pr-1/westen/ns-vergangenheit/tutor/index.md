@@ -53,7 +53,7 @@ Katrin (erfunden) ist 16. In der Schule hat sie über die NS-Zeit gelernt, also 
 
 Hier geht es darum, wie Ost und West mit der NS-Vergangenheit umgingen. Die Tabelle beantwortet drei Fragen: Wie erklärte jeder Staat die NS-Zeit? Wie wurden Täter vor Gericht gebracht? Was geschah mit den Opfern? Die Gründe dafür liest du im nächsten Abschnitt.
 
-Umgang mit der NS-Zeit in Ost und West:
+Vergleichstabelle Ost – West: NS-Zeit:
 - Frage | Westen | Osten
 - Deutung | Schuld und Verantwortung der Deutschen | Antifaschismus als Staatslehre
 - Prozesse | Früh, dann Pause, ab 1958 wieder | Früh, aber politisch gelenkt

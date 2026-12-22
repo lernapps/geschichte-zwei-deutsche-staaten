@@ -45,6 +45,8 @@ Revision: how do you recognise a totalitarian dictatorship?
 
 ### Where we are
 
+When does this chapter take place? Look at the timeline.
+
 Interactive: Timeline: this chapter runs from the founding of the GDR in 1949 to the autumn of 1989. Marked: 1949 Founding of the GDR; 1953 Uprising; 1961 Building of the Wall; 1989 Fall of the Wall.
 
 Can you do this already? I can name the features of a **totalitarian dictatorship** and show them in the Nazi state.

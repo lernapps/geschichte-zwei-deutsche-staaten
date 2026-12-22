@@ -45,7 +45,7 @@ Revision: the Cuban Missile Crisis of 1962.
 
 ### Where we are
 
-When does this chapter take place? The timeline shows it.
+When does this chapter take place? Look at the timeline.
 
 Interactive: Timeline: this chapter runs from 1969 to unity in 1990. Marked: 1970 Eastern treaties; 1972 Basic Treaty; 1989 Fall of the Wall; 1990 Unity.
 

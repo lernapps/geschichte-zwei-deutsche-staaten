@@ -49,7 +49,7 @@ Erklären, wie Gorbatschows Reformen den Umbruch in Osteuropa ab 1989 möglich m
 
 Im Sommer 1989 hört Anke (erfunden) abends mit ihrem Mann Radio aus dem Westen. So erfahren sie, dass Ungarn seine Grenze zu Österreich öffnet. Ihr Nachbar ist schon über Ungarn in den Westen geflohen. Warum hält niemand Ungarn auf? Früher hat die Sowjetunion doch Panzer geschickt: 1953 in die DDR, 1956 nach Ungarn und 1968 in die Tschechoslowakei.
 
-Wo und wann veränderte sich 1989 etwas? Die Karte zeigt es in vier Schritten.
+Wo und wann veränderte sich 1989 etwas? Tippe die vier Knöpfe über der Karte nacheinander an. Ein dicker Rand und der Zusatz „neu“ zeigen, was seit dem Schritt davor dazugekommen ist.
 
 Interaktiv: Karte von Osteuropa 1989 in vier Schritten: Juni Polen (teilweise freie Wahl), Sommer dazu Ungarn (Grenzöffnung), Herbst dazu die DDR (Mauerfall), Ende 1989 dazu Tschechoslowakei, Bulgarien und Rumänien.
 
@@ -68,11 +68,11 @@ Quellenkärtchen zu Gorbatschows Rede:
 - Wann? | 7. Dezember 1988
 - Für wen? | Für die Staaten der Welt und für die eigenen Verbündeten
 - Warum? | Historiker deuten das so: Er wollte zeigen, dass die Sowjetunion anderen keinen Weg mehr aufzwingt
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit, ein amtlicher UN-Text
+- Überrest oder Tradition? | Überrest aus der Zeit, ein amtlicher UN-Text
 
 ### Reformen von oben, Druck von unten
 
-Seit 1985 führte **Michail Gorbatschow** die Sowjetunion. Er war Generalsekretär, also Chef, der Kommunistischen Partei (KPdSU). Die Wirtschaft seines Landes war schwach, und im Streit mit dem Westen bauten beide Seiten immer mehr Waffen. Das kostete viel Geld. Deshalb wollte er das Land erneuern: mit **Glasnost** (Offenheit) und **Perestroika** (Umbau).
+Seit 1985 führte **Michail Gorbatschow** die Sowjetunion. Er war Generalsekretär, also Chef, der Kommunistischen Partei (KPdSU). Die Wirtschaft seines Landes war schwach, und im Streit mit dem Westen bauten beide Seiten immer mehr Waffen. Das kostete viel Geld. Deshalb wollte er das Land erneuern: mit **Glasnost** (Offenheit) und **Perestroika** (Umbau). Den Ostblock wollte er dabei nicht auflösen.
 
 1988 sagte er vor der UNO, jedes Volk dürfe seinen Weg frei wählen. Für den **Ostblock**, die Staaten unter Führung der Sowjetunion, hieß das: Moskau würde keine Panzer mehr schicken, um sie zu zwingen. Nun konnten die Menschen dort Reformen fordern.
 

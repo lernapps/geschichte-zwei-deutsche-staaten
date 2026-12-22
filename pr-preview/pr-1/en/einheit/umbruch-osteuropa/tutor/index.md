@@ -49,7 +49,7 @@ Explain how Gorbachev's reforms made the upheaval in Eastern Europe from 1989 po
 
 In the summer of 1989 Anke (invented) listens to radio from the west with her husband in the evening. That is how they learn that Hungary is opening its border to Austria. Their neighbour has already fled to the west via Hungary. Why does nobody stop Hungary? The Soviet Union used to send tanks: to the GDR in 1953, to Hungary in 1956 and to Czechoslovakia in 1968.
 
-Where and when did things change in 1989? The map shows it in four steps.
+Where and when did things change in 1989? Tap the four buttons above the map one after another. A thick edge and the word "new" show what has been added since the step before.
 
 Interactive: Map of Eastern Europe in 1989 in four steps: June Poland (partly free election), summer Hungary added (border opening), autumn the GDR added (fall of the Wall), end of 1989 Czechoslovakia, Bulgaria and Romania added.
 
@@ -68,11 +68,11 @@ Source card for Gorbachev's speech:
 - When? | 7 December 1988
 - For whom? | For the states of the world and for his own allies
 - Why? | Historians read it this way: he wanted to show that the Soviet Union would no longer force a path on others
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time, an official UN text
+- Relic or tradition? | A relic of its time, an official UN text
 
 ### Reforms from above, pressure from below
 
-From 1985 **Mikhail Gorbachev** led the Soviet Union. He was General Secretary, that is the head, of the Communist Party (CPSU). His country's economy was weak, and in the conflict with the west both sides built more and more weapons. That cost a lot of money. So he wanted to renew the country: with **glasnost** (openness) and **perestroika** (restructuring).
+From 1985 **Mikhail Gorbachev** led the Soviet Union. He was General Secretary, that is the head, of the Communist Party (CPSU). His country's economy was weak, and in the conflict with the west both sides built more and more weapons. That cost a lot of money. So he wanted to renew the country: with **glasnost** (openness) and **perestroika** (restructuring). He did not want to dissolve the eastern bloc.
 
 In 1988 he told the UN that every people could freely choose its own path. For the **eastern bloc**, the states led by the Soviet Union, this meant: Moscow would no longer send tanks to force them. Now people there could demand reforms.
 
