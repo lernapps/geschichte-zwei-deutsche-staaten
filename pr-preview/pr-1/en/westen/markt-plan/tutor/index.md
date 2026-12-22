@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Two German states and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -126,8 +128,8 @@ Comparison table east – west: economy:
 - Task: The SED poster map shows many building projects of the Seven-Year Plan. What can you prove for certain with the map and its card?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ That in 1959 the party presented these buildings as goals – The map and its card show exactly that: the party's goals.
   - ✗ That all the buildings shown were finished by 1965 – The map appeared in 1959 and shows plans, not finished work.
+  - ✓ That in 1959 the party presented these buildings as goals – The map and its card show exactly that: the party's goals.
   - ✗ That the map proves how well the GDR economy worked in 1959 – A map issued by the party does not prove that the plan succeeded.
   - ✗ That the people of the GDR agreed with the plan in 1959 – The map says nothing about people's opinions.
 - Solution: That in 1959 the party presented these buildings as goals
@@ -139,8 +141,8 @@ Comparison table east – west: economy:
 - Task: Which statements about the economy of the GDR are correct? Choose all correct ones.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The state fixed many prices, including bread and rents. – So basic goods and rents stayed cheap.
   - ✗ The state fixed only the prices, the firms set the quantities. – The quantities too were in the state plan.
+  - ✓ The state fixed many prices, including bread and rents. – So basic goods and rents stayed cheap.
   - ✓ Goods that were not in the plan were often missing in the shops. – The plan did not always match what people were looking for.
   - ✗ Every big firm decided for itself what it wanted to make. – The big firms were people-owned and followed the plan.
   - ✗ The currency reform of 1948 introduced the planned economy in the west. – The currency reform brought the D-Mark in the west and opened the way to the market economy.
@@ -153,9 +155,9 @@ Comparison table east – west: economy:
 - Task: A GDR firm makes more televisions than the plan provides for. But customers are looking for fridges. What is most likely to follow?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Televisions stay unsold, and fridges stay in short supply. – The plan does not change by itself when customers are looking for something else.
   - ✗ The state changes the plan at once, and the shops fill with fridges. – Plans were changed only slowly and from above.
   - ✗ The firm may offer the televisions cheaper until they are sold. – The state fixed many prices.
+  - ✓ Televisions stay unsold, and fridges stay in short supply. – The plan does not change by itself when customers are looking for something else.
   - ✗ Fridges are imported from the west and distributed cheaply. – The GDR lacked the money for that.
 - Solution: Televisions stay unsold, and fridges stay in short supply.
 - Explanation: A plan is fixed long in advance. So what is on offer often does not match what people want to buy.

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Zwei deutsche 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -103,8 +105,8 @@ In der **Tschechoslowakei** stürzten die Menschen bis Dezember 1989 die Regieru
 - Aufgabe: Gorbatschow sagte 1988 vor der UNO (eigene Übersetzung): „Die Wahlfreiheit ist ein allgemeines Prinzip, und es darf keine Ausnahmen geben.“ Was bedeutete das für die Staaten im Ostblock?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Sowjetunion würde ihnen ihren Weg nicht mehr mit Gewalt vorschreiben. – Deshalb mussten Reformer keine sowjetischen Panzer mehr fürchten.
   - ✗ Die Staaten sollten vor jeder Reform erst Moskau um Erlaubnis fragen. – Gemeint war das Gegenteil: Sie sollten ohne Zwang selbst entscheiden.
+  - ✓ Die Sowjetunion würde ihnen ihren Weg nicht mehr mit Gewalt vorschreiben. – Deshalb mussten Reformer keine sowjetischen Panzer mehr fürchten.
   - ✗ Die Sowjetunion wollte die DDR unbedingt als Verbündete retten. – Von einer Rettung der DDR sagt der Satz nichts.
   - ✗ Die Staaten des Ostblocks sollten ihre Politik enger mit Moskau abstimmen. – Das Gegenteil war gemeint: Die Staaten sollten mehr selbst entscheiden.
 - Lösung: Die Sowjetunion würde ihnen ihren Weg nicht mehr mit Gewalt vorschreiben.
@@ -140,9 +142,9 @@ In der **Tschechoslowakei** stürzten die Menschen bis Dezember 1989 die Regieru
 - Aufgabe: Was machte den Umbruch von 1989 möglich? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Bundesrepublik zahlte dem Ostblock Geld für die Öffnung. – Dafür gibt es keine Belege.
   - ✓ Die Sowjetunion zwang andere Staaten nicht mehr mit Gewalt. – Ohne diese Zusage aus Moskau wären wohl wieder Panzer gekommen.
   - ✓ Menschen demonstrierten und forderten Reformen. – Erst ihr Druck brachte die Regierungen zum Nachgeben.
-  - ✗ Die Bundesrepublik zahlte dem Ostblock Geld für die Öffnung. – Dafür gibt es keine Belege.
   - ✓ Die Wirtschaft des Ostblocks war schwach. – Deshalb begann Gorbatschow mit Reformen.
   - ✗ Gorbatschow wollte den Ostblock auflösen. – Er wollte ihn erneuern, nicht auflösen.
 - Lösung: Die Sowjetunion zwang andere Staaten nicht mehr mit Gewalt.; Menschen demonstrierten und forderten Reformen.; Die Wirtschaft des Ostblocks war schwach.

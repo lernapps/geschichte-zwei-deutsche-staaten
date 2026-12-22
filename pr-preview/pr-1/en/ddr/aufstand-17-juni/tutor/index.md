@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Two German states and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -122,9 +124,9 @@ Source card for the eyewitness account:
 - Task: The resolution and Falkenthal's account are both sources on 17 June. What sets them apart?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The resolution was written before the uprising, the account was only published in 2004 and rests on memory. – The resolution is a relic of its time, the account was written down only later.
   - ✗ The resolution was written only long afterwards, the account already in June 1953. – That is reversed: the resolution carries the date 15 June 1953.
   - ✗ Both are SED reports meant to justify its action against the uprising. – Both come from building workers, not the SED.
+  - ✓ The resolution was written before the uprising, the account was only published in 2004 and rests on memory. – The resolution is a relic of its time, the account was written down only later.
   - ✗ Both come from western journalists who observed the uprising. – The account comes from a bricklayer who was there himself.
 - Solution: The resolution was written before the uprising, the account was only published in 2004 and rests on memory.
 - Explanation: When and why a source came about decides what you can learn from it.
@@ -157,8 +159,8 @@ Source card for the eyewitness account:
 - Task: Why did the uprising in Berlin end on 17 June itself?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Soviet military intervened and put it down. – The Soviet Union did not want to lose the GDR. The GDR government alone could not have ended the uprising.
   - ✗ The government met all important demands of the strikers. – It only withdrew the higher norms.
+  - ✓ Soviet military intervened and put it down. – The Soviet Union did not want to lose the GDR. The GDR government alone could not have ended the uprising.
   - ✗ The strikers withdrew voluntarily after negotiations. – Tanks and a state of emergency, that is emergency rules with bans, forced the end.
   - ✗ Troops of the western powers intervened on the government's side. – The western powers did not intervene militarily.
 - Solution: Soviet military intervened and put it down.

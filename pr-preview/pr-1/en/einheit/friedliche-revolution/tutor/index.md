@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Two German states and
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -146,11 +148,11 @@ After the Wall opened, many demonstrators also called for unity. The banner from
 - Task: What led to the fall of the Wall in 1989? Choose all correct ones.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ The Soviet Union forced the SED to resign. – It did not intervene and did not force anyone to resign.
   - ✓ Many left the GDR via Hungary and embassies. – That showed how dissatisfied many were.
   - ✓ People demonstrated without violence, first in Leipzig. – The security forces did not intervene on 9 October.
-  - ✗ The Soviet Union forced the SED to resign. – It did not intervene and did not force anyone to resign.
-  - ✓ An unclearly presented travel rule on 9 November. – It triggered the rush on the border crossings.
   - ✗ Honecker allowed people to leave freely on 9 October. – He did not allow that. A short time later he resigned.
+  - ✓ An unclearly presented travel rule on 9 November. – It triggered the rush on the border crossings.
 - Solution: Many left the GDR via Hungary and embassies.; People demonstrated without violence, first in Leipzig.; An unclearly presented travel rule on 9 November.
 - Explanation: Flight and protest put the SED under pressure. A slip then sped up the opening.
 - Link: [../?via=tutor#ursachen](../?via=tutor#ursachen)
@@ -168,8 +170,8 @@ After the Wall opened, many demonstrators also called for unity. The banner from
 - Task: The appeal of the Six speaks of "continuing socialism". What does that show about the situation on 9 October 1989?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The signatories wanted talks about reforms, not yet an end of the GDR. – They wanted to continue socialism. The demand for unity came only later.
   - ✗ The signatories demanded immediate unity with the Federal Republic. – The word unity does not appear in the appeal.
+  - ✓ The signatories wanted talks about reforms, not yet an end of the GDR. – They wanted to continue socialism. The demand for unity came only later.
   - ✗ The signatories spoke for the SED leadership and backed its course. – They asked for dialogue with the government, not for approval.
   - ✗ The signatories called for violence against the police. – They explicitly asked for calm.
 - Solution: The signatories wanted talks about reforms, not yet an end of the GDR.

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Zwei deutsche 
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -117,9 +119,9 @@ Wie sahen Jugend, Arbeit und Einkaufen in West und Ost aus?:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Fast alle Erwachsenen, auch die meisten Frauen, hatten Arbeit. – Die sichere Arbeit vermissten viele später.
   - ✗ Ein Auto bekam man im Laden meist nach einer Wartezeit von wenigen Monaten. – Auf einen Trabant wartete man viele Jahre, nicht Monate.
+  - ✗ Die Schule hielt die Meinung der Partei aus dem Unterricht heraus. – Staatsbürgerkunde lehrte die Sicht der SED.
   - ✓ Miete und Grundnahrungsmittel waren billig. – Der Staat legte diese Preise fest.
   - ✓ Wer die Jugendweihe verweigerte, konnte Nachteile erleben. – Das zeigt, wie stark der Staat in den Alltag eingriff.
-  - ✗ Die Schule hielt die Meinung der Partei aus dem Unterricht heraus. – Staatsbürgerkunde lehrte die Sicht der SED.
 - Lösung: Fast alle Erwachsenen, auch die meisten Frauen, hatten Arbeit.; Miete und Grundnahrungsmittel waren billig.; Wer die Jugendweihe verweigerte, konnte Nachteile erleben.
 - Erklärung: Der Staat gab Sicherheit und verlangte zugleich, dass man mitmachte.
 - Link: [../?via=tutor#sicherheit-und-mangel](../?via=tutor#sicherheit-und-mangel)
@@ -137,9 +139,9 @@ Wie sahen Jugend, Arbeit und Einkaufen in West und Ost aus?:
 - Aufgabe: Das Werksfoto zeigt Menschen vor einem DDR-Fernseher. Was kannst du aus dem Foto allein über den Alltag in der DDR schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dass das Werk Fernseher baute und gestellte Fotos dazu machte – Das Werk ließ das Foto für sich machen, und die Szene wurde wohl dafür aufgebaut.
   - ✗ Dass jede Familie in der DDR 1954 einen Fernseher besaß – Ein Foto aus einem Werk sagt nicht, wie viele Familien im ganzen Land einen Fernseher hatten.
   - ✗ Dass die Menschen in der DDR ihren Alltag frei gestalten konnten – Das Foto sagt dazu nichts.
+  - ✓ Dass das Werk Fernseher baute und gestellte Fotos dazu machte – Das Werk ließ das Foto für sich machen, und die Szene wurde wohl dafür aufgebaut.
   - ✗ Dass das Fernsehen in der DDR nur aus dem Westen kam – Das Gerät wurde in der DDR gebaut.
 - Lösung: Dass das Werk Fernseher baute und gestellte Fotos dazu machte
 - Erklärung: Ein Foto zeigt nur einen Ausschnitt, nicht den ganzen Alltag.
