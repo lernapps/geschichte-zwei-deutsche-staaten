@@ -45,15 +45,19 @@ Compare the social market economy in the west with the planned economy in the ea
 
 **Key question: Who decided in east and west what was made and sold?**
 
-Katrin and Anke are **invented** cousins. Both turn nine in 1959. In Cologne, Katrin picks a doll in the department store: there are many models. In Leipzig, Anke also gets a doll, but her mother had to ask in several shops. By the end of this chapter you can explain why.
+Katrin and Anke are **invented** cousins. Both were born in 1950 and turn nine in 1959. In Cologne, Katrin picks a doll in the department store. There are many models there. In Leipzig, Anke also gets a doll. But her mother had to ask in several shops. By the end of this page you can explain why.
 
 ### Two sources side by side
+
+What did the GDR promise its people, and how did people in the west justify the market economy? Two sources answer this: a poster from the east and a speech from the west. With the poster, the ruling party of the GDR wanted to win people over to its plan. With the speech, a politician from the west defended his economic policy.
 
 Picture: Red and beige poster map of the GDR with many red symbols for building projects, bar charts on the left and a red title at the top. Caption: SED poster map of the Seven-Year Plan, 1959: building projects to be finished by 1965. The SED was the ruling party of the GDR.
 
 > "With the turn in economic policy from a controlled economy to a market economy we did more than take measures of market economy in the narrow sense." (own translation)
 >
 > – Ludwig Erhard (in 1948 economics director of the Bizone), Speech 1948, printed in "Prosperity for All" (1957)
+
+Who made the two sources, and why? The two source cards show this. They also ask: is the source a **relic** or a **tradition**? A relic has survived unintentionally, such as an everyday object. A tradition was made deliberately for others, such as a poster or a book. Remember: the poster shows what the SED promised, not what was in the shops.
 
 Source card: SED poster map (eastern view):
 - Question | Answer
@@ -62,32 +66,40 @@ Source card: SED poster map (eastern view):
 - When? | 1959
 - For whom? | For the people of the GDR
 - Why? | It was meant to advertise the plan and raise pride
-- Relic (from the time) or tradition (told later)? | Tradition: advertising made deliberately for the public
+- Relic or tradition? | Tradition: advertising made deliberately for the public
 
 Source card: Erhard speech (western view):
 - Question | Answer
 - What? | Extract from a speech, printed later
-- Who? | Ludwig Erhard, in 1948 economics director of the Bizone, later economics minister
+- Who? | Ludwig Erhard, in 1948 economics director of the Bizone (the American and British occupation zones), later economics minister
 - When? | speech 1948, book 1957
 - For whom? | For listeners at a party conference, later for readers of his book
-- Why? | He defended the turn to a market economy and judged the earlier control disapprovingly
-- Relic (from the time) or tradition (told later)? | Tradition: a deliberate speech, printed looking back in 1957
+- Why? | He wanted to defend the turn to a market economy and criticised the earlier control by the state
+- Relic or tradition? | Tradition: looking back in 1957, Erhard chose the speech for his book
 
 ### Who decides about the economy?
 
-**Social market economy** (Federal Republic): companies belong to private owners. They decide themselves what to make. **Prices** come about on the market from supply and demand. The state sets rules and provides social balance, for example pensions. As early as June 1948 the **currency reform** in the western zones had brought new money: afterwards goods came back into the shops.
+After the war many goods were missing. So both German states had to decide: who determines what is made? They gave different answers.
 
-**Planned economy** (GDR): a state planning commission set out in plans what was made in what quantity. The big firms were "people-owned" (**VEB**, "Volkseigener Betrieb"), that is, state property. The **Seven-Year Plan** (1959 to 1965) was such a plan. The state also fixed many prices. That kept rents and bread cheap. But the plan often did not match what people wanted. So goods that were not in the plan were missing.
+**Social market economy** (Federal Republic): most companies belong to private owners. They decide themselves what to make. **Prices** come about on the market: they depend on how much is offered and how much is bought. The state sets rules for this. It also helps people who need support, for example with pensions. That is why this market economy is called "social".
 
-**Note:** the poster map shows what the SED promised, not what was in the shops. On a source card "relic" means: something passed on unintentionally, such as an everyday object. "Tradition" is something made deliberately for others, like a poster or a speech. Erhard speaks of the **controlled economy**: his name for the post-war period in which the state allocated goods and fixed prices. The word is his own, disapproving judgement.
+It began with the **currency reform**: in June 1948 the western zones got new money, the **D-Mark**. After that goods came back into the shops. Erhard and others wanted the market because they believed: if firms can decide for themselves and earn money, they will make more.
 
-**Account:** this text is itself an account made today, not a source.
+Erhard calls the time before that the **controlled economy**. In those years the state allocated goods and fixed prices. With this word Erhard shows that he thought it was bad.
 
-- **Social market economy**: An economy with private firms and prices from supply and demand, in which the state provides rules and social balance.
+**Planned economy** (GDR): a state planning commission laid down in plans what was made in what quantity. The big firms belonged to the state. They were called "people-owned", in short **VEB** ("Volkseigener Betrieb"). The **Seven-Year Plan** (1959 to 1965) was such a plan.
+
+The SED wanted the planned economy because it thought private ownership of big firms was unfair. The state was to provide for everyone. So it also fixed many prices. That kept rents and bread cheap. Still, goods were often missing, because the plan did not always match what people wanted. What was not in the plan could often not be bought.
+
+**Note:** in the west, mainly firms and the market decided what was made. In the east, the state plan decided.
+
+- **Social market economy**: An economy with private firms and prices from supply and demand. The state sets rules and supports people who need help.
 
 - **Planned economy**: An economy in which the state decides in plans what is made, and fixes many prices.
 
 - **SED**: The Socialist Unity Party of Germany, the ruling party of the GDR.
+
+How did the goods and services that people could buy come about? The table compares who decided, who owned the firms and who fixed the prices.
 
 Comparison table east – west: economy:
 - Feature | West | East
@@ -111,10 +123,10 @@ Comparison table east – west: economy:
 
 ### Exercise plakat-einordnen
 
-- Task: The SED poster map shows many building projects of the Seven-Year Plan. What do you know for certain from it?
+- Task: The SED poster map shows many building projects of the Seven-Year Plan. What can you prove for certain with the map and its card?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ That in 1959 the party presented these buildings as goals – Yes: that is what the map and its card show.
+  - ✓ That in 1959 the party presented these buildings as goals – The map and its card show exactly that: the party's goals.
   - ✗ That all the buildings shown were finished by 1965 – The map appeared in 1959 and shows plans, not finished work.
   - ✗ That the map proves how well the GDR economy worked in 1959 – A map issued by the party does not prove that the plan succeeded.
   - ✗ That the people of the GDR agreed with the plan in 1959 – The map says nothing about people's opinions.
@@ -131,7 +143,7 @@ Comparison table east – west: economy:
   - ✗ The state fixed only the prices, the firms set the quantities. – The quantities too were in the state plan.
   - ✓ Goods that were not in the plan were often missing in the shops. – The plan did not always match what people were looking for.
   - ✗ Every big firm decided for itself what it wanted to make. – The big firms were people-owned and followed the plan.
-  - ✗ The currency reform of 1948 introduced the planned economy in the west. – The currency reform brought new money in the west and opened the way to the market economy.
+  - ✗ The currency reform of 1948 introduced the planned economy in the west. – The currency reform brought the D-Mark in the west and opened the way to the market economy.
 - Solution: The state fixed many prices, including bread and rents.; Goods that were not in the plan were often missing in the shops.
 - Explanation: In the GDR the state decided beforehand on quantities and many prices.
 - Link: [../?via=tutor#planwirtschaft-folgen](../?via=tutor#planwirtschaft-folgen)
@@ -141,12 +153,12 @@ Comparison table east – west: economy:
 - Task: A GDR firm makes more televisions than the plan provides for. But customers are looking for fridges. What is most likely to follow?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Televisions stay unsold, and fridges stay in short supply. – The plan does not react to demand by itself.
+  - ✓ Televisions stay unsold, and fridges stay in short supply. – The plan does not change by itself when customers are looking for something else.
   - ✗ The state changes the plan at once, and the shops fill with fridges. – Plans were changed only slowly and from above.
   - ✗ The firm may offer the televisions cheaper until they are sold. – The state fixed many prices.
   - ✗ Fridges are imported from the west and distributed cheaply. – The GDR lacked the money for that.
 - Solution: Televisions stay unsold, and fridges stay in short supply.
-- Explanation: A rigid plan cannot match supply and demand well.
+- Explanation: A plan is fixed long in advance. So what is on offer often does not match what people want to buy.
 - Link: [../?via=tutor#weg-des-plans](../?via=tutor#weg-des-plans)
 
 ### Exercise wirtschaft-ost-west
@@ -161,7 +173,7 @@ Comparison table east – west: economy:
 
 - Task: Match each term to the fitting example.
 - Answer format: match each item on the left with one on the right
-- Solution: VEB – A bakery in Leipzig that belongs to the state; Currency reform 1948 – New marks in the western zones, then the shelves fill up; Social market economy – A trader cuts the price because hardly anyone buys; Seven-Year Plan – The government sets how many homes are to be built
+- Solution: VEB – A bakery in Leipzig that belongs to the state; Currency reform 1948 – The D-Mark comes to the western zones, then the shelves fill up; Social market economy – A trader cuts the price because hardly anyone buys; Seven-Year Plan – The government sets how many homes are to be built
 - Explanation: Each example shows the term in daily life: ownership, money, price or plan.
 - Link: [../?via=tutor#begriffe-zuordnen](../?via=tutor#begriffe-zuordnen)
 
@@ -170,10 +182,10 @@ Comparison table east – west: economy:
 - Task: In 1959 Katrin's mother chooses between many dolls, Anke's mother asks in several shops. Which difference between the economic systems explains this best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In the east the state fixed quantities beforehand, in the west traders adjusted their supply to customers. – That hits the core: plan against market.
-  - ✗ In the east there were no factories, in the west dolls were shipped from the USA. – The east had factories and toys too.
-  - ✗ In the west the state fixed the prices, in the east the customers set the prices. – That is reversed: in the east the state fixed many prices.
-  - ✗ In the east toys were banned, in the west they were allowed. – Toys were not banned. They were only made by plan.
-- Solution: In the east the state fixed quantities beforehand, in the west traders adjusted their supply to customers.
+  - ✓ In the east the state fixed the quantities in advance, in the west traders followed their customers. – Right: in the east the plan determined what was on offer, in the west the market did.
+  - ✗ In the east there was no material for toys, in the west it was supplied cheaply by the USA. – The east had factories and toys too.
+  - ✗ In the west the state fixed all prices, in the east traders set them according to their customers. – That is reversed: in the east the state fixed many prices.
+  - ✗ In the east toys could only be sold to the children of party members. – There was no such rule. But toys were made according to the plan.
+- Solution: In the east the state fixed the quantities in advance, in the west traders followed their customers.
 - Explanation: The scene of the two cousins is invented and shows the difference only as an example. The sources and the text provide the evidence.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)

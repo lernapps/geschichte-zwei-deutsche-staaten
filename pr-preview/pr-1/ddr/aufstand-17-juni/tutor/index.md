@@ -39,13 +39,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Der Aufstand vom 17. Juni 1953“
 
-Beschreiben, was beim Aufstand am 17. Juni 1953 in der DDR geschah, mit zwei Quellen und zwei Sichten.
+Beschreiben, warum es am 17. Juni 1953 in der DDR zum Aufstand kam und wie er endete, mit zwei Quellen und zwei Sichten.
 
 ### Onkel Karl auf der Baustelle
 
 **Leitfrage: Warum erhoben sich 1953 Menschen in der DDR, und warum endete der Aufstand?**
 
-Ankes Onkel Karl (erfunden) ist Maurer in Ost-Berlin. Im Juni 1953 soll er für denselben Lohn mehr arbeiten. Am Abend sagt er zu seiner Frau: „Das machen wir nicht mit.“ Anke ist drei Jahre alt. Später erzählen ihr die Eltern davon. Zwei Quellen zeigen dir, was damals geschah.
+Ankes Onkel Karl (erfunden) ist Maurer in Ost-Berlin. Im Juni 1953 soll er für denselben Lohn mehr arbeiten. Am Abend sagt er zu seiner Frau: „Das machen wir nicht mit.“ Anke ist damals erst drei Jahre alt. Später erzählen ihr die Eltern davon.
+
+Was damals geschah, zeigen dir zwei Quellen von Bauarbeitern.
 
 ### Zwei Quellen von Bauarbeitern
 
@@ -55,12 +57,14 @@ Ankes Onkel Karl (erfunden) ist Maurer in Ost-Berlin. Im Juni 1953 soll er für 
 
 Quellenkärtchen zur Resolution:
 - Frage | Antwort
-- Was? | Ein Brief der Belegschaft an den Ministerpräsidenten
+- Was? | Eine Resolution: ein gemeinsamer Brief an den Ministerpräsidenten
 - Wer? | Bauarbeiter einer Großbaustelle in Ost-Berlin
 - Wann? | 15. Juni 1953, zwei Tage vor dem Aufstand
 - Für wen? | Für die Regierung der DDR
 - Warum? | Sie wollten die Erhöhung der Arbeitsnormen verhindern
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit, unabsichtlich überliefert
+- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest: Der Brief sollte damals etwas erreichen, nicht die Nachwelt belehren
+
+Im nächsten Bericht rufen die Menschen zwei Namen: Wilhelm Pieck war Präsident der DDR, Otto Grotewohl Ministerpräsident, also Chef der Regierung.
 
 > Dort waren wir gegen Mittag angekommen. Inzwischen waren es zehntausende von Menschen. Die aufgebrachte Menge schrie Parolen wie: "Von Pieck und Grotewohl haben wir die Schnauze voll" und auch "Es hat keinen Zweck, die Regierung muss weg" und viele andere.
 >
@@ -72,22 +76,26 @@ Quellenkärtchen zum Zeitzeugenbericht:
 - Wer? | Berthold Falkenthal, damals Maurer, dabei gewesen
 - Wann? | Über den 16. Juni 1953, veröffentlicht 2004
 - Für wen? | Für Leserinnen und Leser eines Sammelbandes
-- Warum? | Erinnerung an einen Tag festhalten
+- Warum? | Er wollte festhalten, was er erlebt hat
 - Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Tradition: später aufgeschrieben, aus der Erinnerung
 
-### Von der Norm zum Aufstand
+### Von den Arbeitsnormen zum Aufstand
 
-Die DDR-Regierung verlangte 1953 von den Arbeitern, die **Arbeitsnormen** um zehn Prozent zu erhöhen. Eine Norm sagt, wie viel Arbeit für einen Lohn zu leisten ist. Am 16. Juni zogen Bauarbeiter durch Ost-Berlin zum Regierungsgebäude. Am 17. Juni wurde daraus ein **Aufstand** in vielen Orten der DDR. Die Forderungen gingen weiter: Die Menschen riefen nach Rücktritt der Regierung und freien Wahlen.
+**Der Anlass:** 1953 fehlte es in der DDR an Geld und an vielen Waren. Die SED wollte deshalb, dass die Arbeiter mehr herstellen, ohne mehr zu verdienen. Die Regierung erhöhte die **Arbeitsnormen** um zehn Prozent. Eine Norm legt fest, wie viel man für seinen Lohn arbeiten muss. Wer die höhere Norm nicht schaffte, bekam also weniger Geld.
 
-Sowjetische Truppen und Panzer beendeten den Aufstand in Berlin noch am 17. Juni. In anderen Orten dauerten Proteste noch einige Tage. Die Forschung (zum Beispiel das Projekt 17juni53.de) nennt mindestens 55 belegte Todesopfer, weitere Fälle sind ungeklärt. Viele wurden verhaftet.
+**Der Aufstand:** Viele Arbeiter waren ohnehin unzufrieden, und nun reichte es ihnen. Am 16. Juni zogen Bauarbeiter durch Ost-Berlin zum Regierungsgebäude. Die Regierung nahm die höheren Normen zurück, doch das genügte vielen nicht mehr. Am 17. Juni wurde aus dem Protest ein **Aufstand** in vielen Orten der DDR. Jetzt verlangten die Menschen mehr: Die Regierung sollte zurücktreten, und es sollte freie Wahlen geben.
 
-**Ostsicht:** Die SED deutete den Aufstand als einen vom Westen gesteuerten faschistischen Putschversuch.
+**Das Ende:** Die SED konnte den Aufstand nicht allein stoppen. Die Sowjetunion wollte die DDR und die Herrschaft der SED nicht verlieren. Deshalb schickte sie Truppen und Panzer. In Berlin endete der Aufstand noch am 17. Juni, in anderen Orten dauerten die Proteste noch einige Tage. Viele Menschen wurden verhaftet. Die Forschung (zum Beispiel das Projekt 17juni53.de) kann mindestens 55 Todesopfer belegen. Weitere Fälle sind ungeklärt.
 
-**Westsicht:** In der Bundesrepublik wurde der 17. Juni bis 1990 ein Feiertag, der „Tag der deutschen Einheit“. Heute sieht die Forschung einen Aufstand von Arbeitern, der aus Protest gegen Normen zu einer Forderung nach Freiheit wurde.
+**Ostsicht:** Die SED wollte nicht zugeben, dass Arbeiter gegen die Arbeiterpartei aufstanden. Sie behauptete, der Westen habe einen faschistischen Putschversuch gesteuert, also einen Versuch von Faschisten, die Regierung mit Gewalt zu stürzen.
 
-**Merke:** Die Resolution stammt von vor dem Aufstand, der Bericht erst von später.
+**Westsicht:** In der Bundesrepublik war der 17. Juni bis 1990 ein Feiertag, der „Tag der deutschen Einheit“. Er sollte zeigen, dass man die Menschen in der DDR nicht vergaß. Seit 1990 ist stattdessen der 3. Oktober Feiertag, der „Tag der Deutschen Einheit“.
 
-- **Arbeitsnorm**: Die Menge an Arbeit, die ein Arbeiter für seinen Lohn leisten muss.
+**Forschung heute:** Es war ein Aufstand, der mit dem Protest von Arbeitern gegen höhere Normen begann und zur Forderung nach Freiheit wurde.
+
+**Merke:** Am Anfang stand der Streit um die Arbeitsnormen. Daraus wurde ein Aufstand für Freiheit, den sowjetische Panzer beendeten.
+
+- **Arbeitsnorm**: Die festgelegte Menge Arbeit, die man für seinen Lohn schaffen muss.
 
 ### Übung
 
@@ -114,12 +122,12 @@ Sowjetische Truppen und Panzer beendeten den Aufstand in Berlin noch am 17. Juni
 - Aufgabe: Die Resolution und der Bericht von Falkenthal sind beides Quellen zum 17. Juni. Was unterscheidet sie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Resolution entstand vor dem Aufstand, der Bericht erschien 2004 und beruht auf Erinnerung. – Das Kärtchen nennt: Überrest der Zeit gegen später aufgeschrieben.
-  - ✗ Die Resolution ist ein später verfasster Text, der Bericht trägt das Datum Juni 1953. – Das ist vertauscht: Die Resolution trägt das Datum 15. Juni 1953.
+  - ✓ Die Resolution entstand vor dem Aufstand, der Bericht erschien 2004 und beruht auf Erinnerung. – Die Resolution ist ein Überrest aus der Zeit, der Bericht wurde erst später aufgeschrieben.
+  - ✗ Die Resolution wurde erst lange danach geschrieben, der Bericht schon im Juni 1953. – Das ist vertauscht: Die Resolution trägt das Datum 15. Juni 1953.
   - ✗ Beide sind Berichte der SED, die ihr Vorgehen gegen den Aufstand rechtfertigen sollten. – Beide stammen von Bauarbeitern, nicht von der SED.
   - ✗ Beide stammen von westlichen Journalisten, die den Aufstand beobachteten und beschrieben. – Der Bericht stammt von einem Maurer, der selbst dabei war.
 - Lösung: Die Resolution entstand vor dem Aufstand, der Bericht erschien 2004 und beruht auf Erinnerung.
-- Erklärung: Wann und wie eine Quelle entstand, entscheidet, wofür du sie nutzen kannst.
+- Erklärung: Wann und wozu eine Quelle entstand, bestimmt, was du aus ihr erfahren kannst.
 - Link: [../?via=tutor#quellen-vergleich](../?via=tutor#quellen-vergleich)
 
 ### Aufgabe forderungen
@@ -128,20 +136,20 @@ Sowjetische Truppen und Panzer beendeten den Aufstand in Berlin noch am 17. Juni
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die zehnprozentige Erhöhung der Arbeitsnormen soll zurückgenommen werden. – So steht es in der Resolution.
-  - ✓ Die Regierung soll zurücktreten. – Das zeigen die Parolen im Bericht.
+  - ✓ Die Regierung soll zurücktreten. – Das zeigen die Sprechchöre im Bericht.
   - ✗ Die Grenze zur Bundesrepublik soll geschlossen werden. – Die Menschen wollten mehr Freiheit, nicht weniger.
-  - ✓ Es soll freie Wahlen geben. – Das belegen weitere Quellen wie die Streikkomitees. Die beiden Quellen hier zeigen es nicht.
-  - ✗ Die Betriebe sollen in Privatbesitz zurückgegeben werden. – Davon ist in den Quellen keine Rede.
+  - ✓ Es soll freie Wahlen geben. – Das belegen andere Quellen, zum Beispiel von Streikkomitees. Die beiden Quellen auf dieser Seite zeigen es nicht.
+  - ✗ Die Betriebe sollen in Privatbesitz zurückgegeben werden. – Davon ist auf dieser Seite nirgends die Rede.
 - Lösung: Die zehnprozentige Erhöhung der Arbeitsnormen soll zurückgenommen werden.; Die Regierung soll zurücktreten.; Es soll freie Wahlen geben.
-- Erklärung: Aus dem Streit um Normen wurde eine politische Forderung.
+- Erklärung: Aus dem Streit um die Arbeitsnormen wurden politische Forderungen.
 - Link: [../?via=tutor#forderungen](../?via=tutor#forderungen)
 
 ### Aufgabe sichten-17-juni
 
-- Aufgabe: Ordne jede Deutung dem zu, der sie vertrat.
+- Aufgabe: Wer sah oder behandelte den 17. Juni so? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ein faschistischer Putschversuch, gelenkt vom Westen – Die Deutung der SED; Ein Feiertag zur Erinnerung an die Einheit – Der Umgang der Bundesrepublik; Ein Arbeiteraufstand, der zur Freiheitsforderung wurde – Der heutige Stand der Forschung
-- Erklärung: Ost- und Westsicht stehen nebeneinander, und die Forschung prüft beide.
+- Lösung: Ein faschistischer Putschversuch, gesteuert vom Westen – Die SED; Ein Feiertag, der an die deutsche Einheit erinnert – Die Bundesrepublik bis 1990; Ein Protest von Arbeitern, der zum Ruf nach Freiheit wurde – Die Forschung heute
+- Erklärung: Ost und West deuteten den 17. Juni verschieden. Die Forschung prüft solche Deutungen an den Quellen.
 - Link: [../?via=tutor#sichten-17-juni](../?via=tutor#sichten-17-juni)
 
 ### Aufgabe ende
@@ -149,10 +157,10 @@ Sowjetische Truppen und Panzer beendeten den Aufstand in Berlin noch am 17. Juni
 - Aufgabe: Warum endete der Aufstand in Berlin schon am 17. Juni?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sowjetisches Militär griff ein und schlug ihn nieder. – Die DDR-Regierung allein hätte ihn nicht beenden können.
-  - ✗ Die Regierung erfüllte alle wichtigen Forderungen der Streikenden. – Sie nahm nur die Normenerhöhung zurück.
-  - ✗ Die Streikenden zogen sich nach Verhandlungen freiwillig zurück. – Panzer und Ausnahmezustand erzwangen das Ende.
+  - ✓ Sowjetisches Militär griff ein und schlug ihn nieder. – Die Sowjetunion wollte die DDR nicht verlieren. Allein hätte die DDR-Regierung den Aufstand nicht beenden können.
+  - ✗ Die Regierung erfüllte alle wichtigen Forderungen der Streikenden. – Sie nahm nur die höheren Normen zurück.
+  - ✗ Die Streikenden zogen sich nach Verhandlungen freiwillig zurück. – Panzer und ein Ausnahmezustand, also Notregeln mit Verboten, erzwangen das Ende.
   - ✗ Die Truppen der Westmächte griffen auf Seiten der Regierung ein. – Die Westmächte griffen nicht militärisch ein.
 - Lösung: Sowjetisches Militär griff ein und schlug ihn nieder.
-- Erklärung: Die Macht der SED hing von der sowjetischen Armee ab. Das prägte die DDR bis 1989.
+- Erklärung: Die SED konnte ihre Macht nur mit der sowjetischen Armee halten. Das prägte die DDR bis 1989.
 - Link: [../?via=tutor#ende](../?via=tutor#ende)

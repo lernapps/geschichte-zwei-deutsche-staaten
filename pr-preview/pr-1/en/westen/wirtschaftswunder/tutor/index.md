@@ -39,15 +39,17 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Economic miracle”
 
-Explain why the Federal Republic rose economically in the 1950s and what role expellees and guest workers played.
+Explain why the Federal Republic's economy grew so strongly in the 1950s and what expellees and guest workers contributed.
 
 ### Katrin's television
 
 **Key question: Why did things get better so quickly for the Federal Republic's economy in the 1950s?**
 
-Katrin (invented) is eight. In 1958 her father brings home a television that the family pays for in instalments. How could the family afford that?
+Katrin (invented) is eight. In 1958 her father brings home a television. The family pays for it in instalments, that is, a bit every month. A few years after the war, many people had still lacked the bare necessities. How could the family now afford a television?
 
 ### A picture made for schools
+
+During the upswing factories made more and more goods. What did work in a modern factory look like? This wall chart was meant to show that to school children. The source card below says who made it and for what.
 
 Picture: Men in work clothes assemble VW Beetles lined up next to each other on an assembly line in a long factory hall. Caption: School wall chart "Assembly line", 1952: workers assemble VW Beetles on the line in Wolfsburg.
 
@@ -62,21 +64,28 @@ Source card for the school wall chart:
 
 ### Several reasons for the rise
 
-The rise of the 1950s is called the **economic miracle**. Industry grew strongly every year, and soon almost everyone had work. It was no miracle. Several things came together:
+In the 1950s industry in the Federal Republic grew strongly every year. Soon almost everyone had work. That is why this time is called the **economic miracle**. But it was no miracle, because several reasons came together:
 
-- **New money and the market:** since the currency reform of 1948 it paid off again to make goods.
-- **Help from outside:** the USA gave loans and goods through the Marshall Plan, which began in April 1948.
-- **Workers:** millions of **expellees** and refugees from the east who lived in the west after 1945 were looking for work. From 1955 the Federal Republic also recruited **"guest workers"**, first in Italy, later in Spain, Greece and Turkey. Their numbers grew above all in the 1960s. "Guest" meant: people thought they would go home again. Many stayed.
-- **Catching up:** after the war almost everything was missing, from homes to furniture.
-- **Refugees from the GDR:** until 1961 an estimated 2.7 million people came from the GDR to the west.
+- **New money and the market:** the currency reform of 1948 brought the D-Mark. Now it paid off again to make and sell goods.
+- **Help from outside:** the USA gave loans and goods through the Marshall Plan. It began in April 1948. The USA wanted western Europe to become strong again. It was not to turn communist like the Soviet Union, where only one party ruled and the firms belonged to the state.
+- **Catching up:** after the war almost everything was missing, from homes to furniture. So people bought a lot as soon as they could.
+- **Workers:** the firms needed many people to make all these goods.
 
-**Note:** not everyone gained equally. Guest workers were often given the hardest jobs.
+The first to look for work were millions of **expellees** and refugees from the east who lived in the west after 1945. Many had lost their homes and belongings and wanted to start again.
 
-- **Economic miracle**: The fast economic rise of the Federal Republic in the 1950s.
+Refugees also came from the GDR, an estimated 2.7 million people until 1961. Many of them wanted a freer and better life.
+
+Still there were not enough workers. So from 1955 the Federal Republic recruited **"guest workers"**, first in Italy, later in Spain, Greece and Turkey. Their numbers grew above all in the 1960s. They came because they earned little at home or found no work there. They were often given the hardest jobs. "Guest" meant: people thought they would go home again. Many stayed.
+
+**Note:** the rise had several reasons: the D-Mark, help from the USA, great demand and many workers. It was not equally easy for everyone: guest workers were often given the hardest jobs.
+
+- **Economic miracle**: The fast growth of the economy in the Federal Republic in the 1950s.
 
 - **Expellees**: People who had to flee or were driven from their homes in eastern Europe at the end of the Second World War.
 
 - **Guest workers**: The name for workers whom the Federal Republic recruited abroad from 1955. The word comes from that time; today people often say labour migrants.
+
+How did the economy move forward in the two states, and who did the work? In the east a state plan was to steer the rebuilding. The GDR later brought in workers from abroad too, for example from Vietnam. These **contract workers** came for a few years and were then meant to return.
 
 Comparison table east – west: economy (extended):
 - Feature | West | East
@@ -98,20 +107,20 @@ Comparison table east – west: economy (extended):
 - Task: Which developments helped the economic miracle of the Federal Republic? Choose all correct ones.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Loans and goods from the US Marshall Plan – The aid helped rebuilding.
-  - ✓ Expellees and refugees looking for work – They were extra workers for the growing industry.
-  - ✗ The cancellation of war debts by the victorious powers – Some debts had to be repaid later.
+  - ✓ Loans and goods from the US Marshall Plan – The loans and goods made rebuilding faster.
+  - ✓ Expellees and refugees looking for work – The growing industry needed these people as workers.
+  - ✗ The victorious powers paid for all new factories in the west – The USA helped with loans and goods. But it did not pay for all factories.
   - ✗ State-fixed quantities for car production – In the west firms decided. Plans existed in the GDR.
   - ✓ Recruited workers from southern Europe and Turkey – Recruitment began in 1955 with Italy.
 - Solution: Loans and goods from the US Marshall Plan; Expellees and refugees looking for work; Recruited workers from southern Europe and Turkey
-- Explanation: Several causes worked together: the market, help from outside and many workers.
+- Explanation: Several reasons worked together: the market, help from outside and many workers.
 - Link: [../?via=tutor#gruende](../?via=tutor#gruende)
 
 ### Exercise weg-zum-wunder
 
 - Task: Put the events in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The US Marshall Plan begins, 2. New money in the western zones, 3. The Federal Republic is founded, 4. The Federal Republic recruits workers in Italy
+- Solution: 1. The US Marshall Plan begins, 2. The D-Mark comes to the western zones, 3. The Federal Republic is founded, 4. The Federal Republic recruits workers in Italy
 - Explanation: The Marshall Plan began in April 1948, the currency reform followed in June 1948, the Federal Republic arose in 1949, recruitment in Italy began in 1955.
 - Link: [../?via=tutor#weg-zum-wunder](../?via=tutor#weg-zum-wunder)
 
@@ -120,7 +129,7 @@ Comparison table east – west: economy (extended):
 - Task: Match each group to how it contributed to the economic miracle.
 - Answer format: match each item on the left with one on the right
 - Solution: Expellees – Lived in the west after 1945 and looked for work; Guest workers – Were recruited abroad and often worked in industry; US government – Sent loans and goods in the Marshall Plan
-- Explanation: Each group helped in its own way. State plans for firms existed only in the east.
+- Explanation: Each group helped in its own way. Only in the east did the state fix in a plan what firms made.
 - Link: [../?via=tutor#gruppen](../?via=tutor#gruppen)
 
 ### Exercise schulwandbild
@@ -128,10 +137,10 @@ Comparison table east – west: economy (extended):
 - Task: The 1952 school wall chart "Assembly line" shows workers on the line. Which statement about the picture is correct?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It is a picture made for lessons and shows work in a tidy way, not all daily life. – The card says: made for school classes, so deliberately chosen.
-  - ✗ It is a random snapshot that shows without gloss how it was. – It is a printed teaching picture, not a snapshot.
-  - ✗ It is a trade union poster against the assembly line. – There is no sign of that. It was printed for lessons.
-  - ✗ It is a picture from the GDR meant to run down western factories. – It comes from a school picture publisher in Stuttgart, so from the west.
-- Solution: It is a picture made for lessons and shows work in a tidy way, not all daily life.
+  - ✓ It is a picture printed for school classes that shows the work as tidy. – The card says it was made for school classes. So its makers chose what it shows.
+  - ✗ It is a chance snapshot that a worker took in secret. – It is a printed teaching picture, not a snapshot.
+  - ✗ It is an advertising poster of the plant to recruit new staff. – There is no sign of that. It was printed for lessons.
+  - ✗ It is a photo by a witness who later reported on their work. – It comes from a school picture publisher in Stuttgart, so from the west.
+- Solution: It is a picture printed for school classes that shows the work as tidy.
 - Explanation: A source only tells you something if you know who made it and for what.
 - Link: [../?via=tutor#schulwandbild](../?via=tutor#schulwandbild)

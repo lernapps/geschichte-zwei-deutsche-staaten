@@ -39,10 +39,14 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/geschichte/c/kuba-krise/
 
-Wiederholung: Die Kubakrise 1962.
+Wiederholung: die Kubakrise 1962.
 
 ### Wo wir stehen
 
+Wann spielt dieses Kapitel? Das zeigt der Zeitstrahl.
+
 Interaktiv: Zeitstrahl: Dieses Kapitel reicht von 1969 bis zur Einheit 1990. Eingetragen: 1970 Ostverträge; 1972 Grundlagenvertrag; 1989 Mauerfall; 1990 Einheit.
 
-Kannst du das schon? Ich kann beschreiben, wie die Kuba-Krise 1962 die Welt an den Rand eines Atomkriegs brachte und wie sie gelöst wurde. Die USA und die Sowjetunion standen sich mit Atomraketen gegenüber. Beide wollten danach vermeiden, dass sich ein solcher Fast-Krieg wiederholt. Das ist der Hintergrund der Entspannungspolitik, um die es in diesem Kapitel zuerst geht.
+Kannst du das schon? Ich kann beschreiben, wie die Kubakrise 1962 die Welt an den Rand eines Atomkriegs brachte und wie sie gelöst wurde.
+
+Die USA und die Sowjetunion standen sich damals mit Atomraketen gegenüber. Danach wollten beide verhindern, dass es noch einmal beinahe zum Krieg kommt. Deshalb redeten sie wieder mehr miteinander. Diese **Entspannungspolitik** ist das erste Thema in diesem Kapitel.

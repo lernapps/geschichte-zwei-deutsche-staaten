@@ -39,17 +39,21 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Entspannungspolitik und Ostverträge“
 
-Erklären, wie die Entspannungspolitik und die Ostverträge das Verhältnis zwischen Ost und West und zwischen den beiden deutschen Staaten veränderten.
+Erklären, wie die Entspannungspolitik und die Ostverträge das Verhältnis zwischen Ost und West veränderten, auch zwischen den beiden deutschen Staaten.
 
 ### Katrin besucht Anke
 
-**Leitfrage: Wie veränderten die Ostverträge das Verhältnis der beiden deutschen Staaten, und was blieb gleich?**
+**Leitfrage: Wie veränderten die Ostverträge und der Grundlagenvertrag das Verhältnis der beiden deutschen Staaten, und was blieb gleich?**
 
-1973 darf Katrin (erfunden) zum ersten Mal nach Leipzig fahren. Sie braucht ein Visum und muss Westgeld in Ostgeld tauschen. Anke (erfunden) holt sie am Bahnhof ab. Sie haben sich seit 1961 nicht gesehen. Möglich ist die Reise, weil die Regierungen Reisen erleichtert hatten.
+1973 darf Katrin (erfunden) zum ersten Mal nach Leipzig fahren. Dafür braucht sie ein Visum, also eine Erlaubnis zur Einreise. Außerdem muss sie D-Mark, das Geld der Bundesrepublik, in Geld der DDR tauschen. Die DDR verlangt das, weil sie D-Mark braucht. Anke (erfunden) holt sie am Bahnhof ab. Seit dem Mauerbau 1961 haben sich die beiden nicht gesehen. Jetzt ist die Reise möglich, weil die beiden Regierungen miteinander verhandelt und Besuche erleichtert haben.
+
+Wie gespannt war das Verhältnis zwischen Ost und West von 1961 bis 1972? Die Kurve zeigt eine Einschätzung, keine Messung.
 
 Interaktiv: Kurve der Spannung zwischen Ost und West: 1961 Mauerbau (Krise), 1962 Kubakrise (Kriegsgefahr), 1970 Ostverträge (Annäherung), 1972 Grundlagenvertrag (Entspannung). Offen: 1979 NATO-Doppelbeschluss.
 
 ### Ein Vertragstext und ein Foto
+
+Was vereinbarten die beiden deutschen Staaten? Das zeigt der erste Artikel ihres Vertrags. Das Foto zeigt den Mann, dessen Regierung darüber verhandelte: Willy Brandt. Zu beiden Quellen gehört ein Quellenkärtchen.
 
 > Die Bundesrepublik Deutschland und die Deutsche Demokratische Republik entwickeln normale gutnachbarliche Beziehungen zueinander auf der Grundlage der Gleichberechtigung.
 >
@@ -61,10 +65,10 @@ Quellenkärtchen zum Grundlagenvertrag:
 - Wer? | Die Regierungen der Bundesrepublik und der DDR
 - Wann? | 21. Dezember 1972
 - Für wen? | Für beide Regierungen, die Staatenwelt und die Bevölkerung
-- Warum? | Er regelte das Verhältnis der beiden Staaten
+- Warum? | Er sollte das Verhältnis der beiden Staaten regeln
 - Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit, ein amtlicher Text
 
-Bild: Willy Brandt spricht lächelnd in ein Mikrofon, hinter ihm ein Gebäude mit hohen Fenstern und ein Wachsoldat. Bildunterschrift: Bundeskanzler Willy Brandt in Paris, 26. Januar 1971. Seine Regierung verhandelte die Ostverträge. Das Foto zeigt ihn nicht in Warschau, wo er im Dezember 1970 niederkniete.
+Bild: Willy Brandt spricht lächelnd in ein Mikrofon, hinter ihm ein Gebäude mit hohen Fenstern und ein Wachsoldat. Bildunterschrift: Bundeskanzler Willy Brandt in Paris, 26. Januar 1971. Seine Regierung verhandelte die Ostverträge.
 
 Quellenkärtchen zum Brandt-Foto:
 - Frage | Antwort
@@ -77,13 +81,25 @@ Quellenkärtchen zum Brandt-Foto:
 
 ### Wandel durch Annäherung
 
-Nach der Kubakrise wollten die Supermächte USA und Sowjetunion Spannungen mindern. In der Bundesrepublik setzte die Regierung Brandt ab 1969 auf **Entspannungspolitik**: Man sollte mit dem Osten reden, damit sich dort langfristig etwas ändert („Wandel durch Annäherung“, eine Formel von Egon Bahr aus dem Jahr 1963). Die **Ostverträge** gehörten dazu: im August 1970 der Moskauer Vertrag mit der Sowjetunion und im Dezember 1970 der Warschauer Vertrag mit Polen. Die Bundesrepublik verzichtete auf Gewalt und akzeptierte die bestehenden Grenzen in Europa, auch Polens Westgrenze. 1972 folgte der **Grundlagenvertrag** mit der DDR. Beide Staaten behandelten einander als Staaten, aber die Bundesrepublik sah die DDR nicht als Ausland und hielt am Ziel der Einheit fest. 1975 unterschrieben 35 Staaten in Helsinki die Schlussakte der „Konferenz über Sicherheit und Zusammenarbeit in Europa“ (KSZE). Sie betraf Menschenrechte und Grenzen.
+Nach der Kubakrise wollten die USA und die Sowjetunion die Spannungen verringern. Die beiden mächtigsten Staaten der Welt, die **Supermächte**, fürchteten einen Atomkrieg.
 
-**Westsicht:** Die CDU/CSU kritisierte, die Verträge bestätigten die Teilung. **Ostsicht:** Die SED wollte Anerkennung und Handel, aber keine Öffnung. Menschen in der DDR beriefen sich später auf die Menschenrechte von Helsinki.
+In der Bundesrepublik setzte die Regierung von Willy Brandt ab 1969 auf **Entspannungspolitik**. Denn die Mauer trennte viele Familien, und mit Härte hatte sich daran nichts geändert. Die Regierung wollte deshalb mit dem Osten reden. Sie hoffte, dass sich dort mit der Zeit etwas ändert. Egon Bahr, ein Berater Brandts, hatte dafür 1963 die Formel „Wandel durch Annäherung“ geprägt.
 
-**Merke:** Die Kurve zeigt eine Einschätzung der Lage, keine Messung.
+Dazu schloss die Bundesrepublik die **Ostverträge**: im August 1970 mit der Sowjetunion den Moskauer Vertrag und im Dezember 1970 mit Polen den Warschauer Vertrag. Verwechsle ihn nicht mit dem „Warschauer Pakt“: Das war das Militärbündnis der Sowjetunion und ihrer Verbündeten. Bei seinem Besuch in Warschau kniete Brandt nieder, um der Opfer der deutschen Verbrechen zu gedenken. Sie versprach, keine Gewalt anzuwenden, und akzeptierte die bestehenden Grenzen in Europa. Dazu gehörte Polens Westgrenze. Der Sowjetunion und Polen war das wichtig, weil sie sichere Grenzen wollten.
 
-- **Entspannungspolitik**: Die Politik, Spannungen zwischen Ost und West durch Gespräche, Verträge und Handel zu verringern.
+1972 folgte der **Grundlagenvertrag** mit der DDR. Darin behandelten sich beide als Staaten. Trotzdem sah die Bundesrepublik die DDR nicht als Ausland, denn sie wollte weiterhin die Einheit.
+
+1975 unterschrieben 35 Staaten in Helsinki die Schlussakte, also die gemeinsame Abschlusserklärung, der „Konferenz über Sicherheit und Zusammenarbeit in Europa“ (KSZE). Darin ging es um Grenzen und um Menschenrechte.
+
+**Westsicht:** Die Parteien CDU und CSU, damals in der Opposition, also nicht in der Regierung, kritisierten die Verträge. Sie fürchteten, die Verträge machten die Teilung endgültig.
+
+**Ostsicht:** Die SED wollte, dass die DDR als Staat anerkannt wird, und sie wollte Handel mit dem Westen. Die Grenze wollte sie aber nicht öffnen, weil sonst viele Menschen gegangen wären. Später beriefen sich Menschen in der DDR auf die Menschenrechte, die in Helsinki zugesagt worden waren.
+
+**Merke:** Die Verträge brachten mehr Gespräche und Besuche. Die Teilung und die Mauer blieben.
+
+- **Entspannungspolitik**: Eine Politik, die durch Gespräche, Verträge und Handel die Spannungen zwischen Ost und West verringern will.
+
+Was wollten die beiden deutschen Staaten voneinander, und wie standen sie zur Einheit?
 
 Vergleichstabelle Ost – West: Beziehung zueinander:
 - Merkmal | Westen | Osten
@@ -104,32 +120,32 @@ Vergleichstabelle Ost – West: Beziehung zueinander:
 
 ### Aufgabe kurve-hoehe
 
-- Aufgabe: 1979 beschloss die NATO, in Westeuropa neue Mittelstreckenraketen aufzustellen, falls Verhandlungen mit Moskau scheitern. Welche Stufen der Kurve sind für diesen Punkt vertretbar? Wähle alle.
+- Aufgabe: 1979 beschloss die NATO, das Verteidigungsbündnis des Westens: Wenn die Verhandlungen mit Moskau scheitern, stellen wir in Westeuropa neue Raketen mittlerer Reichweite auf. Auf welche Stufen der Kurve könntest du diesen Punkt mit guten Gründen setzen? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Entspannung – Die Aufrüstungsdrohung beendete die Entspannung eher.
-  - ✗ Annäherung – Die Gespräche liefen weiter, aber der Beschluss kühlte das Klima ab.
-  - ✓ Misstrauen – Beide Seiten rüsteten wieder auf, ohne dass ein Krieg drohte.
-  - ✓ Krise – Man kann das als neue Krise deuten: Raketen standen sich bald wieder gegenüber.
-  - ✗ Kriegsgefahr – Anders als 1962 stand kein unmittelbarer Krieg bevor.
+  - ✗ Entspannung – Die Ankündigung neuer Raketen passt nicht zur Entspannung.
+  - ✗ Annäherung – Man redete zwar noch, aber der Beschluss entfernte beide Seiten voneinander.
+  - ✓ Misstrauen – Beide Seiten rüsteten wieder auf, ein Krieg stand aber nicht bevor.
+  - ✓ Krise – Du kannst das als neue Krise deuten, weil sich bald wieder neue Raketen gegenüberstanden.
+  - ✗ Kriegsgefahr – Anders als 1962 stand kein Krieg unmittelbar bevor.
 - Lösung: Misstrauen; Krise
-- Erklärung: Es gibt mehrere vertretbare Urteile, wenn du sie begründen kannst.
+- Erklärung: Hier sind mehrere Urteile richtig, wenn du sie begründen kannst.
 - Link: [../?via=tutor#kurve-hoehe](../?via=tutor#kurve-hoehe)
 
 ### Aufgabe vertraege
 
-- Aufgabe: Ordne jeden Schritt seinem Inhalt zu.
+- Aufgabe: Was wurde wo vereinbart? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Moskauer Vertrag – Gewaltverzicht und Unverletzlichkeit der Grenzen in Europa; Warschauer Vertrag – Anerkennung der Westgrenze Polens; Grundlagenvertrag – Normale Beziehungen zwischen Bundesrepublik und DDR; KSZE-Schlussakte – Erklärung über Grenzen und Menschenrechte in Europa
-- Erklärung: Alle vier Schritte senkten Spannungen, jeder auf einem anderen Gebiet.
+- Lösung: Moskauer Vertrag – Verzicht auf Gewalt und Achtung aller Grenzen in Europa; Warschauer Vertrag – Anerkennung der Westgrenze Polens; Grundlagenvertrag – Normale Beziehungen zwischen Bundesrepublik und DDR; KSZE-Schlussakte – Erklärung über Grenzen und Menschenrechte in Europa
+- Erklärung: Alle vier Vereinbarungen verringerten die Spannungen, weil die Staaten etwas Festes zugesagt hatten.
 - Link: [../?via=tutor#vertraege](../?via=tutor#vertraege)
 
 ### Aufgabe einheit-aufgegeben
 
-- Aufgabe: Der Grundlagenvertrag von 1972 machte die DDR zu einem Staat, den die Bundesrepublik aber nicht als Ausland ansah.
+- Aufgabe: Seit dem Grundlagenvertrag von 1972 behandelte die Bundesrepublik die DDR als Staat, aber nicht als Ausland.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: Beide Staaten tauschten Ständige Vertretungen statt Botschaften aus. Die Bundesrepublik hielt an der Einheit als Ziel fest und erklärte das ausdrücklich.
+- Erklärung: Deshalb schickten sich beide Staaten keine Botschafter, sondern richteten „Ständige Vertretungen“ ein. Botschafter schickt ein Staat nämlich ins Ausland. Die Bundesrepublik erklärte ausdrücklich, dass sie weiterhin die Einheit wollte.
 - Link: [../?via=tutor#einheit-aufgegeben](../?via=tutor#einheit-aufgegeben)
 
 ### Aufgabe vertragsfolge
@@ -137,18 +153,18 @@ Vergleichstabelle Ost – West: Beziehung zueinander:
 - Aufgabe: Bring die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Der Moskauer Vertrag, 2. Der Warschauer Vertrag, 3. Der Grundlagenvertrag, 4. Die KSZE-Schlussakte von Helsinki
-- Erklärung: 1970, Dezember 1970, 1972, 1975.
+- Erklärung: August 1970, Dezember 1970, 1972 und 1975.
 - Link: [../?via=tutor#vertragsfolge](../?via=tutor#vertragsfolge)
 
 ### Aufgabe urteil
 
-- Aufgabe: Die Opposition im Westen sagte 1972, der Grundlagenvertrag bestätige die Teilung. Brandts Regierung sagte, er mache die Teilung erträglicher. Welches Argument stützt die Regierung?
+- Aufgabe: 1972 stritt man im Westen über den Grundlagenvertrag. Die Opposition, also die Parteien, die nicht regierten, sagte: Er bestätigt die Teilung. Brandts Regierung sagte: Er macht die Teilung erträglicher. Was spricht für die Regierung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Besuche von Westdeutschen in der DDR wurden erleichtert. – Mehr Kontakte machten die Teilung für Familien leichter zu ertragen.
+  - ✓ Besuche von Westdeutschen in der DDR wurden erleichtert. – Familien konnten sich öfter sehen. Das machte die Teilung für sie erträglicher.
   - ✗ Die DDR erkannte durch den Vertrag das Grundgesetz als ihre Verfassung an. – Davon steht nichts im Vertrag.
-  - ✗ Die Mauer wurde durch den Vertrag für Besuche vollständig geöffnet. – Die Mauer blieb bis 1989 geschlossen.
+  - ✗ Durch den Vertrag wurde die Mauer für Besuche in beide Richtungen geöffnet. – Die Mauer blieb bis 1989 geschlossen.
   - ✗ Die SED musste danach freie Wahlen zulassen. – Der Vertrag verlangte keine freien Wahlen.
 - Lösung: Besuche von Westdeutschen in der DDR wurden erleichtert.
-- Erklärung: Beide Seiten hatten ein Argument. Du urteilst, indem du sie an Folgen prüfst.
+- Erklärung: Beide Seiten hatten einen Grund für ihre Meinung. Um zu urteilen, prüfst du, was aus dem Vertrag folgte.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)

@@ -39,15 +39,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Wirtschaftswunder“
 
-Erklären, warum die Bundesrepublik in den 1950er-Jahren wirtschaftlich aufstieg und welche Rolle Vertriebene und Gastarbeiter spielten.
+Erklären, warum die Wirtschaft der Bundesrepublik in den 1950er-Jahren so stark wuchs und was Vertriebene und Gastarbeiter dazu beitrugen.
 
 ### Katrins Fernseher
 
 **Leitfrage: Warum ging es der Bundesrepublik in den 1950er-Jahren wirtschaftlich so schnell besser?**
 
-Katrin (erfunden) ist acht. 1958 bringt ihr Vater einen Fernseher nach Hause, den die Familie in Raten bezahlt. Wie konnte sich die Familie das leisten?
+Katrin (erfunden) ist acht. 1958 bringt ihr Vater einen Fernseher nach Hause. Die Familie bezahlt ihn in Raten, also jeden Monat ein Stück. Wenige Jahre nach dem Krieg hatte vielen Menschen noch das Nötigste gefehlt. Wie konnte sich die Familie jetzt einen Fernseher leisten?
 
 ### Ein Bild aus der Schule
+
+Beim Aufschwung stellten Fabriken immer mehr Waren her. Wie sah die Arbeit in einer modernen Fabrik aus? Das sollte dieses Wandbild Schulkindern zeigen. Das Quellenkärtchen darunter sagt, wer es wofür gemacht hat.
 
 Bild: Männer in Arbeitskleidung montieren in einer langen Werkshalle nebeneinander aufgereihte VW Käfer auf einer Montagelinie. Bildunterschrift: Schulwandbild „Fließarbeit“ von 1952: Arbeiter montieren VW Käfer am Band in Wolfsburg.
 
@@ -58,25 +60,32 @@ Quellenkärtchen zum Schulwandbild:
 - Wann? | 1952
 - Für wen? | Für Schulklassen
 - Warum? | Es sollte zeigen, wie moderne Industrie arbeitet
-- Überrest oder Tradition? | Tradition: bewusst für den Unterricht gestaltete Darstellung
+- Überrest oder Tradition? | Tradition: ein Bild, bewusst für den Unterricht gestaltet
 
 ### Mehrere Gründe für den Aufstieg
 
-Man nennt den Aufstieg der 1950er-Jahre das **Wirtschaftswunder**. Die Industrie wuchs jedes Jahr stark, und bald hatten fast alle Arbeit. Ein Wunder war es nicht. Mehrere Dinge kamen zusammen:
+In den 1950er-Jahren wuchs die Industrie in der Bundesrepublik jedes Jahr stark. Bald hatten fast alle Arbeit. Deshalb nennt man diese Zeit das **Wirtschaftswunder**. Ein Wunder war es aber nicht, denn mehrere Gründe kamen zusammen:
 
-- **Neues Geld und Markt:** Seit der Währungsreform 1948 lohnte es sich wieder, Waren herzustellen.
-- **Hilfe von außen:** Die USA gaben mit dem Marshallplan, der im April 1948 begann, Kredite und Waren.
-- **Arbeitskräfte:** Millionen **Vertriebene** und Flüchtlinge aus dem Osten, die nach 1945 im Westen lebten, suchten Arbeit. Ab 1955 warb die Bundesrepublik zusätzlich **„Gastarbeiter“** an, zuerst in Italien, später in Spanien, Griechenland und der Türkei. Ihre Zahl wuchs vor allem in den 1960er-Jahren. „Gast“ hieß: Man dachte, sie gingen wieder. Viele blieben.
-- **Nachholbedarf:** Nach dem Krieg fehlte fast alles, von Wohnungen bis zu Möbeln.
-- **Flüchtlinge aus der DDR:** Bis 1961 kamen nach Schätzungen rund 2,7 Millionen Menschen aus der DDR in den Westen.
+- **Neues Geld und Markt:** Seit der Währungsreform 1948 gab es die D-Mark. Nun lohnte es sich wieder, Waren herzustellen und zu verkaufen.
+- **Hilfe von außen:** Die USA gaben mit dem Marshallplan Kredite und Waren. Er begann im April 1948. Die USA wollten, dass Westeuropa wieder stark wird. Es sollte nicht kommunistisch werden wie die Sowjetunion, wo nur eine Partei herrschte und die Betriebe dem Staat gehörten.
+- **Nachholbedarf:** Nach dem Krieg fehlte fast alles, von Wohnungen bis zu Möbeln. Deshalb kauften die Menschen viel, sobald sie konnten.
+- **Arbeitskräfte:** Für all diese Waren brauchten die Betriebe viele Menschen.
 
-**Merke:** Nicht jeder profitierte gleich. Gastarbeiter bekamen oft die schwersten Arbeiten.
+Arbeit suchten zuerst Millionen **Vertriebene** und Flüchtlinge aus dem Osten, die nach 1945 im Westen lebten. Viele hatten ihr Zuhause und ihren Besitz verloren und wollten neu anfangen.
 
-- **Wirtschaftswunder**: Der schnelle wirtschaftliche Aufstieg der Bundesrepublik in den 1950er-Jahren.
+Auch aus der DDR kamen Flüchtlinge, bis 1961 nach Schätzungen rund 2,7 Millionen Menschen. Viele von ihnen wollten freier und besser leben.
+
+Trotzdem reichten die Arbeitskräfte nicht. Deshalb warb die Bundesrepublik ab 1955 **„Gastarbeiter“** an, zuerst in Italien, später in Spanien, Griechenland und der Türkei. Ihre Zahl wuchs vor allem in den 1960er-Jahren. Sie kamen, weil sie zu Hause wenig verdienten oder keine Arbeit fanden. Oft bekamen sie die schwersten Arbeiten. „Gast“ hieß: Man dachte, sie gingen wieder. Viele blieben.
+
+**Merke:** Der Aufstieg hatte mehrere Gründe: die D-Mark, Hilfe aus den USA, große Nachfrage und viele Arbeitskräfte. Nicht alle hatten es dabei gleich leicht: Gastarbeiter bekamen oft die schwersten Arbeiten.
+
+- **Wirtschaftswunder**: Das schnelle Wachstum der Wirtschaft in der Bundesrepublik in den 1950er-Jahren.
 
 - **Vertriebene**: Menschen, die am Ende des Zweiten Weltkriegs aus ihrer Heimat im Osten Europas fliehen mussten oder vertrieben wurden.
 
 - **Gastarbeiter**: So hießen Arbeitskräfte, die die Bundesrepublik seit 1955 im Ausland anwarb. Der Begriff stammt aus der Zeit; heute sagt man oft Arbeitsmigranten.
+
+Wie ging es in beiden Staaten wirtschaftlich aufwärts, und wer leistete die Arbeit? Im Osten sollte ein staatlicher Plan den Aufbau lenken. Auch die DDR holte später Arbeitskräfte aus dem Ausland, zum Beispiel aus Vietnam. Diese **Vertragsarbeitenden** kamen für einige Jahre und sollten dann zurückkehren.
 
 Vergleichstabelle Ost – West: Wirtschaft (erweitert):
 - Merkmal | Westen | Osten
@@ -98,20 +107,20 @@ Vergleichstabelle Ost – West: Wirtschaft (erweitert):
 - Aufgabe: Welche Entwicklungen halfen dem Wirtschaftswunder der Bundesrepublik? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kredite und Waren aus dem Marshallplan der USA – Die Hilfe half beim Wiederaufbau.
-  - ✓ Vertriebene und Flüchtlinge, die Arbeit suchten – Sie waren zusätzliche Arbeitskräfte für die wachsende Industrie.
-  - ✗ Der Erlass der Kriegsschulden durch die Siegermächte – Die Schulden mussten teils später zurückgezahlt werden.
+  - ✓ Kredite und Waren aus dem Marshallplan der USA – Mit den Krediten und Waren ging der Wiederaufbau schneller.
+  - ✓ Vertriebene und Flüchtlinge, die Arbeit suchten – Die wachsende Industrie brauchte diese Menschen als Arbeitskräfte.
+  - ✗ Die Siegermächte bezahlten alle neuen Fabriken im Westen – Die USA halfen mit Krediten und Waren. Sie bezahlten aber nicht alle Fabriken.
   - ✗ Staatlich festgelegte Mengen für die Autoproduktion – Im Westen entschieden Unternehmen. Pläne gab es in der DDR.
   - ✓ Angeworbene Arbeitskräfte aus Südeuropa und der Türkei – Die Anwerbung begann 1955 mit Italien.
 - Lösung: Kredite und Waren aus dem Marshallplan der USA; Vertriebene und Flüchtlinge, die Arbeit suchten; Angeworbene Arbeitskräfte aus Südeuropa und der Türkei
-- Erklärung: Mehrere Ursachen wirkten zusammen: Markt, Hilfe von außen und viele Arbeitskräfte.
+- Erklärung: Mehrere Gründe wirkten zusammen: der Markt, die Hilfe von außen und viele Arbeitskräfte.
 - Link: [../?via=tutor#gruende](../?via=tutor#gruende)
 
 ### Aufgabe weg-zum-wunder
 
 - Aufgabe: Bring die Ereignisse in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Marshallplan der USA beginnt, 2. Neues Geld in den Westzonen, 3. Die Bundesrepublik wird gegründet, 4. Die Bundesrepublik wirbt Arbeitskräfte in Italien an
+- Lösung: 1. Der Marshallplan der USA beginnt, 2. Die D-Mark kommt in die Westzonen, 3. Die Bundesrepublik wird gegründet, 4. Die Bundesrepublik wirbt Arbeitskräfte in Italien an
 - Erklärung: Der Marshallplan begann im April 1948, die Währungsreform folgte im Juni 1948, die Bundesrepublik entstand 1949, die Anwerbung in Italien begann 1955.
 - Link: [../?via=tutor#weg-zum-wunder](../?via=tutor#weg-zum-wunder)
 
@@ -120,7 +129,7 @@ Vergleichstabelle Ost – West: Wirtschaft (erweitert):
 - Aufgabe: Ordne jeder Gruppe zu, wie sie zum Wirtschaftswunder beitrug.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Vertriebene – Lebten nach 1945 im Westen und suchten Arbeit; Gastarbeiter – Wurden im Ausland angeworben und arbeiteten oft in der Industrie; US-Regierung – Schickte Kredite und Waren im Marshallplan
-- Erklärung: Jede Gruppe half auf ihre Weise. Staatliche Pläne für Betriebe gab es nur im Osten.
+- Erklärung: Jede Gruppe half auf ihre Weise. Dass der Staat in einem Plan festlegte, was Betriebe herstellen, gab es nur im Osten.
 - Link: [../?via=tutor#gruppen](../?via=tutor#gruppen)
 
 ### Aufgabe schulwandbild
@@ -128,10 +137,10 @@ Vergleichstabelle Ost – West: Wirtschaft (erweitert):
 - Aufgabe: Das Schulwandbild „Fließarbeit“ von 1952 zeigt Arbeiter am Band. Welche Aussage über das Bild ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine für Schulklassen gedruckte Darstellung, die Arbeit geordnet zeigt. – Das Kärtchen nennt: für Schulklassen gemacht, also bewusst ausgewählt.
+  - ✓ Ein für Schulklassen gedrucktes Bild, das die Arbeit geordnet zeigt. – Laut Kärtchen ist es für Schulklassen gemacht. Die Macher haben also ausgewählt, was es zeigt.
   - ✗ Ein zufälliger Schnappschuss, den ein Arbeiter heimlich aufnahm. – Es ist ein gedrucktes Lehrbild, kein Schnappschuss.
   - ✗ Ein Werbeplakat des Werks, das neue Mitarbeiter anwerben sollte. – Dafür gibt es keinen Hinweis. Es wurde für den Unterricht gedruckt.
   - ✗ Ein Foto eines Zeitzeugen, der später über seine Arbeit berichtete. – Es stammt von einem Schulbildverlag aus Stuttgart, also aus dem Westen.
-- Lösung: Eine für Schulklassen gedruckte Darstellung, die Arbeit geordnet zeigt.
+- Lösung: Ein für Schulklassen gedrucktes Bild, das die Arbeit geordnet zeigt.
 - Erklärung: Eine Quelle sagt nur etwas, wenn du weißt, wer sie wofür gemacht hat.
 - Link: [../?via=tutor#schulwandbild](../?via=tutor#schulwandbild)

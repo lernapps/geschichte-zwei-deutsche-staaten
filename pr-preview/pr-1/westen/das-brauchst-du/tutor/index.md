@@ -43,11 +43,13 @@ Wiederholung: Wie es 1949 zu zwei deutschen Staaten kam und wie Deutschland nach
 
 ### Wo wir stehen
 
-Interaktiv: Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969, nach dem Zweiten Weltkrieg und umfasst die Jahre vor und nach dem Mauerbau 1961. Eingetragen: 1948 Währungsreform im Westen; 1949 Zwei deutsche Staaten; 1963 Auschwitz-Prozess beginnt; 1968 Studentenproteste.
+Wann spielt dieses Kapitel? Der Zeitstrahl zeigt die Jahre und die wichtigsten Ereignisse.
 
-Kannst du das schon? In diesem Kapitel brauchst du vier Dinge aus früheren Kapiteln:
+Interaktiv: Zeitstrahl: Dieses Kapitel reicht von der Währungsreform 1948 bis 1969. Es spielt also nach dem Zweiten Weltkrieg. In diese Zeit fällt auch der Mauerbau 1961. Davon liest du in Kapitel 2. Eingetragen: 1948 Währungsreform im Westen; 1949 Zwei deutsche Staaten; 1963 Auschwitz-Prozess beginnt; 1968 Studentenproteste.
+
+Kannst du das schon? Dieses Kapitel baut auf vier Dingen auf, die du schon kennen solltest:
 
 - **Doppelte Staatsgründung 1949:** Ich kann erklären, wie es 1949 zur Gründung von zwei deutschen Staaten kam, der Bundesrepublik und der DDR. Das Grundgesetz trat im Mai 1949 im Westen in Kraft, die DDR wurde im Oktober 1949 im Osten gegründet.
 - **Alltag in der Nachkriegszeit:** Ich kann beschreiben, wie die Menschen in Deutschland nach 1945 lebten, zum Beispiel mit Hunger, Trümmern und Wohnungsnot. Vieles gab es nur mit Lebensmittelkarten oder auf dem Schwarzmarkt.
-- **Entnazifizierung:** Ich kann erklären, was Entnazifizierung bedeutete und wie die Siegermächte sie umsetzten. Sie sollte die Nationalsozialisten aus Ämtern und Einfluss entfernen.
+- **Entnazifizierung:** Ich kann erklären, was Entnazifizierung bedeutete und wie die Siegermächte sie umsetzten. Dadurch sollten Nationalsozialisten ihre Ämter und ihren Einfluss verlieren.
 - **Erinnerung an die NS-Verbrechen:** Ich kann erklären, warum die Erinnerung an die Verbrechen des Nationalsozialismus bis heute wichtig ist, zum Beispiel in Gedenkstätten.

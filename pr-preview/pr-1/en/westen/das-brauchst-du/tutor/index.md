@@ -43,11 +43,13 @@ Revision: how two German states came about in 1949 and how Germany lived after 1
 
 ### Where we are
 
-Interactive: Timeline: this chapter runs from the currency reform in 1948 to 1969, after the Second World War and covers the years before and after the building of the Wall in 1961. Marked: 1948 Currency reform in the west; 1949 Two German states; 1963 Auschwitz trial begins; 1968 Student protests.
+When does this chapter take place? The timeline shows the years and the most important events.
 
-Can you do this already? In this chapter you need four things from earlier chapters:
+Interactive: Timeline: this chapter runs from the currency reform in 1948 to 1969. So it takes place after the Second World War. The building of the Wall in 1961 also falls into this time. You read about it in chapter 2. Marked: 1948 Currency reform in the west; 1949 Two German states; 1963 Auschwitz trial begins; 1968 Student protests.
+
+Can you do this already? This chapter builds on four things that you should already know:
 
 - **Two states in 1949:** I can explain how two German states, the Federal Republic and the GDR, were founded in 1949. The Basic Law came into force in the west in May 1949, and the GDR was founded in the east in October 1949.
 - **Post-war daily life:** I can describe how people in Germany lived after 1945, for example with hunger, rubble and a shortage of homes. Much was available only with ration cards or on the black market.
-- **Denazification:** I can explain what denazification meant and how the victorious powers carried it out. It was meant to remove Nazis from offices and influence.
+- **Denazification:** I can explain what denazification meant and how the victorious powers carried it out. It was meant to make Nazis lose their offices and their influence.
 - **Remembering Nazi crimes:** I can explain why remembering the crimes of National Socialism is still important today, for example in memorial sites.

@@ -39,17 +39,19 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The building of the Wall in 1961”
 
-Explain why the GDR built the Wall in 1961 and what it meant for people, with a map and three sources.
+Explain why the GDR built the Wall in 1961 and what it meant for people, with a map and four sources.
 
 ### Aunt Ruth in West Berlin
 
 **Key question: Why did the GDR build the Wall in 1961, and what did it mean for people?**
 
-Anke's Aunt Ruth (invented) lives in West Berlin. On Sunday, 13 August 1961, Anke's mother wants to visit her from East Berlin. At the station a soldier says: "GDR citizens cannot go to West Berlin today."
+Anke's Aunt Ruth (invented) lives in West Berlin. On Sunday, 13 August 1961, Anke's mother wants to visit her. To do so she has to travel from East Berlin to West Berlin. At the station a soldier says: "GDR citizens cannot go to West Berlin today."
 
 Interactive: Map of Germany: in the west lies the Federal Republic with Bonn, in the east the GDR with Leipzig. Berlin lies in the middle of the GDR; the western part was surrounded by GDR territory.
 
 ### Four sources, two views
+
+What did the GDR leadership say before the Wall was built, what did it decide, and how did others experience the closing?
 
 > "I understand your question to mean that in West Germany there are people who wish that we mobilise the building workers of the capital of the GDR to put up a wall. I am not aware of any such intention. The building workers of our capital are mainly occupied with housing construction, and their labour is fully used for that. Nobody has the intention of building a wall." (own translation)
 >
@@ -58,10 +60,10 @@ Interactive: Map of Germany: in the west lies the Federal Republic with Bonn, in
 Source card for Ulbricht's answer (SED source):
 - Question | Answer
 - What? | Answer to a journalist's question
-- Who? | Walter Ulbricht, chairman of the Council of State and party leader
+- Who? | Walter Ulbricht, head of the SED and of the state (chairman of the Council of State)
 - When? | 15 June 1961, two months before the Wall
 - For whom? | For journalists and the world public
-- Why? | Historians read it this way: he wanted to avoid fear of escape and hide the plans
+- Why? | Historians suppose: he wanted to hide the plans so that many would not flee quickly before it was too late
 - Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: said deliberately for the public
 
 > "At the Berlin borders with the western sectors reliable guarding and effective control are to be ensured, in order to block the way for subversive activity. These borders may only be crossed by citizens of the German Democratic Republic with special permission." (own translation)
@@ -74,7 +76,7 @@ Source card for the Council of Ministers decision (SED source):
 - Who? | The GDR Council of Ministers, that is the government
 - When? | 12 August 1961, published on 13 August
 - For whom? | For the population and the border authorities
-- Why? | It justified the closing as protection against the west
+- Why? | It was meant to justify the closing as protection against the west
 - Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: written deliberately for the public
 
 Picture: Soldiers stand at a barbed-wire fence on a street with tram rails, trees and a lorry in the background. Caption: Armed GDR units put up a barbed-wire fence at Potsdamer Platz in August 1961. Tram rails are still visible in the street.
@@ -84,9 +86,11 @@ Source card for the photo:
 - What? | A photo of the fence being built at Potsdamer Platz
 - Who? | Hans-Joachim Grimm, photographer
 - When? | August 1961
-- For whom? | As a photo, later in the archive of the Berlin Wall Foundation
+- For whom? | Not known. Today it is in the archive of the Berlin Wall Foundation
 - Why? | It records the start of the sealing off
 - Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time
+
+In 1961 Willy Brandt headed the city government of West Berlin. In 1989 he speaks about the Wall and remembers the protest of 1961.
 
 > "I stood here often, above all on 16 August 1961, I remember, when we cried out our anger, our powerlessness." (own translation)
 >
@@ -96,18 +100,26 @@ Source card for Brandt's look back (western view):
 - Question | Answer
 - What? | A sentence from a radio interview
 - Who? | Willy Brandt, in 1961 Governing Mayor of West Berlin
-- When? | 10 November 1989, after 28 years
+- When? | 10 November 1989, that is 28 years later
 - For whom? | For radio listeners
-- Why? | He recalled the anger of 1961
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: a later memory of 1961
+- Why? | He recalled how angry and powerless many felt in 1961
+- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic: evidence from autumn 1989. For 1961 it is a later memory
 
-### Why the Wall, and then what?
+### Why the Wall, and what followed?
 
-Between 1949 and 1961 an estimated 2.7 million people left the GDR according to research (depending on the count about 2.6 to 2.8 million), most of them through open Berlin. Skilled and other workers were missing. The SED saw its power in danger. In the night of 12 to 13 August 1961 the GDR sealed the border around West Berlin, first with barbed wire, then with a wall. The Soviet Union and the Warsaw Pact had agreed.
+**The flight:** Many people no longer wanted to live in the GDR. Some suffered under pressure from the SED, for example farmers who had to give up their own farms. Others hoped for more freedom, better wages and more goods in the west. The border between East and West Berlin was still open. That is why most people left through Berlin. Between 1949 and 1961, according to research estimates, about 2.7 million people left the GDR (depending on the count about 2.6 to 2.8 million).
 
-**Eastern view:** The SED called the Wall a "protective wall". It claimed it protected the GDR from the west. **Western view:** In the west people spoke of "the Wall" that locked up a people. People in the east paid with the loss of freedom to travel and contact with relatives. Whoever wanted to flee risked their life: according to the research of the Berlin Wall Foundation (the figure is updated as research goes on) at least 140 people died in connection with the border regime at the Berlin Wall, most of them trying to flee.
+**The SED's worry:** Many of those who fled were young and well trained. Now firms and hospitals were missing them. The SED feared for the economy and for its power. The Soviet Union, too, did not want the GDR to collapse. So it and the Warsaw Pact, its military alliance, agreed to the closing.
 
-**Note:** A government can say in public something other than what it plans. The quotation of 15 June and the decision of 12 August are the example.
+**The closing:** In the night of 12 to 13 August 1961 the GDR sealed the border around West Berlin, first with barbed wire, then with a wall. The western powers protested but did not intervene, because they did not want a war.
+
+**Eastern view:** The SED called the Wall a "protective wall". It claimed that this wall protected the GDR from the west. The decision above speaks of "subversive activity": this means that people from the west secretly work against the GDR.
+
+**Western view:** In the west people said: the Wall locks up the GDR's own population.
+
+**The consequences:** People in the east could no longer travel freely. Families and friends were separated. Whoever still wanted to flee risked their life. According to the research of the Berlin Wall Foundation, at least 140 people died at the Berlin Wall in connection with the guarding of the border, most of them trying to flee. Research is continuing, so the figure may change.
+
+**Note:** The GDR built the Wall because its people were running away. For people it meant separation and the end of free travel.
 
 - **Building of the Wall**: The sealing off of the border around West Berlin from 13 August 1961.
 
@@ -125,29 +137,29 @@ Between 1949 and 1961 an estimated 2.7 million people left the GDR according to 
 
 ### Exercise ulbricht-beschluss
 
-- Task: On 15 June 1961 Ulbricht said: "Nobody has the intention of building a wall." On 12 August the Council of Ministers decided to seal the border. What does the comparison show?
+- Task: On 15 June 1961 Ulbricht said: "Nobody has the intention of building a wall." On 12 August the Council of Ministers, that is the government, decided to seal the border. What does the comparison show?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The GDR leadership said in public something other than what happened two months later. – The sources date from 15 June and 12 August and contradict each other.
-  - ✗ The GDR leadership had announced its plans, not changed them between June and August. – In June Ulbricht explicitly denied the plan.
-  - ✗ The federal government had demanded the Wall and the GDR gave in. – The sources say the opposite: the west had not wanted a wall.
-  - ✗ The decision was an answer to Ulbricht's statement from June. – Both come from the GDR leadership itself.
-- Solution: The GDR leadership said in public something other than what happened two months later.
-- Explanation: With SED sources you also ask: what does the source leave unsaid?
+  - ✓ Ulbricht said something in public that no longer held two months later. – On 15 June Ulbricht denies a wall, on 12 August the closing is decided.
+  - ✗ In June Ulbricht announced the plan that was carried out in August. – In June Ulbricht explicitly denied any such plan.
+  - ✗ The federal government had demanded a closed border, and the GDR carried it out. – The decision justifies the closing with alleged subversive activity from the west, not with a wish of the west.
+  - ✗ Ulbricht told the truth in June, the situation only changed in July. – No source here shows that he told the truth in June. Historians suppose that he wanted to hide the plan.
+- Solution: Ulbricht said something in public that no longer held two months later.
+- Explanation: With SED sources, also ask: what does the source leave unsaid?
 - Link: [../?via=tutor#ulbricht-beschluss](../?via=tutor#ulbricht-beschluss)
 
 ### Exercise gruende
 
-- Task: Which reasons led to the building of the Wall in 1961? Choose all correct ones.
+- Task: Why did the GDR build the Wall in 1961? Choose all correct reasons.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Many people left the GDR through open Berlin. – About 2.7 million between 1949 and 1961 (estimate).
-  - ✓ The GDR lacked skilled workers who went west. – That weakened the economy.
-  - ✗ The west paid people money to leave the GDR. – That is what the SED claimed, it is not documented.
-  - ✓ The SED wanted to secure its power. – Without emigration the party stayed in power.
-  - ✗ In 1961 the Soviet Union had opened the border to the west. – The border in Berlin was open before then, not only in 1961.
-- Solution: Many people left the GDR through open Berlin.; The GDR lacked skilled workers who went west.; The SED wanted to secure its power.
-- Explanation: Emigration, missing skilled workers and concern for power were connected.
+  - ✓ The GDR lacked skilled workers because many went west. – Without them the economy made less headway.
+  - ✗ The west paid people money to leave the GDR. – There is no evidence for this. People left for reasons of their own.
+  - ✓ The SED wanted to secure its power. – If even more people had run away, the power of the SED would have been in danger.
+  - ✗ In 1961 the Soviet Union had opened the border to the west. – The border in Berlin had been open before. In 1961 it was not opened but closed.
+- Solution: Many people left the GDR through open Berlin.; The GDR lacked skilled workers because many went west.; The SED wanted to secure its power.
+- Explanation: Many left, so skilled workers were missing, and so the SED feared for its power.
 - Link: [../?via=tutor#gruende](../?via=tutor#gruende)
 
 ### Exercise fluechtlinge-pro-jahr
@@ -163,13 +175,13 @@ Between 1949 and 1961 an estimated 2.7 million people left the GDR according to 
 - Task: Match each statement to the source it comes from.
 - Answer format: match each item on the left with one on the right
 - Solution: Nobody has the intention of building a wall – Ulbricht in June 1961; Border crossing only with special permission – Council of Ministers decision in August 1961; We cried out our anger, our powerlessness – Brandt, looking back in 1989
-- Explanation: Two sources are SED sources from 1961, one is a memory from the west of 1989.
+- Explanation: Two statements come from the GDR leadership in 1961. The third is a memory from the west, from 1989.
 - Link: [../?via=tutor#aussagen](../?via=tutor#aussagen)
 
 ### Exercise ablauf
 
-- Task: Put the steps to the division of Berlin in the right order.
+- Task: How did the Wall come about? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. More and more people flee west via Berlin, 2. Ulbricht denies any plan to build a wall, 3. The Council of Ministers decides on border control, 4. Soldiers string barbed wire along the border, 5. A concrete wall replaces the fence
-- Explanation: From flight via sealing off to a permanent structure.
+- Solution: 1. More and more people flee west via Berlin, 2. Ulbricht denies any plan to build a wall, 3. The Council of Ministers decides to seal the border, 4. Soldiers string barbed wire along the border, 5. A concrete wall replaces the fence
+- Explanation: Because more and more people fled, the GDR sealed the border and then built the Wall.
 - Link: [../?via=tutor#ablauf](../?via=tutor#ablauf)

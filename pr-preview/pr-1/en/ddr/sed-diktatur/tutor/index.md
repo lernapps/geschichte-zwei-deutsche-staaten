@@ -39,44 +39,54 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The SED dictatorship”
 
-Describe features of the SED dictatorship, for example surveillance by the state security service.
+Describe how the SED ruled the GDR, for example through surveillance by the Stasi.
 
 ### Anke's ballot paper
 
 **Key question: Who ruled in the GDR, and how did the party secure its power?**
 
-Anke (invented) is 17 in 1967 and may not vote, but her parents go to the polls. The ballot paper carries one list. Whoever does not want to change it folds the paper and drops it in. Anke's father says: "Anyone who goes into the booth stands out." The scene is invented. That open refusal stood out is described by research and eyewitnesses.
+Anke (invented) is only 17 in 1967 and may not vote yet. Her parents go to the polls. The ballot paper carries just one list of names. Whoever agrees with it folds the paper and drops it in. Whoever wants to cross out names has to go into the voting booth to do so. That is why Anke's father says: "Anyone who goes into the booth stands out."
+
+The scene is invented. But research and eyewitnesses report that open refusal stood out.
 
 ### A photo from a state firm
 
+How did the head of the SED present himself to people? The photo comes from a firm owned by the state.
+
 Picture: A man in a dark suit speaks at a lectern in a factory hall, another man stands behind him, listeners sit in front. Caption: Walter Ulbricht speaks in 1954 at the telecommunications works in Berlin-Oberschöneweide. He was head of the SED and the most powerful man in the GDR.
 
-Source card for the Ulbricht photo (SED setting):
+Source card for the Ulbricht photo (from a state firm):
 - Question | Answer
 - What? | A photo of a speech in a factory
 - Who? | Unknown photographer commissioned by the state-owned works
 - When? | January 1954
 - For whom? | For the works and the public of the GDR
-- Why? | It shows the party leader close to the workers
+- Why? | It is meant to show: the head of the SED is close to the workers
 - Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: made deliberately for the public
 
 ### Party, elections, Stasi
 
-The **SED** (Socialist Unity Party of Germany) came into being in 1946 from the merger of the KPD and SPD in the Soviet zone, under pressure from the occupying power. It claimed leadership in state and society, from 1968 even in the constitution.
+**The party:** The **SED** (Socialist Unity Party of Germany) ruled the GDR. It was founded in 1946 in the Soviet occupation zone. There two parties had to merge because the Soviet occupying power put pressure on them: the KPD and the SPD. The KPD was communist: it wanted to turn firms and land into common property and to lead alone. The SPD was social democratic: it wanted to improve workers' lives through free elections. The SED was convinced that only it knew the right way into the future. So it wanted to lead state and society alone. From 1968 this claim was even written into the constitution.
 
-- **Elections:** Besides the SED there were other parties, but all stood on a **single list** of the "National Front". The seats were distributed beforehand. There was no real choice between parties.
-- **Censorship:** Newspapers, radio and television followed the party line.
-- **Stasi:** The Ministry for State Security existed from 1950. It saw itself as protector and weapon of the party. It had tens of thousands of full-time staff and more than a hundred thousand **unofficial collaborators (IM)**: people who secretly reported on their neighbours, colleagues or friends. The Stasi kept thick files on people. Today anyone can apply for their file at the Stasi Records Archive.
+**Elections:** The SED did not want to lose its power through elections. There were other parties besides it. But they all stood together on one **single list** of the "National Front". How many seats each party got in the GDR's parliament, the Volkskammer, was settled before the election. So nobody could choose between parties. Still, most people went to vote, partly because they feared disadvantages.
 
-**Eastern view and western view:** The SED called the GDR a socialist democracy. Western observers and many people in the GDR spoke of a dictatorship. The reason: the party could not be voted out.
+**Censorship:** Criticism was not to spread. So newspapers, radio and television had to report what the party wanted.
 
-**Note:** A Stasi file shows how the Stasi saw a person, not what the person was like.
+**Stasi:** The SED wanted to find out early who was against it. For this there was, from 1950, the Ministry for State Security, called the Stasi for short. The Stasi saw itself as protector and weapon of the party. It had tens of thousands of full-time staff. On top of that came more than a hundred thousand **unofficial collaborators (IM)**: people who secretly reported on neighbours, colleagues or friends. Some did this out of conviction, others for advantages or under pressure.
+
+**Files:** What the Stasi found out, it collected in files. Some files are very thick. A file shows how the Stasi saw a person, not what that person was really like. Today people can apply at the Stasi Records Archive to read their own file.
+
+**Eastern view and western view:** The SED called the GDR a socialist democracy. Western observers and many people in the GDR called it a dictatorship, because the party could not be voted out.
+
+**Note:** The SED secured its power with elections without a choice, with censorship and with surveillance by the Stasi.
 
 - **Stasi**: The GDR's Ministry for State Security: secret police and intelligence service of the SED.
 
 - **Unofficial collaborator (IM)**: A person who secretly reported on others for the Stasi without being employed there.
 
-Comparison table east – west: politics:
+The table puts the Federal Republic and the GDR side by side. In the Federal Republic laws set limits to the press and to surveillance. No law may abolish the basic rights in doing so. 'Party line' means: what the party lays down applies.
+
+Who could have a say and exercise control in politics, west and east?:
 - Feature | West | East
 - Elections | Competition between several parties | Single list, seats distributed beforehand
 - Press | Free, with limits | Party line
@@ -96,37 +106,37 @@ Comparison table east – west: politics:
 
 ### Exercise merkmale
 
-- Task: Which features of the SED dictatorship can be documented? Choose all correct ones.
+- Task: What was part of the SED dictatorship? Choose all correct statements.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Voters could not decide between competing parties. – The single list fixed the seats beforehand.
-  - ✗ The SED had to prove itself in free elections every four years. – There was no choice between parties, the seats were distributed beforehand.
-  - ✓ The Stasi gathered information on people with the help of fellow citizens. – These were the unofficial collaborators.
-  - ✗ The Stasi was a normal police force that only solved crimes. – The Stasi monitored people and collected files on them.
+  - ✓ At elections nobody could choose between different parties. – With the single list the seats were settled beforehand.
+  - ✗ The SED had to prove itself in free elections every four years. – There were no free elections. The seats were distributed beforehand.
+  - ✓ The Stasi had people secretly watched by those around them. – These were the unofficial collaborators.
+  - ✗ The Stasi was a normal police force that only solved crimes. – The Stasi monitored people and kept files on them. It protected the power of the SED.
   - ✓ The SED claimed leadership in state and society. – From 1968 this was even in the constitution.
-- Solution: Voters could not decide between competing parties.; The Stasi gathered information on people with the help of fellow citizens.; The SED claimed leadership in state and society.
-- Explanation: Whoever need not give up power and monitors criticism rules as a dictatorship.
+- Solution: At elections nobody could choose between different parties.; The Stasi had people secretly watched by those around them.; The SED claimed leadership in state and society.
+- Explanation: A party that need not give up power and watches its critics rules as a dictatorship.
 - Link: [../?via=tutor#merkmale](../?via=tutor#merkmale)
 
 ### Exercise akte-lesen
 
-- Task: Imagine an invented example: a Stasi file says a neighbour is "unreliable". What do you know from that?
+- Task: An invented example: a Stasi file says a neighbour is "unreliable". What do you then know for sure?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ How the Stasi saw the neighbour and what it wanted to know about him – The file is a source for the Stasi's view.
-  - ✗ That the neighbour really had worked against the state – The Stasi often judged attitudes, not deeds.
-  - ✗ What the majority of people in the GDR thought of him – A file shows the view of individual reporters.
-  - ✗ That a court had found the neighbour guilty – A file is not a verdict.
-- Solution: How the Stasi saw the neighbour and what it wanted to know about him
-- Explanation: A Stasi source tells you first about the Stasi.
+  - ✓ How the Stasi judged the neighbour at the time – The file is a source for how the Stasi thought.
+  - ✗ That the neighbour really had worked against the state – The Stasi often judged opinions. That proves no deed.
+  - ✗ What the majority of people in the GDR thought of him – A file only shows what the Stasi and its informers thought.
+  - ✗ That a court had found the neighbour guilty – A file is not a court's verdict.
+- Solution: How the Stasi judged the neighbour at the time
+- Explanation: A Stasi source mainly tells you how the Stasi thought.
 - Link: [../?via=tutor#akte-lesen](../?via=tutor#akte-lesen)
 
 ### Exercise begriffe
 
 - Task: Match each term to the fitting explanation.
 - Answer format: match each item on the left with one on the right
-- Solution: SED – Ruling party that claimed leadership; Stasi – Secret police that monitored people; IM – Person who secretly reported on others; Single list – Ballot with seats distributed beforehand
-- Explanation: The four terms together describe how power was secured.
+- Solution: SED – Party that wanted to lead the state alone; Stasi – Secret police that monitored people; IM – Person who secretly reported on others; Single list – Ballot paper with seats settled beforehand
+- Explanation: All four terms are part of how the SED secured its power.
 - Link: [../?via=tutor#begriffe](../?via=tutor#begriffe)
 
 ### Exercise aufbau
@@ -139,13 +149,13 @@ Comparison table east – west: politics:
 
 ### Exercise sichten
 
-- Task: The SED called the GDR a democracy, western politicians called it a dictatorship. Which fact supports the western view best?
+- Task: The SED called the GDR a democracy, western observers called it a dictatorship. Which fact speaks most strongly for the western view?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ According to the constitution no party could replace the ruling one. – That is the core feature of a dictatorship.
+  - ✓ The leading party could not be voted out. – In a democracy the people can vote the rulers out.
   - ✗ The state had an army and a border police. – Democracies have armies and border police too.
   - ✗ The state was smaller and poorer than the Federal Republic. – That says something about the economy, not about the rule.
   - ✗ The GDR had its capital in East Berlin and a party leader. – Capitals and party leaders exist in democracies too.
-- Solution: According to the constitution no party could replace the ruling one.
-- Explanation: You recognise a dictatorship by how power is given and controlled.
+- Solution: The leading party could not be voted out.
+- Explanation: Ask of every state: who gets the power, and who can control it or take it away again?
 - Link: [../?via=tutor#sichten](../?via=tutor#sichten)

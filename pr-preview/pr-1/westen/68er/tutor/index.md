@@ -39,15 +39,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die 68er-Bewegung“
 
-Beschreiben, wofür die 68er-Bewegung eintrat und wie sie die Bundesrepublik veränderte.
+Beschreiben, was die 68er-Bewegung wollte, warum sie protestierte und wie sie die Bundesrepublik veränderte.
 
 ### Katrin geht zur Demonstration
 
 **Leitfrage: Wofür protestierten junge Menschen 1968, und was änderte sich dadurch?**
 
-Katrin (erfunden) ist 18 und studiert in Hamburg. Sie geht zu einer Demonstration. Ihr Großvater hat gesagt: „Ordentliche Leute demonstrieren nicht.“ Katrin antwortet: „Und was habt ihr damals getan?“
+Katrin (erfunden) ist 18 und studiert in Hamburg. Sie geht zu einer Demonstration. Ihr Großvater hat gesagt: „Ordentliche Leute demonstrieren nicht.“ Katrin antwortet: „Und was habt ihr damals getan?“ Sie meint die Zeit des Nationalsozialismus.
 
 ### Ein Bild und ein Satz
+
+Wer protestierte, und wie antwortete die Politik? Dazu siehst du zwei Quellen: ein Foto eines bekannten Kopfes der Studentenbewegung und einen Auszug aus einer Rede des Bundeskanzlers von 1969. Zu jeder Quelle gehört ein Kärtchen: Wer hat sie gemacht, wann und warum?
 
 Bild: Zwei junge Männer sitzen im Publikum und reden, der rechte gestikuliert, auf seinen Knien liegt eine Aktentasche. Bildunterschrift: Rudi Dutschke (rechts) bei einer Protestversammlung gegen den Vietnamkrieg in Amsterdam, Februar 1968. Er war einer der bekanntesten Köpfe der Studentenbewegung.
 
@@ -60,6 +62,8 @@ Quellenkärtchen zum Foto:
 - Warum? | Es hielt ein Ereignis der Nachrichten fest
 - Überrest oder Tradition? | Überrest aus der Zeit
 
+1969 wurde Willy Brandt Bundeskanzler. Ein neuer Kanzler erklärt dem Parlament, was er vorhat. Das heißt **Regierungserklärung**. Brandt meinte darin: Eine gute Ordnung gelingt nur, wenn viele mitentscheiden und Verantwortung übernehmen.
+
 > Unser Volk braucht wie jedes andere seine innere Ordnung. In den 70er Jahren werden wir aber in diesem Lande nur so viel Ordnung haben, wie wir an Mitverantwortung ermutigen. Solche demokratische Ordnung braucht außerordentliche Geduld im Zuhören und außerordentliche Anstrengung, sich gegenseitig zu verstehen. Wir wollen mehr Demokratie wagen.
 >
 > – Willy Brandt (Bundeskanzler), Regierungserklärung im Deutschen Bundestag, 1969
@@ -71,24 +75,32 @@ Quellenkärtchen zur Regierungserklärung:
 - Wann? | 28. Oktober 1969
 - Für wen? | Für den Bundestag und die Öffentlichkeit
 - Warum? | Er stellte vor, was seine Regierung wollte
-- Überrest oder Tradition? | Überrest: das amtliche Protokoll der Sitzung
+- Überrest oder Tradition? | Überrest: Das Protokoll schrieb nur mit, was in der Sitzung gesagt wurde
 
 ### Was wollten die 68er?
 
-Die **68er-Bewegung** war eine Protestbewegung vor allem junger Menschen und Studierender. Sie hatte mehrere Anlässe:
+Die **68er-Bewegung** war eine Protestbewegung vor allem junger Menschen und Studierender. Viele von ihnen waren nach dem Krieg aufgewachsen. Die Älteren hatten Krieg und Not erlebt und wünschten sich Ruhe und Ordnung. Viele Junge fanden diese Ordnung zu streng. Sie wollten selbst mitreden.
 
-- Sie protestierten gegen den **Vietnamkrieg** der USA.
+Der Protest hatte mehrere Anlässe:
+
+- Die jungen Leute protestierten gegen den **Vietnamkrieg** der USA. Die Bilder von Gewalt und Leid empörten sie.
 - Sie warfen der Elterngeneration vor, über die NS-Zeit zu schweigen.
-- Sie wollten Reformen an den Hochschulen und mehr Mitbestimmung.
-- Sie wandten sich gegen die **Notstandsgesetze**, die Grundrechte im Notfall einschränken konnten.
+- Sie wollten Reformen an den Hochschulen und dort mehr mitbestimmen.
+- Sie wandten sich gegen die geplanten **Notstandsgesetze**.
 
-Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei einer Demonstration. Das radikalisierte viele. Im April 1968 wurde auf Rudi Dutschke geschossen. Im Mai 1968 beschloss der Bundestag die Notstandsgesetze. Die Bewegung veränderte, wie Menschen miteinander umgingen: weniger Gehorsam, mehr Fragen. Frauenbewegung und Umweltbewegung bauten darauf auf. Eine kleine Gruppe ging später zur Gewalt über, die „Rote Armee Fraktion“ (**RAF**).
+Mit den Notstandsgesetzen wollte die Regierung dafür sorgen, dass der Staat auch in einer Krise handeln kann, zum Beispiel im Krieg. Dafür durfte er manche **Grundrechte** einschränken. Das sind Rechte, die jeder Mensch hat, zum Beispiel das Recht, die eigene Meinung zu sagen. Die Gegner fürchteten, eine Regierung könnte das missbrauchen. Trotz der Proteste beschloss der Bundestag die Gesetze im Mai 1968.
 
-**Ostsicht:** In der DDR gab es 1968 keine vergleichbare Protestbewegung. Die Niederschlagung des „Prager Frühlings“ im August 1968 löste dort vereinzelt Proteste aus.
+Gewalt verschärfte den Streit. Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei einer Demonstration. Danach dachten und handelten viele Studierende radikaler. Im April 1968 wurde auf Rudi Dutschke geschossen.
 
-**Merke:** Brandts Satz „Mehr Demokratie wagen“ nahm die Forderung nach Beteiligung auf.
+1969 sagte der neue Bundeskanzler Willy Brandt: „Wir wollen mehr Demokratie wagen.“ Damit griff er den Wunsch nach Beteiligung auf.
 
-- **68er-Bewegung**: Protestbewegung junger Menschen in den 1960er-Jahren, die mehr Mitbestimmung forderte und die Elterngeneration nach der NS-Zeit befragte.
+Die Bewegung veränderte, wie Menschen miteinander umgingen: Sie gehorchten weniger und fragten mehr. Auf dieser Bewegung bauten später die Frauenbewegung und die Umweltbewegung auf. Eine kleine Gruppe ging dagegen später zur Gewalt über, die „Rote Armee Fraktion“ (**RAF**).
+
+**Ostsicht:** In der DDR gab es 1968 keine vergleichbare Protestbewegung. Unruhig war das Jahr 1968 aber auch im Osten. Im August beendeten Panzer der Sowjetunion und ihrer Verbündeten den „Prager Frühling“, den Versuch in der Tschechoslowakei, mehr Freiheit zu schaffen. Dagegen protestierten in der DDR einzelne Menschen.
+
+**Merke:** Junge Menschen protestierten gegen den Krieg, das Schweigen, die Regeln an den Hochschulen und die Notstandsgesetze. Ihr Protest veränderte die Bundesrepublik: Mehr Menschen wollten mitreden.
+
+- **68er-Bewegung**: Protestbewegung junger Menschen in den 1960er-Jahren. Sie forderte mehr Mitbestimmung und fragte die Elterngeneration nach der NS-Zeit.
 
 ### Übung
 
@@ -100,12 +112,14 @@ Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei
 
 - Aufgabe `wirkung` (unten)
 
+- Aufgabe `lage-und-gruende` (unten)
+
 ### Aufgabe anlaesse
 
 - Aufgabe: Ordne jedem Anlass der Proteste die passende Forderung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Vietnamkrieg – Die USA sollen ihren Krieg beenden; Schweigen der Elterngeneration – Offene Fragen nach der Rolle im Nationalsozialismus; Notstandsgesetze – Schutz der Grundrechte auch im Notfall; Hochschulen mit festen Regeln – Mehr Mitbestimmung für Studierende
-- Erklärung: Alle vier Anlässe gehörten zusammen, nicht nur der Krieg in Vietnam.
+- Erklärung: Die Bewegung hatte nicht nur einen Anlass. Zum Vietnamkrieg kamen das Schweigen, die Hochschulen und die Notstandsgesetze.
 - Link: [../?via=tutor#anlaesse](../?via=tutor#anlaesse)
 
 ### Aufgabe brandt-absicht
@@ -114,18 +128,18 @@ Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Bürgerinnen und Bürger sollten mehr Mitverantwortung bekommen. – Der Auszug spricht von Mitverantwortung und von Geduld im Zuhören.
-  - ✗ Die Regierung wollte den Protest in feste Bahnen lenken und beschränken. – Brandt sprach von mehr Beteiligung, nicht von Verboten.
+  - ✗ Die Regierung wollte die Proteste der Studierenden verbieten. – Brandt sprach von mehr Mitverantwortung, nicht von Verboten.
   - ✗ Die Bundesrepublik sollte sich der DDR im Aufbau angleichen. – Davon ist in dem Auszug keine Rede.
   - ✗ Die Regierung wollte wichtige Fragen vor allem unter Fachleuten klären. – Im Auszug steht das Gegenteil: Mitverantwortung ermutigen.
 - Lösung: Bürgerinnen und Bürger sollten mehr Mitverantwortung bekommen.
-- Erklärung: Ein Regierungschef spricht hier für seine Regierung, deshalb ist es ihre Absicht, nicht die Meinung aller.
+- Erklärung: Brandt spricht als Regierungschef für seine Regierung. Der Satz zeigt also, was sie wollte, nicht, was alle meinten.
 - Link: [../?via=tutor#brandt-absicht](../?via=tutor#brandt-absicht)
 
 ### Aufgabe ereignisse-68
 
 - Aufgabe: Bring die Ereignisse in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Ein Polizist erschießt den Studenten Benno Ohnesorg, 2. Auf Rudi Dutschke wird ein Attentat verübt, 3. Der Bundestag beschließt die Notstandsgesetze, 4. Brandt kündigt in der Regierungserklärung mehr Demokratie an
+- Lösung: 1. Ein Polizist erschießt den Studenten Benno Ohnesorg, 2. Auf Rudi Dutschke wird geschossen, 3. Der Bundestag beschließt die Notstandsgesetze, 4. Brandt kündigt in der Regierungserklärung mehr Demokratie an
 - Erklärung: Die Ereignisse lagen von Juni 1967 bis Oktober 1969.
 - Link: [../?via=tutor#ereignisse-68](../?via=tutor#ereignisse-68)
 
@@ -134,10 +148,23 @@ Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei
 - Aufgabe: Wie schätzt man die Wirkung der 68er-Bewegung heute am besten ein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie öffnete die Gesellschaft für Fragen, doch eine kleine Gruppe wandte sich der Gewalt zu. – Beides gehört zur Bilanz.
+  - ✓ Sie brachte mehr Fragen und Mitsprache, doch eine kleine Gruppe wandte sich der Gewalt zu. – Zum Urteil gehört beides: was besser wurde und wo es Gewalt gab.
   - ✗ Sie änderte wenig, weil die Regierung fast alle Forderungen ablehnte. – Brandt nahm einen Teil der Forderungen auf, und die Gesellschaft änderte sich.
   - ✗ Sie beendete rasch den Streit mit der Elterngeneration über die NS-Zeit. – Der Streit über die NS-Zeit ging weiter.
   - ✗ Sie war vor allem ein Aufruhr gegen Autoritäten ohne klare Ziele. – Die meisten Protestierenden waren gewaltlos und verfolgten klare Ziele.
-- Lösung: Sie öffnete die Gesellschaft für Fragen, doch eine kleine Gruppe wandte sich der Gewalt zu.
+- Lösung: Sie brachte mehr Fragen und Mitsprache, doch eine kleine Gruppe wandte sich der Gewalt zu.
 - Erklärung: Ein begründetes Urteil nennt Wirkung und Grenzen, nicht nur eins von beiden.
 - Link: [../?via=tutor#wirkung](../?via=tutor#wirkung)
+
+### Aufgabe lage-und-gruende
+
+- Aufgabe: (a) Beschreibe in eigenen Worten, wie die Lage der jungen Menschen in der Bundesrepublik um 1968 war und was sie dazu brachte, zu protestieren. (b) Was hätte sich von außen ändern müssen, damit die jungen Menschen anders gehandelt hätten?
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich beschreibe die Lage: Viele Junge wollten mitreden und fanden die Ordnung der Älteren zu streng. Quelle: [/westen/68er/#erklaerung](../../../westen/68er/#erklaerung)
+  - P2 (Inhalt) Ich nenne mindestens zwei Anlässe des Protests und erkläre, warum sie die jungen Menschen bewegten. Quelle: [/westen/68er/#erklaerung](../../../westen/68er/#erklaerung)
+  - P3 (Inhalt) Ich nenne eine Änderung von außen und sage, welchen Anlass sie beseitigt hätte. Quelle: [/westen/68er/#erklaerung](../../../westen/68er/#erklaerung)
+  - P4 (Form) Ich begründe mit „weil“ oder „deshalb“.
+- Musterantwort: (a) Viele junge Menschen waren nach dem Krieg aufgewachsen. Die Älteren wünschten sich Ruhe und Ordnung, die Jungen wollten mitreden. Sie protestierten, weil sie den Vietnamkrieg der USA schrecklich fanden. Außerdem schwiegen viele Ältere über die NS-Zeit, und an den Hochschulen durften Studierende wenig mitbestimmen. Die Notstandsgesetze machten ihnen Angst, weil der Staat damit Grundrechte einschränken konnte. Als ein Polizist Benno Ohnesorg erschoss, wurde der Protest bei vielen schärfer. (b) Die jungen Menschen hätten vielleicht weniger protestiert, wenn ihre Gründe weggefallen wären: wenn die USA den Krieg beendet hätten, die Eltern offen über die NS-Zeit gesprochen hätten, die Studierenden an den Hochschulen mehr hätten mitbestimmen dürfen und die Regierung auf ihre Sorgen wegen der Notstandsgesetze eingegangen wäre. Sicher wissen kann man das nicht.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-und-gruende](../?via=tutor#lage-und-gruende)

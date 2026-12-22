@@ -39,10 +39,14 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/geschichte/c/totalitaere-diktatur/
 
-Wiederholung: Merkmale einer totalitären Diktatur.
+Wiederholung: Woran erkennt man eine totalitäre Diktatur?
 
 ### Wo wir stehen
 
 Interaktiv: Zeitstrahl: Dieses Kapitel reicht von der Gründung der DDR 1949 bis zum Herbst 1989. Eingetragen: 1949 Gründung der DDR; 1953 Aufstand; 1961 Mauerbau; 1989 Mauerfall.
 
-Kannst du das schon? Ich kann die Merkmale einer totalitären Diktatur nennen und am NS-Staat zeigen. Dazu gehören eine Partei, die allein herrscht, keine freien Wahlen, Zensur, eine Geheimpolizei und der Anspruch, das ganze Leben der Menschen zu lenken. Genau danach fragst du in diesem Kapitel bei der DDR. Die DDR war nicht der NS-Staat. Aber auch dort herrschte eine Partei, die sich nicht abwählen ließ.
+Kannst du das schon? Ich kann die Merkmale einer **totalitären Diktatur** nennen und am NS-Staat zeigen.
+
+Totalitär heißt: Der Staat will das ganze Leben der Menschen lenken. Eine Partei herrscht allein. Es gibt keine freien Wahlen. Der Staat bestimmt, was Zeitungen und Rundfunk sagen (Zensur). Eine Geheimpolizei überwacht die Menschen.
+
+Nach diesen Merkmalen fragst du in diesem Kapitel auch bei der DDR. Die DDR war nicht der NS-Staat. Aber auch in der DDR herrschte eine Partei, die man nicht abwählen konnte.

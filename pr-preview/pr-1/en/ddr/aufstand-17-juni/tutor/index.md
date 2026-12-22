@@ -39,13 +39,15 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The uprising of 17 June 1953”
 
-Describe what happened in the uprising of 17 June 1953 in the GDR, with two sources and two views.
+Describe why the uprising of 17 June 1953 happened in the GDR and how it ended, with two sources and two views.
 
 ### Uncle Karl on the building site
 
 **Key question: Why did people rise up in the GDR in 1953, and why did the uprising end?**
 
-Anke's Uncle Karl (invented) is a bricklayer in East Berlin. In June 1953 he is supposed to work more for the same wage. In the evening he says to his wife: "We won't put up with this." Anke is three years old. Her parents tell her about it later. Two sources show you what happened.
+Anke's Uncle Karl (invented) is a bricklayer in East Berlin. In June 1953 he is supposed to work more for the same wage. In the evening he says to his wife: "We won't put up with this." Anke is only three years old at the time. Her parents tell her about it later.
+
+Two sources by building workers show you what happened.
 
 ### Two sources by building workers
 
@@ -55,12 +57,14 @@ Anke's Uncle Karl (invented) is a bricklayer in East Berlin. In June 1953 he is 
 
 Source card for the resolution:
 - Question | Answer
-- What? | A letter from the workforce to the prime minister
+- What? | A resolution: a joint letter to the prime minister
 - Who? | Building workers of a large site in East Berlin
 - When? | 15 June 1953, two days before the uprising
 - For whom? | For the government of the GDR
 - Why? | They wanted to stop the increase of work norms
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time, passed on unintentionally
+- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic: the letter was meant to achieve something then, not to teach later readers
+
+In the next account the people shout two names: Wilhelm Pieck was president of the GDR, Otto Grotewohl prime minister, that is head of the government.
 
 > "We had arrived there around noon. By now there were tens of thousands of people. The angry crowd shouted slogans such as: 'We are fed up with Pieck and Grotewohl' and also 'It's no use, the government must go', and many others." (own translation)
 >
@@ -72,22 +76,26 @@ Source card for the eyewitness account:
 - Who? | Berthold Falkenthal, then a bricklayer, who was there
 - When? | About 16 June 1953, published 2004
 - For whom? | For readers of a collected volume
-- Why? | To record the memory of a day
+- Why? | He wanted to record what he had experienced
 - Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: written down later, from memory
 
 ### From work norms to uprising
 
-In 1953 the GDR government demanded that workers raise their **work norms** by ten per cent. A norm says how much work must be done for a wage. On 16 June building workers marched through East Berlin to the government building. On 17 June this became an **uprising** in many places in the GDR. The demands went further: people called for the government to resign and for free elections.
+**The trigger:** In 1953 the GDR was short of money and of many goods. So the SED wanted the workers to produce more without earning more. The government raised the **work norms** by ten per cent. A norm sets how much you have to work for your wage. Those who did not manage the higher norm therefore got less money.
 
-Soviet troops and tanks ended the uprising in Berlin on 17 June itself. In other places protests lasted a few more days. Research (for example the project 17juni53.de) names at least 55 documented deaths, further cases are unclear. Many were arrested.
+**The uprising:** Many workers were unhappy anyway, and now they had had enough. On 16 June building workers marched through East Berlin to the government building. The government withdrew the higher norms, but for many that was no longer enough. On 17 June the protest became an **uprising** in many places in the GDR. Now people demanded more: the government should resign, and there should be free elections.
 
-**Eastern view:** The SED interpreted the uprising as a fascist coup attempt steered by the west.
+**The end:** The SED could not stop the uprising on its own. The Soviet Union did not want to lose the GDR and the rule of the SED. So it sent troops and tanks. In Berlin the uprising ended on 17 June itself, in other places the protests lasted a few more days. Many people were arrested. Research (for example the project 17juni53.de) can document at least 55 deaths. Further cases are unclear.
 
-**Western view:** In the Federal Republic 17 June became a public holiday until 1990, the "Day of German Unity". Today research sees an uprising of workers that grew from a protest against norms into a demand for freedom.
+**Eastern view:** The SED did not want to admit that workers were rising against the workers' party. It claimed that the west had steered a fascist coup attempt, that is, an attempt by fascists to overthrow the government by force.
 
-**Note:** The resolution dates from before the uprising, the account only from later.
+**Western view:** In the Federal Republic 17 June was a public holiday until 1990, the "Day of German Unity". It was meant to show that the people in the GDR were not forgotten. Since 1990 the public holiday has been 3 October instead, also called "Day of German Unity".
 
-- **Work norm**: The amount of work a worker has to do for his wage.
+**Research today:** It was an uprising that began with workers protesting against higher norms and became a demand for freedom.
+
+**Note:** It began with the dispute about work norms. This became an uprising for freedom, which Soviet tanks ended.
+
+- **Work norm**: The fixed amount of work you have to manage for your wage.
 
 ### Practice
 
@@ -114,12 +122,12 @@ Soviet troops and tanks ended the uprising in Berlin on 17 June itself. In other
 - Task: The resolution and Falkenthal's account are both sources on 17 June. What sets them apart?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The resolution was written before the uprising, the account was only published in 2004 and rests on memory. – The card says: a relic of the time against something written later.
-  - ✗ The resolution is a later account, the report dates from June 1953. – That is reversed: the resolution carries the date 15 June 1953.
+  - ✓ The resolution was written before the uprising, the account was only published in 2004 and rests on memory. – The resolution is a relic of its time, the account was written down only later.
+  - ✗ The resolution was written only long afterwards, the account already in June 1953. – That is reversed: the resolution carries the date 15 June 1953.
   - ✗ Both are SED reports meant to justify its action against the uprising. – Both come from building workers, not the SED.
   - ✗ Both come from western journalists who observed the uprising. – The account comes from a bricklayer who was there himself.
 - Solution: The resolution was written before the uprising, the account was only published in 2004 and rests on memory.
-- Explanation: When and how a source came about decides what you can use it for.
+- Explanation: When and why a source came about decides what you can learn from it.
 - Link: [../?via=tutor#quellen-vergleich](../?via=tutor#quellen-vergleich)
 
 ### Exercise forderungen
@@ -130,18 +138,18 @@ Soviet troops and tanks ended the uprising in Berlin on 17 June itself. In other
   - ✓ The ten per cent rise in work norms should be withdrawn. – That is what the resolution says.
   - ✓ The government should resign. – The slogans in the account show this.
   - ✗ The border with the Federal Republic should be closed. – People wanted more freedom, not less.
-  - ✓ There should be free elections. – Further sources such as the strike committees show this. The two sources here do not.
-  - ✗ The firms should be returned to private ownership. – The sources do not mention that.
+  - ✓ There should be free elections. – Other sources, for example from strike committees, show this. The two sources on this page do not.
+  - ✗ The firms should be returned to private ownership. – Nothing on this page mentions that.
 - Solution: The ten per cent rise in work norms should be withdrawn.; The government should resign.; There should be free elections.
-- Explanation: A dispute about norms became a political demand.
+- Explanation: The dispute about work norms turned into political demands.
 - Link: [../?via=tutor#forderungen](../?via=tutor#forderungen)
 
 ### Exercise sichten-17-juni
 
-- Task: Match each interpretation to whoever held it.
+- Task: Who saw or treated 17 June in this way? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: A fascist coup attempt steered by the west – The SED's reading; A holiday in memory of unity – The Federal Republic's way of remembering; A workers' uprising that became a demand for freedom – The current state of research
-- Explanation: Eastern and western views stand side by side, and research checks both.
+- Solution: A fascist coup attempt steered by the west – The SED; A holiday that recalls German unity – The Federal Republic until 1990; A workers' protest that became a call for freedom – Research today
+- Explanation: East and west read 17 June differently. Research tests such readings against the sources.
 - Link: [../?via=tutor#sichten-17-juni](../?via=tutor#sichten-17-juni)
 
 ### Exercise ende
@@ -149,10 +157,10 @@ Soviet troops and tanks ended the uprising in Berlin on 17 June itself. In other
 - Task: Why did the uprising in Berlin end on 17 June itself?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Soviet military intervened and put it down. – The GDR government alone could not have ended it.
-  - ✗ The government met all demands of the strikers. – It only withdrew the increase of norms.
-  - ✗ The strikers withdrew voluntarily and without pressure. – Tanks and the state of emergency forced the end.
-  - ✗ Troops of the Federal Republic intervened on the government's side. – The Federal Republic did not intervene militarily.
+  - ✓ Soviet military intervened and put it down. – The Soviet Union did not want to lose the GDR. The GDR government alone could not have ended the uprising.
+  - ✗ The government met all important demands of the strikers. – It only withdrew the higher norms.
+  - ✗ The strikers withdrew voluntarily after negotiations. – Tanks and a state of emergency, that is emergency rules with bans, forced the end.
+  - ✗ Troops of the western powers intervened on the government's side. – The western powers did not intervene militarily.
 - Solution: Soviet military intervened and put it down.
-- Explanation: The SED's power depended on the Soviet army. That shaped the GDR until 1989.
+- Explanation: The SED could only keep its power with the help of the Soviet army. That shaped the GDR until 1989.
 - Link: [../?via=tutor#ende](../?via=tutor#ende)

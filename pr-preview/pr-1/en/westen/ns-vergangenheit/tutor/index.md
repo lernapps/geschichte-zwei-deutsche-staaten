@@ -39,17 +39,19 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Coming to terms with the Nazi past”
 
-Compare how the Federal Republic and the GDR dealt with the Nazi past.
+Compare how and why the Federal Republic and the GDR dealt differently with the Nazi past.
 
 ### A question at the kitchen table
 
-**Key question: How did the Federal Republic and the GDR deal with the Nazi period, and what was left unsaid?**
+**Key question: How did the Federal Republic and the GDR deal with the Nazi period, and why in that way?**
 
-Katrin (invented) is 16. At school she has learned about the Nazi period. At dinner she asks her grandfather what he did back then. He puts down his fork: "We don't talk about that." This silence existed in many families. This conversation is invented, but research describes such silence for many families.
+Katrin (invented) is 16. At school she has learned about the Nazi period, the time of National Socialism. At dinner she asks her grandfather what he did back then. He puts down his fork: "We don't talk about that." This conversation is invented. But research shows that many families kept silent like this.
 
 ### Two paths compared
 
-Account: dealing with the Nazi period in east and west (a summary made for this app):
+This is about how East and West dealt with the Nazi past. The table answers three questions: how did each state explain the Nazi period? How were perpetrators brought to court? What happened to the victims? You can read the reasons in the next section.
+
+Dealing with the Nazi period in east and west:
 - Question | West | East
 - Reading | Guilt and responsibility of the Germans | Anti-fascism as state doctrine
 - Trials | Early, then a pause, from 1958 again | Early, but steered politically
@@ -57,11 +59,19 @@ Account: dealing with the Nazi period in east and west (a summary made for this 
 
 ### Silence, trials, state doctrine
 
-**West:** After 1945 the Allies had screened many Nazis. The process was called **denazification**. In the 1950s many wanted to **draw a line under the past**. Quite a few former Nazis worked again in offices, courts and firms. At the same time the Federal Republic paid money to Israel and to an organisation of Jewish victims from 1952 under the Luxembourg Agreement, and later compensation to individual survivors. From 1958 the Central Office in Ludwigsburg collected evidence against Nazi perpetrators. The **Frankfurt Auschwitz trial** from 1963 to 1965 made the mass murder public in court.
+**West: screening and drawing a line.** After 1945 the victorious powers screened many people: who had taken part with the Nazis? This was called **denazification**. In the first years after the war Nazi perpetrators were also tried, many of them in courts of the victorious powers. In the 1950s many Germans did not want to hear about it any more. Some had taken part themselves. Many wanted to look ahead and rebuild their country. They called for people to **draw a line under the past**: the past was to be over and done with.
 
-**East:** The GDR called itself an **anti-fascist** state. It saw itself as heir to the resistance, above all the communist one. The SED looked for the guilt in capitalism. The GDR paid neither Israel nor Jewish survivors compensation. That relieved the people of the GDR, former followers included. The persecution of Jews moved into the background.
+**West: former Nazis in new posts.** This was one reason why quite a few former Nazis were allowed to work again in offices, courts and firms. The government also thought it needed their experience. This had consequences: in this period the courts prosecuted only few Nazi crimes.
 
-**Note:** in both states something was left unsaid: in the west many stayed silent and the reckoning came slowly; in the east the state doctrine relieved people of guilt.
+**West: money for victims.** Still, the Federal Republic took on responsibility towards Jewish victims of persecution. From 1952 it paid money to Israel and to an organisation of Jewish victims under the Luxembourg Agreement. Later individual survivors also received compensation. In German these payments were called **Wiedergutmachung** ("making good again"). With them the state acknowledged the guilt and responsibility of the Germans. The government also wanted to show that the Federal Republic could be trusted again. Many people still preferred to keep silent.
+
+**West: new trials.** From 1958 the Central Office in Ludwigsburg collected evidence against Nazi perpetrators. The **Frankfurt Auschwitz trial** ran from 1963 to 1965. It made the mass murder public in court. Around 1968 many young people then asked their parents and grandparents what they had done.
+
+**East: a state against fascism.** The GDR called itself an **anti-fascist** state, that is, a state against fascism. Fascism was the SED's word for the rule of the Nazis. Anti-fascism was **state doctrine**: a view that the state laid down for everyone. The GDR saw itself as heir to the resistance, above all the communist one. Here too Nazi perpetrators were tried early, but the SED steered the trials politically.
+
+**East: capitalism to blame.** Under **capitalism** factories and banks belong to private owners who want to make a profit with them. The SED taught: rich factory owners helped Hitler in order to earn more. So capitalism was to blame for National Socialism. Because the GDR got rid of capitalism, it did not feel responsible. So it paid compensation neither to Israel nor to Jewish survivors. In this way the SED also wanted to show that its state was the better German state. That relieved the people of the GDR, former followers included. The persecution of Jews was talked about less.
+
+**Note:** in the west many at first did not want to talk about the Nazi period any more. Still the state paid compensation, and later new trials followed. In the east the SED blamed capitalism. So people there hardly had to ask about their own responsibility.
 
 - **Anti-fascism (GDR)**: The SED's doctrine that the GDR had arisen from resistance against fascism and had removed its roots.
 
@@ -77,10 +87,10 @@ Account: dealing with the Nazi period in east and west (a summary made for this 
 
 ### Exercise vorgaenge
 
-- Task: Match each event to what it meant for dealing with the Nazi past.
+- Task: Match each term to what it meant for dealing with the Nazi past.
 - Answer format: match each item on the left with one on the right
-- Solution: Luxembourg Agreement – Payments by the Federal Republic to Israel; Central Office in Ludwigsburg – Investigated Nazi perpetrators; Frankfurt Auschwitz trial – Made the murders in Auschwitz public in court; Anti-fascism of the GDR – State doctrine that saw the guilt in the west
-- Explanation: Three events belong to the west, one to the state doctrine of the east.
+- Solution: Luxembourg Agreement – Payments by the Federal Republic to Israel; Central Office in Ludwigsburg – Investigated Nazi perpetrators; Frankfurt Auschwitz trial – Made the murders in Auschwitz public in court; Anti-fascism of the GDR – State doctrine that blamed capitalism
+- Explanation: The agreement, the Central Office and the Auschwitz trial belong to the west. Anti-fascism was the state doctrine in the east.
 - Link: [../?via=tutor#vorgaenge](../?via=tutor#vorgaenge)
 
 ### Exercise warum-spaet
@@ -88,20 +98,20 @@ Account: dealing with the Nazi period in east and west (a summary made for this 
 - Task: Why were Nazi crimes hardly prosecuted any more in the Federal Republic in the 1950s?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many wanted a final line, and former Nazis still sat in offices. – That slowed prosecution until the Central Office and the Auschwitz trial.
-  - ✗ The victorious powers had banned all trials for ever. – The Allies had held trials themselves. Later German courts did.
-  - ✗ There were no files and no witnesses who could prove the crimes. – There were many files and witnesses. They only had to be sought and heard.
-  - ✗ The Federal Republic thought the crimes less serious than the GDR did. – That was not the point. It was about suppression and the perpetrators' power in offices.
-- Solution: Many wanted a final line, and former Nazis still sat in offices.
-- Explanation: Suppression and the influence of former Nazis explain the late reckoning.
+  - ✓ Many wanted to leave the past alone, and former Nazis were back in offices. – So prosecution only moved forward again with the Central Office and the Auschwitz trial.
+  - ✗ The victorious powers had banned German courts from holding such trials in the 1950s. – There was no such ban in the 1950s. German courts were allowed to hold these trials.
+  - ✗ There were too few files and witnesses to prove the crimes. – There were many files and witnesses. They only had to be sought and heard.
+  - ✗ The federal government held that the crimes were a matter for the victorious powers alone. – That was not the point. Many wanted to forget, and former Nazis had influence again.
+- Solution: Many wanted to leave the past alone, and former Nazis were back in offices.
+- Explanation: Because many wanted to forget and former Nazis had influence, many crimes were only dealt with late.
 - Link: [../?via=tutor#warum-spaet](../?via=tutor#warum-spaet)
 
 ### Exercise weg-des-westens
 
 - Task: Put the Federal Republic's path in dealing with the Nazi past in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The Allies screen Nazis, 2. Many want to draw a final line, 3. The Auschwitz trial in Frankfurt begins, 4. Young people question their parents and grandparents
-- Explanation: First denazification, then the silence of the 1950s, then the trial from 1963 and the questions of the young around 1968.
+- Solution: 1. The victorious powers screen Nazis, 2. Many call for a line under the past, 3. The Auschwitz trial in Frankfurt begins, 4. Young people question their parents and grandparents
+- Explanation: First came denazification, then the call to draw a line in the 1950s, then the trial from 1963 and around 1968 the questions of the young.
 - Link: [../?via=tutor#weg-des-westens](../?via=tutor#weg-des-westens)
 
 ### Exercise ost-west
@@ -109,10 +119,10 @@ Account: dealing with the Nazi period in east and west (a summary made for this 
 - Task: Both states said they were drawing lessons from the Nazi period. What set the GDR apart?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It blamed capitalism and put the communist resistance in the foreground. – That relieved the state of its own responsibility.
-  - ✗ It was the first to pay compensation to Israel and all survivors. – The 1952 agreement was made by the Federal Republic.
-  - ✗ It left the Nazi period out of school lessons altogether. – In the GDR it was taught, but with the SED's reading.
-  - ✗ It saw the guilt in all Germans equally. – The state doctrine saw the guilt in capitalism, not in all.
+  - ✓ It blamed capitalism and put the communist resistance in the foreground. – In this way the state pushed its own responsibility away.
+  - ✗ It was the first state to pay compensation to Israel and to Jewish survivors. – The Federal Republic made the 1952 agreement. The GDR did not pay.
+  - ✗ It left the Nazi period out of school lessons and asked no questions about it. – In the GDR it was taught, but with the SED's reading.
+  - ✗ It blamed all Germans equally, including its own citizens. – The state doctrine blamed capitalism, not all Germans.
 - Solution: It blamed capitalism and put the communist resistance in the foreground.
-- Explanation: Anti-fascism was state doctrine and also served to legitimise the SED.
+- Explanation: Anti-fascism was state doctrine. It was also meant to justify the rule of the SED.
 - Link: [../?via=tutor#ost-west](../?via=tutor#ost-west)

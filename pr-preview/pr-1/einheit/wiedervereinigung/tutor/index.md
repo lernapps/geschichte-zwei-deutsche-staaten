@@ -39,17 +39,21 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Deutsche Wiedervereinigung“
 
-Die Schritte zur deutschen Einheit am 3. Oktober 1990 beschreiben, mit dem Zwei-plus-Vier-Vertrag, einem Rückblick und Fragen an Zeitzeugen.
+Die Schritte zur deutschen Einheit am 3. Oktober 1990 beschreiben, den Zwei-plus-Vier-Vertrag kennenlernen, zurückblicken und Fragen an Zeitzeugen stellen.
 
 ### Katrin und Anke am Brandenburger Tor
 
 **Leitfrage: Wie kam es von der offenen Grenze im November 1989 zur Einheit am 3. Oktober 1990, und wer musste zustimmen?**
 
-Am 3. Oktober 1990 treffen sich Katrin und Anke (beide erfunden, beide 40) in Berlin. Sie stehen am Brandenburger Tor. Katrin sagt: „Jetzt sind wir ein Land.“ Anke antwortet: „Und morgen fange ich an zu bewerben, weil mein Betrieb schließt.“
+Am 3. Oktober 1990 treffen sich Katrin und Anke (beide erfunden, beide 40) in Berlin. Sie stehen am Brandenburger Tor. Katrin sagt: „Jetzt sind wir ein Land.“ Anke freut sich, aber sie hat auch Sorgen: „Und morgen fange ich an, mich zu bewerben, weil mein Betrieb schließt. Er kann mit den Firmen im Westen nicht mithalten.“
+
+Was änderte sich am 3. Oktober 1990 auf der Landkarte? Vergleiche beide Stände.
 
 Interaktiv: Karte von Deutschland in zwei Ständen: bis 1990 die Bundesrepublik und die DDR, seit dem 3. Oktober 1990 ein vereintes Deutschland.
 
 ### Drei Quellen zur Einheit
+
+Was bedeutete die Einheit, und wer musste ihr zustimmen? Schau dir dazu drei Quellen an: einen Satz von Willy Brandt, einen Vertrag und ein Foto. Brandt hielt am 10. November 1989 eine Rede am Rathaus Schöneberg in West-Berlin. Am selben Tag sprach er mit dem Radiosender SFB. Aus diesem Interview stammt der Satz. Zu jeder gehört ein Quellenkärtchen.
 
 > Jetzt sind wir in einer Situation, in der wieder zusammenwächst, was zusammengehört.
 >
@@ -61,23 +65,23 @@ Quellenkärtchen zu Brandts Satz (Westsicht):
 - Wer? | Willy Brandt, früherer Bundeskanzler
 - Wann? | 10. November 1989, einen Tag nach dem Mauerfall
 - Für wen? | Für Radiohörer
-- Warum? | Er ordnete den Tag ein
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit
+- Warum? | Er wollte erklären, was der Tag bedeutete
+- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Für das Jahr 1989 ein Überrest aus der Zeit
 
 > Das vereinte Deutschland wird die Gebiete der Bundesrepublik Deutschland, der Deutschen Demokratischen Republik und ganz Berlins umfassen. Seine Außengrenzen werden die Grenzen der Deutschen Demokratischen Republik und der Bundesrepublik Deutschland sein und werden am Tage des Inkrafttretens dieses Vertrags endgültig sein.
 >
-> – BRD, DDR, Frankreich, Vereinigtes Königreich, UdSSR, USA, Zwei-plus-Vier-Vertrag, Artikel 1, 12. September 1990
+> – Bundesrepublik, DDR, Frankreich, Großbritannien, Sowjetunion, USA, Zwei-plus-Vier-Vertrag, Artikel 1, 12. September 1990
 
 Quellenkärtchen zum Zwei-plus-Vier-Vertrag:
 - Frage | Antwort
-- Was? | Der erste Artikel eines völkerrechtlichen Vertrags
+- Was? | Der erste Artikel eines Vertrags zwischen Staaten
 - Wer? | Die beiden deutschen Staaten und die vier Siegermächte des Zweiten Weltkriegs
 - Wann? | 12. September 1990
 - Für wen? | Für die Regierungen der Welt und die Bevölkerung
-- Warum? | Er legte die Grenzen des vereinten Deutschland fest
+- Warum? | Die Staaten wollten die Grenzen des vereinten Deutschland festlegen
 - Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit, ein amtlicher Text
 
-Bild: Offiziere in verschiedenen Uniformen und zwei Herren im Anzug gehen über das Kopfsteinpflaster eines Schlosshofs, links Militärkapelle, rechts angetretene Soldaten. Bildunterschrift: Verabschiedung der westlichen Stadtkommandanten vor Schloss Charlottenburg, 1990, im Zusammenhang mit der Deutschen Einheit (genaues Datum ungeklärt).
+Bild: Offiziere in verschiedenen Uniformen und zwei Herren im Anzug gehen über das Kopfsteinpflaster eines Schlosshofs, links Militärkapelle, rechts angetretene Soldaten. Bildunterschrift: Die Stadtkommandanten befehligten die Truppen der westlichen Siegermächte in Berlin. Mit der Einheit endete ihre Aufgabe, deshalb wurden sie 1990 vor Schloss Charlottenburg verabschiedet (genaues Datum ungeklärt).
 
 Quellenkärtchen zum Foto der Abschiedszeremonie:
 - Frage | Antwort
@@ -90,11 +94,23 @@ Quellenkärtchen zum Foto der Abschiedszeremonie:
 
 ### Die Schritte zur Einheit
 
-Am 18. März 1990 fand in der DDR die erste freie Wahl zur Volkskammer statt. Am 1. Juli 1990 kam die D-Mark in die DDR. Das war die **Währungsunion**. Am 31. August 1990 schlossen beide Staaten den Einigungsvertrag. Dazu mussten auch die vier Siegermächte zustimmen, denn sie hatten seit 1945 Rechte in Deutschland. Das regelte der **Zwei-plus-Vier-Vertrag** vom 12. September 1990: Die beiden deutschen Staaten verhandelten mit USA, Sowjetunion, Großbritannien und Frankreich. Die Grenzen wurden bestätigt. Die Grenze zu Polen wurde im November 1990 in einem eigenen Vertrag festgeschrieben. Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei.
+Nach dem Fall der Mauer wollten viele Menschen in der DDR frei leben und so gut wie im Westen. Am 18. März 1990 wählten sie zum ersten Mal frei ihr Parlament, die Volkskammer. Die meisten stimmten für Parteien, die eine schnelle Einheit wollten.
 
-**Westsicht und Ostsicht:** Im Westen feierten viele die Einheit, sorgten sich aber um Kosten. Im Osten verbanden viele die Einheit mit Freiheit und Reisen, aber auch mit Betriebsschließungen und Arbeitslosigkeit.
+Noch gingen viele in den Westen. Am 1. Juli 1990 kam deshalb die D-Mark, das Geld der Bundesrepublik, in die DDR. Das war die **Währungsunion**.
+
+Auch die Bundesregierung wollte die Einheit, denn sie war seit Langem ihr Ziel. Am 31. August 1990 schlossen beide deutschen Staaten den Einigungsvertrag. Er regelte, wie aus zwei Staaten einer werden sollte.
+
+Die Deutschen konnten das aber nicht allein entscheiden. Die vier Siegermächte des Zweiten Weltkriegs, die USA, die Sowjetunion, Großbritannien und Frankreich, hatten seit 1945 Rechte in Deutschland. Außerdem wollten die Nachbarn sicher sein, dass ein größeres Deutschland keine Grenzen verschiebt. Deshalb verhandelten die beiden deutschen Staaten mit den vier Mächten. Am 12. September 1990 unterschrieben alle sechs den **Zwei-plus-Vier-Vertrag**. Er bestätigte die Grenzen. Für Polen war die gemeinsame Grenze besonders wichtig. Sie wurde im November 1990 in einem eigenen Vertrag festgeschrieben.
+
+Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei.
+
+**Westsicht:** Viele feierten die Einheit, sorgten sich aber um die Kosten.
+
+**Ostsicht:** Viele freuten sich über Freiheit und Reisen. Zugleich konnten viele Betriebe im Wettbewerb mit dem Westen nicht mithalten. Sie schlossen, und viele Menschen verloren ihre Arbeit.
 
 - **Zwei-plus-Vier-Vertrag**: Der Vertrag von 1990, in dem die vier Siegermächte der Einheit zustimmten und die Grenzen des vereinten Deutschland anerkannt wurden.
+
+Worin unterschieden sich die beiden Staaten bis 1990? Die Tabelle fasst zusammen, was du in den Kapiteln verglichen hast.
 
 Rückblick: Vergleichstabelle Ost – West:
 - Merkmal | Westen | Osten
@@ -102,7 +118,6 @@ Rückblick: Vergleichstabelle Ost – West:
 - Politik | Demokratie | SED-Diktatur
 - Alltag | Viel Auswahl | Sicherheit und Mangel
 - Jugend | Freie Vereine | Pioniere und FDJ
-- Schwäche | Ungleichheit und Arbeitslosigkeit | Mangel und Zwang
 
 ### Übung
 
@@ -116,7 +131,9 @@ Rückblick: Vergleichstabelle Ost – West:
 
 ### Fragen an Zeitzeugen entwickeln
 
-**Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**: lebendig, aber persönlich. Eine gute Frage ist offen und gibt die Antwort nicht vor. Veröffentlichte Gespräche findest du im Zeitzeugenportal. Frage vor einem eigenen Gespräch, ob du mitschreiben darfst.
+**Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**. Sie erzählen lebendig, aber aus der Sicht einer einzelnen Person.
+
+Eine gute Frage ist offen: Sie legt die Antwort nicht in den Mund. Veröffentlichte Gespräche findest du im Zeitzeugenportal. Führst du selbst ein Gespräch, frage vorher, ob du mitschreiben darfst.
 
 - Aufgabe `fragen` (unten)
 
@@ -124,22 +141,28 @@ Rückblick: Vergleichstabelle Ost – West:
 
 ### Was bleibt heute?
 
-Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. Die Gedenkstätte Berliner Mauer an der Bernauer Straße erinnert an die Teilung. Betroffene können ihre Stasi-Akten im Stasi-Unterlagen-Archiv einsehen. Das Grundgesetz sichert in Artikel 1 die Würde jedes Menschen und in Artikel 5 die Meinungsfreiheit. In der DDR wurde Kritik an der SED faktisch nicht geduldet.
+Die Teilung ist vorbei, aber an sie wird weiter erinnert. Der **3. Oktober** ist als Tag der Deutschen Einheit ein Feiertag. Bis 1990 hieß in der Bundesrepublik ein anderer Feiertag ähnlich: Der 17. Juni war der „Tag der deutschen Einheit“. Die Gedenkstätte Berliner Mauer an der Bernauer Straße erinnert an die Teilung. Wen die Stasi überwacht hat, der kann seine Akte im Stasi-Unterlagen-Archiv lesen.
+
+Heute schützt das Grundgesetz in ganz Deutschland die Würde jedes Menschen (Artikel 1) und die Meinungsfreiheit (Artikel 5). In der DDR dagegen duldete die SED praktisch keine Kritik.
+
+- Aufgabe `lage-1989` (unten)
+
+- Aufgabe `von-aussen` (unten)
 
 ### Aufgabe schritte
 
 - Aufgabe: Bring die Schritte zur Einheit in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Die erste freie Volkskammerwahl in der DDR, 2. Die D-Mark kommt in die DDR, 3. Beide deutschen Staaten schließen den Einigungsvertrag, 4. Die Siegermächte stimmen im Zwei-plus-Vier-Vertrag zu, 5. Die DDR tritt der Bundesrepublik bei
-- Erklärung: 18. März, 1. Juli, 31. August, 12. September, 3. Oktober 1990.
+- Erklärung: Alles geschah 1990: am 18. März, 1. Juli, 31. August, 12. September und 3. Oktober.
 - Link: [../?via=tutor#schritte](../?via=tutor#schritte)
 
 ### Aufgabe warum-vier
 
-- Aufgabe: Der Zwei-plus-Vier-Vertrag hat zwei deutsche Staaten und vier Siegermächte als Vertragspartner. Warum brauchte man die vier Mächte?
+- Aufgabe: Den Zwei-plus-Vier-Vertrag unterschrieben zwei deutsche Staaten und vier Siegermächte. Warum brauchte man die vier Mächte?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie hatten seit 1945 Rechte in Deutschland, die erst ein Vertrag beenden konnte. – Ohne ihre Zustimmung wäre die Einheit nicht völkerrechtlich abgesichert gewesen.
+  - ✓ Sie hatten seit 1945 Rechte in Deutschland, die erst ein Vertrag beenden konnte. – Ohne ihr Ja hätten andere Staaten die Einheit nicht anerkennen müssen.
   - ✗ Sie sollten über die neue Verfassung entscheiden. – Die Verfassung regelten die Deutschen selbst.
   - ✗ Sie mussten Deutschland in vier neue Besatzungszonen teilen. – Im Gegenteil: Die Besatzungsrechte endeten.
   - ✗ Sie zahlten die Kosten der Einheit. – Die Kosten trug Deutschland.
@@ -149,15 +172,15 @@ Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. Die Gedenkst
 
 ### Aufgabe brandt-quelle
 
-- Aufgabe: Der Satz „Jetzt wächst zusammen, was zusammengehört“ wird oft Brandts Rede am Rathaus Schöneberg zugeschrieben. Brandt sagte den Satz in einem Radiointerview am Tag nach dem Mauerfall. Was folgt für deine Quellenarbeit?
+- Aufgabe: Berühmt ist Brandts kurzer Satz „Jetzt wächst zusammen, was zusammengehört“. Viele glauben, er stamme aus seiner Rede am Rathaus Schöneberg. Belegt ist aber nur das Radiointerview. Dort sagte er wörtlich: „Jetzt sind wir in einer Situation, in der wieder zusammenwächst, was zusammengehört.“ Was lernst du daraus für die Arbeit mit Quellen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Du prüfst, in welchem Text der Satz wirklich steht, und nennst den Fundort. – Die Stiftung belegt den Satz im Interview, nicht in der Rede.
+  - ✓ Du prüfst, in welchem Text der Satz wirklich steht, und nennst den Fundort. – Die Brandt-Stiftung weist den Satz im Interview nach, nicht in der Rede.
   - ✗ Du nimmst die bekannteste Zuschreibung, denn sie wird oft wiederholt. – Bekannt heißt nicht belegt.
-  - ✗ Du lässt den Satz weg, weil Zitate aus dem Fernsehen unsicher sind. – Mit Belegen sind Zitate sicher nutzbar.
-  - ✗ Du schreibst ihn beiden Auftritten zu, weil Brandt ähnlich sprach. – Das wäre unrichtig, wenn er nur in einem steht.
+  - ✗ Du lässt den Satz weg, weil Zitate aus dem Fernsehen unsicher sind. – Wenn ein Zitat nachgewiesen ist, kannst du es verwenden.
+  - ✗ Du schreibst ihn beiden Auftritten zu, weil Brandt ähnlich sprach. – Das wäre falsch, wenn er nur an einer Stelle belegt ist.
 - Lösung: Du prüfst, in welchem Text der Satz wirklich steht, und nennst den Fundort.
-- Erklärung: Ein Zitat ist erst dann belegt, wenn du den Text mit dem Wortlaut kennst.
+- Erklärung: Ein Zitat ist erst belegt, wenn du den Text kennst, in dem es wörtlich steht.
 - Link: [../?via=tutor#brandt-quelle](../?via=tutor#brandt-quelle)
 
 ### Aufgabe sichten
@@ -165,12 +188,12 @@ Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. Die Gedenkst
 - Aufgabe: Was erlebten Menschen in Ost und West bei der Einheit unterschiedlich? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele im Osten verbanden Freiheit mit der Sorge um den Arbeitsplatz. – Viele Betriebe schlossen.
+  - ✓ Viele im Osten freuten sich über die Freiheit und bangten um ihre Arbeit. – Viele Betriebe schlossen.
   - ✓ Viele im Westen sorgten sich um die Kosten der Einheit. – Die Einheit kostete viel Geld.
-  - ✗ Die meisten im Osten wünschten sich die DDR zurück. – Die Meinungen waren sehr verschieden, viele wollten die Einheit.
+  - ✗ Die meisten im Osten wünschten sich die DDR zurück. – Die Meinungen waren sehr verschieden, und viele hatten die Einheit gewollt.
   - ✗ Die meisten im Westen lehnten die Einheit ab. – Viele feierten sie und stimmten zu.
-- Lösung: Viele im Osten verbanden Freiheit mit der Sorge um den Arbeitsplatz.; Viele im Westen sorgten sich um die Kosten der Einheit.
-- Erklärung: Erfahrungen unterschieden sich auch innerhalb von Ost und West.
+- Lösung: Viele im Osten freuten sich über die Freiheit und bangten um ihre Arbeit.; Viele im Westen sorgten sich um die Kosten der Einheit.
+- Erklärung: Auch im Osten selbst und im Westen selbst erlebten die Menschen die Einheit verschieden.
 - Link: [../?via=tutor#sichten](../?via=tutor#sichten)
 
 ### Aufgabe fragen
@@ -178,24 +201,49 @@ Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. Die Gedenkst
 - Aufgabe: Welche Fragen eignen sich für ein Gespräch mit jemandem, der den 9. November 1989 erlebt hat? Wähle alle geeigneten.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wie haben Sie den Abend des 9. November 1989 erlebt? – Eine offene Frage lässt der Person Raum zum Erzählen.
-  - ✗ Das war doch ein Glück für alle, oder? – Eine Suggestivfrage legt die Antwort nahe.
-  - ✓ Woran erinnern Sie sich noch genau, und woran nicht mehr? – Sie macht die Grenzen der Erinnerung sichtbar.
-  - ✗ Wie viele Menschen standen genau am Grenzübergang? – Für genaue Zahlen sind andere Quellen besser.
+  - ✓ Wie haben Sie den Abend des 9. November 1989 erlebt? – Diese offene Frage lässt der Person Raum zum Erzählen.
+  - ✗ Das war doch ein Glück für alle, oder? – Diese Frage legt die Antwort schon in den Mund.
+  - ✓ Woran erinnern Sie sich noch genau, und woran nicht mehr? – So erfährst du, wo die Erinnerung unsicher ist.
+  - ✗ Wie viele Menschen standen genau am Grenzübergang? – Eine einzelne Person kann die Menge kaum gezählt haben.
   - ✓ Was bedeutete dieser Tag danach für Ihr eigenes Leben? – Sie fragt nach der persönlichen Folge.
 - Lösung: Wie haben Sie den Abend des 9. November 1989 erlebt?; Woran erinnern Sie sich noch genau, und woran nicht mehr?; Was bedeutete dieser Tag danach für Ihr eigenes Leben?
-- Erklärung: Gute Fragen sind offen, erzählend und nicht wertend.
+- Erklärung: Gute Fragen sind offen, laden zum Erzählen ein und bewerten nicht.
 - Link: [../?via=tutor#fragen](../?via=tutor#fragen)
 
 ### Aufgabe zeitzeugen-quelle
 
-- Aufgabe: Eine Zeitzeugin erzählt den 9. November 1989 anders, als es in einem Lehrbuch steht. Was machst du?
+- Aufgabe: Eine Zeitzeugin erzählt vom 9. November 1989 etwas anderes, als in einem Lehrbuch steht. Was machst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ich nehme beides ernst und suche weitere Quellen. – Erinnerung ist persönlich und kann sich irren, das Lehrbuch ist eine Darstellung.
+  - ✓ Ich nehme beides ernst und suche weitere Quellen. – Die Erinnerung ist eine Quelle und kann sich irren. Das Lehrbuch ist eine Darstellung, also später darüber geschrieben.
   - ✗ Ich glaube der Zeitzeugin, weil sie dabei war, und prüfe nichts weiter. – Auch Zeitzeugen sehen nur einen Ausschnitt.
   - ✗ Ich glaube dem Lehrbuch, weil es geprüft wurde, und prüfe nichts weiter. – Auch ein Lehrbuch kann Fehler haben und lässt vieles weg.
   - ✗ Ich lege beides zur Seite, weil sich die Quellen widersprechen. – Gerade der Widerspruch zeigt, was du prüfen musst.
 - Lösung: Ich nehme beides ernst und suche weitere Quellen.
-- Erklärung: Zeitzeugen und Darstellungen ergänzen einander und werden miteinander verglichen.
+- Erklärung: Zeitzeugen und Lehrbuch ergänzen einander. Deshalb vergleichst du sie.
 - Link: [../?via=tutor#zeitzeugen-quelle](../?via=tutor#zeitzeugen-quelle)
+
+### Aufgabe lage-1989
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage in der DDR im Herbst 1989 war und was die Menschen dazu brachte, auf die Straße zu gehen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Menschen durften nicht frei reisen und wählen, die Stasi überwachte sie, und oft fehlten Waren. Quelle: [/einheit/friedliche-revolution/#erklaerung](../../../einheit/friedliche-revolution/#erklaerung)
+  - P2 (Inhalt) Viele verließen das Land. Wer blieb, forderte Reformen, die die SED ablehnte. Quelle: [/einheit/friedliche-revolution/#erklaerung](../../../einheit/friedliche-revolution/#erklaerung)
+  - P3 (Inhalt) Gorbatschows Zusage der Wahlfreiheit machte Hoffnung, dass keine sowjetischen Panzer kommen. Quelle: [/einheit/umbruch-osteuropa/#erklaerung](../../../einheit/umbruch-osteuropa/#erklaerung)
+  - P4 (Form) Ganze Sätze mit Begründung (weil, deshalb)
+- Musterantwort: Im Herbst 1989 waren viele Menschen in der DDR unzufrieden, weil sie nicht frei reisen und wählen durften, die Stasi sie überwachte und oft Waren fehlten. Als Ungarn die Grenze öffnete, gingen Zehntausende fort. Wer blieb, wollte, dass sich im eigenen Land etwas ändert. Die SED lehnte Reformen ab. Weil Gorbatschow Wahlfreiheit versprochen hatte, konnten die Menschen hoffen, dass keine sowjetischen Panzer kommen. Deshalb gingen sie auf die Straße, und als es am 9. Oktober in Leipzig friedlich blieb, trauten sich immer mehr.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-1989](../?via=tutor#lage-1989)
+
+### Aufgabe von-aussen
+
+- Aufgabe: Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten?
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Sowjetunion: Hätte sie weiter mit Panzern gedroht, hätten sich wohl weniger Menschen auf die Straße getraut. Quelle: [/einheit/umbruch-osteuropa/#erklaerung](../../../einheit/umbruch-osteuropa/#erklaerung)
+  - P2 (Inhalt) Ungarn: Ohne die offene Grenze hätten viel weniger Menschen fliehen können, und der Druck auf die SED wäre kleiner gewesen. Quelle: [/einheit/friedliche-revolution/#erklaerung](../../../einheit/friedliche-revolution/#erklaerung)
+  - P3 (Form) Ganze Sätze mit Begründung (weil, deshalb)
+- Musterantwort: Hätte die Sowjetunion wie 1953 Panzer geschickt oder damit gedroht, wären wohl viele aus Angst zu Hause geblieben. Hätte Ungarn seine Grenze nicht geöffnet, hätten viel weniger Menschen fliehen können. Dann wäre der Druck auf die SED kleiner gewesen. Ob die Menschen dann wirklich geschwiegen hätten, kann niemand sicher sagen, denn ihre Unzufriedenheit wäre geblieben.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#von-aussen](../?via=tutor#von-aussen)

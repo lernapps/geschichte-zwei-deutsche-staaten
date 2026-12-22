@@ -39,17 +39,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Umgang mit der NS-Vergangenheit“
 
-Vergleichen, wie die Bundesrepublik und die DDR mit der NS-Vergangenheit umgingen.
+Vergleichen, wie und warum die Bundesrepublik und die DDR verschieden mit der NS-Vergangenheit umgingen.
 
 ### Eine Frage am Küchentisch
 
-**Leitfrage: Wie gingen die Bundesrepublik und die DDR mit der NS-Zeit um, und was blieb dabei ungesagt?**
+**Leitfrage: Wie gingen die Bundesrepublik und die DDR mit der NS-Zeit um, und warum so?**
 
-Katrin (erfunden) ist 16. In der Schule hat sie über die NS-Zeit gelernt. Beim Abendessen fragt sie ihren Großvater, was er damals gemacht hat. Er legt die Gabel hin: „Davon sprechen wir nicht.“ Dieses Schweigen gab es in vielen Familien. Dieses Gespräch ist erfunden, aber die Forschung beschreibt solches Schweigen für viele Familien.
+Katrin (erfunden) ist 16. In der Schule hat sie über die NS-Zeit gelernt, also über die Zeit des Nationalsozialismus. Beim Abendessen fragt sie ihren Großvater, was er damals gemacht hat. Er legt die Gabel hin: „Davon sprechen wir nicht.“ Das Gespräch ist erfunden. Die Forschung zeigt aber, dass in vielen Familien so geschwiegen wurde.
 
 ### Zwei Wege im Vergleich
 
-Darstellung: Umgang mit der NS-Zeit in Ost und West (eine Zusammenfassung dieser App):
+Hier geht es darum, wie Ost und West mit der NS-Vergangenheit umgingen. Die Tabelle beantwortet drei Fragen: Wie erklärte jeder Staat die NS-Zeit? Wie wurden Täter vor Gericht gebracht? Was geschah mit den Opfern? Die Gründe dafür liest du im nächsten Abschnitt.
+
+Umgang mit der NS-Zeit in Ost und West:
 - Frage | Westen | Osten
 - Deutung | Schuld und Verantwortung der Deutschen | Antifaschismus als Staatslehre
 - Prozesse | Früh, dann Pause, ab 1958 wieder | Früh, aber politisch gelenkt
@@ -57,11 +59,19 @@ Darstellung: Umgang mit der NS-Zeit in Ost und West (eine Zusammenfassung dieser
 
 ### Schweigen, Prozesse, Staatslehre
 
-**Westen:** Die Alliierten hatten nach 1945 viele Nationalsozialisten überprüft (**Entnazifizierung**). In den 1950er-Jahren wollten viele einen **Schlussstrich** ziehen, also nicht mehr darüber reden. Nicht wenige frühere Nationalsozialisten arbeiteten wieder in Behörden, Gerichten und Firmen. Das war auch **Wiedergutmachung**: Die Bundesrepublik zahlte seit 1952 mit dem Luxemburger Abkommen Geld an Israel und an eine Organisation jüdischer Verfolgter, später auch Entschädigung an einzelne Überlebende. Seit 1958 sammelte die Zentrale Stelle in Ludwigsburg Beweise gegen NS-Täter. Der **Frankfurter Auschwitz-Prozess** von 1963 bis 1965 machte den Massenmord vor Gericht öffentlich.
+**Westen: Überprüfung und Schlussstrich.** Nach 1945 überprüften die Siegermächte viele Menschen: Wer hatte bei den Nationalsozialisten mitgemacht? Das hieß **Entnazifizierung**. In den ersten Jahren nach dem Krieg standen auch NS-Täter vor Gericht, viele vor Gerichten der Siegermächte. In den 1950er-Jahren wollten viele Deutsche davon nichts mehr hören. Manche hatten selbst mitgemacht. Viele wollten nach vorn schauen und ihr Land wieder aufbauen. Sie forderten einen **Schlussstrich**: Die Vergangenheit sollte erledigt sein.
 
-**Osten:** Die DDR nannte sich einen **antifaschistischen** Staat. Sie sah sich als Erbe des Widerstands, vor allem des kommunistischen. Die Schuld suchte die SED beim Kapitalismus. Die DDR zahlte weder Israel noch jüdischen Überlebenden Wiedergutmachung. Das entlastete die Menschen in der DDR, auch frühere Mitläufer. Die Verfolgung der Jüdinnen und Juden trat dabei zurück.
+**Westen: Alte Nationalsozialisten in neuen Ämtern.** Auch deshalb durften nicht wenige frühere Nationalsozialisten wieder in Behörden, Gerichten und Firmen arbeiten. Auch die Regierung meinte, sie brauche ihre Erfahrung. Das hatte Folgen: Gerichte verfolgten in dieser Zeit nur noch wenige NS-Verbrechen.
 
-**Merke:** In beiden Staaten blieb etwas ungesagt: Im Westen schwiegen viele, und die Aufarbeitung kam langsam. Im Osten entlastete die Staatslehre die Menschen von Schuld.
+**Westen: Geld für Opfer.** Trotzdem übernahm die Bundesrepublik Verantwortung gegenüber jüdischen Verfolgten. Seit 1952 zahlte sie mit dem Luxemburger Abkommen Geld an Israel und an eine Organisation jüdischer Verfolgter. Später bekamen auch einzelne Überlebende Entschädigung. Diese Zahlungen nannte man **Wiedergutmachung**. Damit bekannte sich der Staat zur Schuld und Verantwortung der Deutschen. Die Regierung wollte auch zeigen, dass man der Bundesrepublik wieder vertrauen konnte. Viele Menschen wollten trotzdem lieber schweigen.
+
+**Westen: Neue Prozesse.** Ab 1958 sammelte die Zentrale Stelle in Ludwigsburg Beweise gegen NS-Täter. Von 1963 bis 1965 lief der **Frankfurter Auschwitz-Prozess**. Er machte den Massenmord vor Gericht öffentlich. Um 1968 fragten dann viele junge Leute ihre Eltern und Großeltern, was sie getan hatten.
+
+**Osten: Staat gegen den Faschismus.** Die DDR nannte sich einen **antifaschistischen** Staat, also einen Staat gegen den Faschismus. Faschismus nannte die SED die Herrschaft der Nationalsozialisten. Der Antifaschismus war **Staatslehre**: eine Meinung, die der Staat allen vorschrieb. Die DDR sah sich als Erbin des Widerstands, vor allem des kommunistischen. NS-Täter kamen auch hier früh vor Gericht, aber die SED lenkte die Prozesse politisch.
+
+**Osten: Schuld beim Kapitalismus.** Im **Kapitalismus** gehören Fabriken und Banken Privatleuten, die damit Gewinn machen wollen. Die SED lehrte: Reiche Fabrikbesitzer haben Hitler geholfen, um mehr zu verdienen. Deshalb sei der Kapitalismus schuld am Nationalsozialismus. Weil die DDR den Kapitalismus abschaffte, fühlte sie sich nicht verantwortlich. Deshalb zahlte sie weder Israel noch jüdischen Überlebenden Wiedergutmachung. Die SED wollte so auch zeigen, dass ihr Staat der bessere deutsche Staat sei. Das entlastete die Menschen in der DDR, auch frühere Mitläufer. Über die Verfolgung der Jüdinnen und Juden wurde dabei weniger gesprochen.
+
+**Merke:** Im Westen wollten viele zunächst nicht mehr über die NS-Zeit reden. Trotzdem zahlte der Staat Wiedergutmachung, und später folgten neue Prozesse. Im Osten gab die SED dem Kapitalismus die Schuld. So mussten sich die Menschen dort kaum nach ihrer eigenen Verantwortung fragen.
 
 - **Antifaschismus (DDR)**: Die Lehre der SED, die DDR sei aus dem Widerstand gegen den Faschismus entstanden und habe seine Wurzeln beseitigt.
 
@@ -77,10 +87,10 @@ Darstellung: Umgang mit der NS-Zeit in Ost und West (eine Zusammenfassung dieser
 
 ### Aufgabe vorgaenge
 
-- Aufgabe: Ordne jedem Vorgang zu, was er für den Umgang mit der NS-Zeit bedeutete.
+- Aufgabe: Ordne jedem Begriff zu, was er für den Umgang mit der NS-Zeit bedeutete.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Luxemburger Abkommen – Zahlungen der Bundesrepublik an Israel; Zentrale Stelle Ludwigsburg – Ermittelte gegen NS-Täter; Frankfurter Auschwitz-Prozess – Machte die Morde in Auschwitz vor Gericht öffentlich; Antifaschismus der DDR – Staatslehre, die Schuld beim Westen sah
-- Erklärung: Drei Vorgänge gehören zum Westen, einer zur Staatslehre des Ostens.
+- Lösung: Luxemburger Abkommen – Zahlungen der Bundesrepublik an Israel; Zentrale Stelle Ludwigsburg – Ermittelte gegen NS-Täter; Frankfurter Auschwitz-Prozess – Machte die Morde in Auschwitz vor Gericht öffentlich; Antifaschismus der DDR – Staatslehre, die dem Kapitalismus die Schuld gab
+- Erklärung: Abkommen, Zentrale Stelle und Auschwitz-Prozess gehören zum Westen. Der Antifaschismus war die Staatslehre im Osten.
 - Link: [../?via=tutor#vorgaenge](../?via=tutor#vorgaenge)
 
 ### Aufgabe warum-spaet
@@ -88,20 +98,20 @@ Darstellung: Umgang mit der NS-Zeit in Ost und West (eine Zusammenfassung dieser
 - Aufgabe: Warum wurden NS-Verbrechen in der Bundesrepublik in den 1950er-Jahren kaum noch verfolgt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele wollten die Zeit ruhen lassen, und frühere Nationalsozialisten saßen noch in Ämtern. – Das bremste die Verfolgung bis zur Zentralen Stelle und zum Auschwitz-Prozess.
-  - ✗ Die Siegermächte hatten deutschen Gerichten solche Prozesse zunächst untersagt. – Die Alliierten hatten selbst Prozesse geführt. Später führten deutsche Gerichte sie.
+  - ✓ Viele wollten die Zeit ruhen lassen, und frühere Nationalsozialisten saßen wieder in Ämtern. – Deshalb ging die Verfolgung erst mit der Zentralen Stelle und dem Auschwitz-Prozess wieder voran.
+  - ✗ Die Siegermächte hatten den deutschen Gerichten in den 1950er-Jahren solche Prozesse verboten. – Ein solches Verbot gab es in den 1950er-Jahren nicht. Deutsche Gerichte durften diese Prozesse führen.
   - ✗ Es gab zu wenige Akten und Zeugen, um die Taten zu belegen. – Es gab viele Akten und Zeugen. Man musste sie nur suchen und hören.
-  - ✗ Die Bundesregierung hielt die Taten für eine Sache der Alliierten. – Darum ging es nicht. Es ging um Verdrängen und um Macht der Täter in Ämtern.
-- Lösung: Viele wollten die Zeit ruhen lassen, und frühere Nationalsozialisten saßen noch in Ämtern.
-- Erklärung: Verdrängen und Einfluss früherer Nationalsozialisten erklären die späte Aufarbeitung.
+  - ✗ Die Bundesregierung hielt die Taten allein für eine Sache der Siegermächte. – Darum ging es nicht. Viele wollten verdrängen, und frühere Nationalsozialisten hatten wieder Einfluss.
+- Lösung: Viele wollten die Zeit ruhen lassen, und frühere Nationalsozialisten saßen wieder in Ämtern.
+- Erklärung: Weil viele verdrängen wollten und frühere Nationalsozialisten Einfluss hatten, wurden viele Verbrechen erst spät aufgearbeitet.
 - Link: [../?via=tutor#warum-spaet](../?via=tutor#warum-spaet)
 
 ### Aufgabe weg-des-westens
 
 - Aufgabe: Bring den Weg der Bundesrepublik im Umgang mit der NS-Zeit in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Alliierten überprüfen Nationalsozialisten, 2. Viele wollen einen Schlussstrich ziehen, 3. Der Auschwitz-Prozess in Frankfurt beginnt, 4. Junge Leute fragen ihre Eltern und Großeltern
-- Erklärung: Zuerst die Entnazifizierung, dann das Schweigen der 1950er, dann der Prozess ab 1963 und die Fragen der Jüngeren um 1968.
+- Lösung: 1. Die Siegermächte überprüfen Nationalsozialisten, 2. Viele fordern einen Schlussstrich, 3. Der Auschwitz-Prozess in Frankfurt beginnt, 4. Junge Leute fragen ihre Eltern und Großeltern
+- Erklärung: Zuerst kam die Entnazifizierung, dann der Ruf nach dem Schlussstrich in den 1950er-Jahren, dann der Prozess ab 1963 und um 1968 die Fragen der Jüngeren.
 - Link: [../?via=tutor#weg-des-westens](../?via=tutor#weg-des-westens)
 
 ### Aufgabe ost-west
@@ -109,10 +119,10 @@ Darstellung: Umgang mit der NS-Zeit in Ost und West (eine Zusammenfassung dieser
 - Aufgabe: Beide Staaten sagten, sie zögen Lehren aus der NS-Zeit. Was unterschied die DDR?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie sah den Kapitalismus als Ursache und stellte den kommunistischen Widerstand heraus. – So entlastete sich der Staat von eigener Verantwortung.
-  - ✗ Sie zahlte als Erste Entschädigung an Israel und an Überlebende im Westen. – Das Abkommen von 1952 schloss die Bundesrepublik.
-  - ✗ Sie ließ die NS-Zeit im Unterricht nur am Rand und ohne Schuldfragen vorkommen. – In der DDR wurde sie gelehrt, aber mit der Deutung der SED.
-  - ✗ Sie sah die Schuld bei einzelnen Tätern und bei der ganzen Gesellschaft. – Die Staatslehre sah die Schuld beim Kapitalismus, nicht bei allen.
-- Lösung: Sie sah den Kapitalismus als Ursache und stellte den kommunistischen Widerstand heraus.
-- Erklärung: Antifaschismus war Staatslehre und diente auch der Legitimation der SED.
+  - ✓ Sie gab dem Kapitalismus die Schuld und stellte den kommunistischen Widerstand heraus. – So schob der Staat die eigene Verantwortung von sich.
+  - ✗ Sie zahlte als erster Staat Entschädigung an Israel und an jüdische Überlebende. – Das Abkommen von 1952 schloss die Bundesrepublik. Die DDR zahlte nicht.
+  - ✗ Sie ließ die NS-Zeit im Unterricht ganz weg und stellte keine Fragen dazu. – In der DDR wurde sie gelehrt, aber mit der Deutung der SED.
+  - ✗ Sie gab allen Deutschen, auch den eigenen Bürgern, gleich viel Schuld. – Die Staatslehre gab dem Kapitalismus die Schuld, nicht allen Deutschen.
+- Lösung: Sie gab dem Kapitalismus die Schuld und stellte den kommunistischen Widerstand heraus.
+- Erklärung: Der Antifaschismus war Staatslehre. Er sollte auch die Herrschaft der SED rechtfertigen.
 - Link: [../?via=tutor#ost-west](../?via=tutor#ost-west)

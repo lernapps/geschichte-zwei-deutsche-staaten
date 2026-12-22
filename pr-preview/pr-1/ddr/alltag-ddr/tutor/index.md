@@ -39,40 +39,48 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Alltag in der DDR“
 
-Das Alltagsleben in der DDR beschreiben: Schule, Freizeit, Arbeit und Konsum, mit Ost- und Westsicht.
+Den Alltag in der DDR beschreiben: Schule, Freizeit, Arbeit und Einkaufen, mit Ost- und Westsicht.
 
 ### Ankes Jugendweihe
 
 **Leitfrage: Wie sah das Leben von Kindern und Erwachsenen in der DDR aus, und was war dabei nicht frei?**
 
-Anke (erfunden) ist 14. Im Frühjahr 1964 nimmt sie an der **Jugendweihe** teil, einer staatlichen Feier, die in der DDR für viele an die Stelle der Konfirmation trat. Ihre Eltern sind nicht begeistert, aber sie wollen keinen Ärger. Anke war Pionierin und ist nun in der FDJ. Ihre Eltern sind beide berufstätig.
+Anke (erfunden) ist 14. Im Frühjahr 1964 nimmt sie an der **Jugendweihe** teil. Das ist eine Feier des Staates, mit der Jugendliche zu den Erwachsenen gezählt werden. In der DDR trat sie für viele an die Stelle der Konfirmation, einer Feier der evangelischen Kirche. Ankes Eltern sind nicht begeistert. Sie machen trotzdem mit, weil sie keinen Ärger wollen.
+
+Als Kind war Anke bei den Pionieren, der Organisation für Kinder. Jetzt ist sie in der FDJ, der Organisation für Jugendliche. Ihre Eltern arbeiten beide.
 
 ### Ein Werksfoto
 
-Bild: Zwei junge Männer, ein Mann und eine Frau sitzen auf Stühlen und schauen auf ein Fernsehgerät in einem Gehäuse. Bildunterschrift: Vier Personen vor einem im Werk gebauten Fernseher, DDR 1953/54.
+Was verrät ein Foto aus einem Betrieb über den Alltag? Hier geht es um einen Fernseher.
+
+Bild: Zwei junge Männer, ein Mann und eine Frau sitzen auf Stühlen und schauen auf ein Fernsehgerät in einem Gehäuse. Bildunterschrift: Vier Menschen vor einem Fernseher, den das Werk gebaut hat, DDR 1953/54.
 
 Quellenkärtchen zum Werksfoto:
 - Frage | Antwort
-- Was? | Ein Foto von Personen vor einem DDR-Fernseher
+- Was? | Ein Foto von Menschen vor einem DDR-Fernseher
 - Wer? | Unbekannter Fotograf des Werks für Fernmeldewesen
 - Wann? | 1953/54
-- Für wen? | Für den Betrieb, als Werksdokumentation
+- Für wen? | Für den Betrieb, um seine Arbeit festzuhalten
 - Warum? | Es zeigt ein Produkt des Werks
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit, aber wohl gestellt (Foto von 1953/54, Szene von 1964: andere Zeit)
+- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Überrest aus der Zeit, aber die Szene wurde wohl für das Foto aufgebaut. Achtung: Es ist rund zehn Jahre älter als Ankes Jugendweihe
 
-### Schule, Arbeit, Konsum
+### Schule, Arbeit, Einkaufen
 
-**Schule und Jugend:** Alle Kinder gingen zehn Jahre in dieselbe Schule. Es gab die Kinderorganisation der **Pioniere** (Jungpioniere und Thälmannpioniere) und danach die Jugendorganisation **FDJ**. Das Fach Staatsbürgerkunde lehrte die Sicht der SED. Wer sich verweigerte, konnte Nachteile bei Studium und Beruf haben.
+**Schule und Jugend:** Die SED wollte Kinder früh für den Staat gewinnen. Alle gingen zehn Jahre lang in dieselbe Art von Schule. Fast alle machten bei den **Pionieren** mit, der Organisation für Kinder (Jungpioniere und Thälmannpioniere). Danach kam die **FDJ** (Freie Deutsche Jugend), die Organisation für Jugendliche. Im Fach Staatsbürgerkunde lernte man die Sicht der SED. Wer nicht mitmachte, bekam vielleicht keinen Studienplatz oder nicht den gewünschten Beruf. Auch die Kirchen standen unter Druck, weil die SED keinen Einfluss neben ihrem eigenen wollte.
 
-**Arbeit:** Fast alle hatten Arbeit, auch die meisten Frauen. Betriebe boten oft Kinderkrippen und Ferienplätze. Das war eine soziale Sicherheit.
+**Arbeit:** Fast alle hatten Arbeit, auch die meisten Frauen. Der Staat brauchte sie als Arbeitskräfte. Deshalb boten viele Betriebe Kinderkrippen an, dazu oft Ferienplätze. Das gab den Familien Sicherheit. In der DDR gab es ein Recht auf Arbeit, aber auch die Pflicht zu arbeiten.
 
-**Wohnen und Konsum:** Mieten und Grundnahrungsmittel waren billig. Dafür fehlten Wohnungen, Autos und vieles aus dem Alltag. Auf ein Auto wie den Trabant wartete man viele Jahre. In Gegenden mit West-Empfang schauten viele Westfernsehen. Man hatte Nischen, etwa den Schrebergarten, wo man unter sich war.
+**Wohnen und Einkaufen:** Mieten und Grundnahrungsmittel wie Brot waren billig, weil der Staat die Preise festlegte. Trotzdem fehlte vieles: Es gab zu wenige Wohnungen, zu wenige Autos und oft auch zu wenige Dinge für jeden Tag. Auf einen Trabant, ein Auto aus der DDR, wartete man viele Jahre.
 
-**Ostsicht und Westsicht:** Die SED sprach von sozialer Sicherheit und Gemeinschaft. Im Westen wurde vor allem der Mangel an Freiheit und Auswahl gesehen. Viele Menschen in der DDR erlebten beides.
+**Freizeit:** Wo man Sender aus dem Westen empfangen konnte, schauten viele Westfernsehen. Viele suchten sich auch einen Ort, an dem der Staat wenig mitredete, etwa einen Schrebergarten, einen kleinen gepachteten Garten am Stadtrand. Dort war man unter sich.
 
-- **Jugendweihe**: Eine staatliche Feier für 14-Jährige in der DDR, die für viele an die Stelle der Konfirmation trat.
+**Ostsicht und Westsicht:** Die SED lobte die soziale Sicherheit und die Gemeinschaft. Im Westen sah man vor allem, dass Freiheit und Auswahl fehlten. Viele Menschen in der DDR erlebten beides.
 
-Vergleichstabelle Ost – West: Alltag und Jugend:
+**Merke:** Der Alltag in der DDR bot Sicherheit bei Arbeit und Miete. Dafür verlangte der Staat, dass man mitmachte, und vieles fehlte.
+
+- **Jugendweihe**: Eine Feier des Staates für 14-Jährige in der DDR, die für viele an die Stelle der Konfirmation trat.
+
+Wie sahen Jugend, Arbeit und Einkaufen in West und Ost aus?:
 - Merkmal | Westen | Osten
 - Jugend | Vereine, Kirchen, Freizeit | Pioniere und FDJ, Kirchen unter Druck
 - Arbeit | Arbeit für die meisten | Recht und Pflicht zur Arbeit
@@ -90,12 +98,16 @@ Vergleichstabelle Ost – West: Alltag und Jugend:
 
 - Aufgabe `sichten` (unten)
 
+- Aufgabe `lage-1953` (unten)
+
+- Aufgabe `anders-1953` (unten)
+
 ### Aufgabe einrichtungen
 
 - Aufgabe: Ordne jede Einrichtung der DDR ihrer Aufgabe zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Pionierorganisation – Kinderorganisation, die in der Schule auftrat; FDJ – Jugendorganisation, in der viele ab 14 mitmachten; Jugendweihe – Staatliche Feier an Stelle der Konfirmation; Staatsbürgerkunde – Unterrichtsfach mit der Sicht der SED
-- Erklärung: Alle vier Einrichtungen banden Kinder früh an den Staat.
+- Lösung: Pionierorganisation – Organisation für Kinder, eng mit der Schule verbunden; FDJ – Organisation für Jugendliche ab 14 Jahren; Jugendweihe – Feier des Staates an Stelle der Konfirmation; Staatsbürgerkunde – Unterrichtsfach mit der Sicht der SED
+- Erklärung: Alle vier sollten junge Menschen früh an den Staat binden.
 - Link: [../?via=tutor#einrichtungen](../?via=tutor#einrichtungen)
 
 ### Aufgabe sicherheit-und-mangel
@@ -103,13 +115,13 @@ Vergleichstabelle Ost – West: Alltag und Jugend:
 - Aufgabe: Was gehörte zum Alltag in der DDR? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Fast alle Erwachsenen, auch die meisten Frauen, hatten Arbeit. – Das war eine Sicherheit, die viele später vermissten.
+  - ✓ Fast alle Erwachsenen, auch die meisten Frauen, hatten Arbeit. – Die sichere Arbeit vermissten viele später.
   - ✗ Ein Auto bekam man im Laden meist nach einer Wartezeit von wenigen Monaten. – Auf einen Trabant wartete man viele Jahre, nicht Monate.
   - ✓ Miete und Grundnahrungsmittel waren billig. – Der Staat legte diese Preise fest.
   - ✓ Wer die Jugendweihe verweigerte, konnte Nachteile erleben. – Das zeigt, wie stark der Staat in den Alltag eingriff.
-  - ✗ Die Schule vermied es, die Sicht der Partei zu lehren. – Staatsbürgerkunde lehrte die Sicht der SED.
+  - ✗ Die Schule hielt die Meinung der Partei aus dem Unterricht heraus. – Staatsbürgerkunde lehrte die Sicht der SED.
 - Lösung: Fast alle Erwachsenen, auch die meisten Frauen, hatten Arbeit.; Miete und Grundnahrungsmittel waren billig.; Wer die Jugendweihe verweigerte, konnte Nachteile erleben.
-- Erklärung: Soziale Sicherheit und Zwang gehörten zusammen.
+- Erklärung: Der Staat gab Sicherheit und verlangte zugleich, dass man mitmachte.
 - Link: [../?via=tutor#sicherheit-und-mangel](../?via=tutor#sicherheit-und-mangel)
 
 ### Aufgabe lebensweg
@@ -117,7 +129,7 @@ Vergleichstabelle Ost – West: Alltag und Jugend:
 - Aufgabe: Bring Ankes Weg durch die Einrichtungen der DDR in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Eintritt in die Pionierorganisation, 2. Jugendweihe, 3. Berufsausbildung, 4. Arbeit im Betrieb
-- Erklärung: Der Staat begleitete das Leben von der Schule bis zum Betrieb.
+- Erklärung: Von der Schule bis zum Betrieb war der Staat immer dabei.
 - Link: [../?via=tutor#lebensweg](../?via=tutor#lebensweg)
 
 ### Aufgabe werksfoto
@@ -125,12 +137,12 @@ Vergleichstabelle Ost – West: Alltag und Jugend:
 - Aufgabe: Das Werksfoto zeigt Menschen vor einem DDR-Fernseher. Was kannst du aus dem Foto allein über den Alltag in der DDR schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dass das Werk Fernseher baute und gestellte Fotos dazu machte – Das Kärtchen nennt: Werksdokumentation, wohl gestellt.
-  - ✗ Dass jede Familie in der DDR 1954 einen Fernseher besaß – Ein Foto eines Werks zeigt kein Vorkommen im ganzen Land.
+  - ✓ Dass das Werk Fernseher baute und gestellte Fotos dazu machte – Das Werk ließ das Foto für sich machen, und die Szene wurde wohl dafür aufgebaut.
+  - ✗ Dass jede Familie in der DDR 1954 einen Fernseher besaß – Ein Foto aus einem Werk sagt nicht, wie viele Familien im ganzen Land einen Fernseher hatten.
   - ✗ Dass die Menschen in der DDR ihren Alltag frei gestalten konnten – Das Foto sagt dazu nichts.
   - ✗ Dass das Fernsehen in der DDR nur aus dem Westen kam – Das Gerät wurde in der DDR gebaut.
 - Lösung: Dass das Werk Fernseher baute und gestellte Fotos dazu machte
-- Erklärung: Ein Foto belegt genau das, was es zeigt, und nicht den ganzen Alltag.
+- Erklärung: Ein Foto zeigt nur einen Ausschnitt, nicht den ganzen Alltag.
 - Link: [../?via=tutor#werksfoto](../?via=tutor#werksfoto)
 
 ### Aufgabe sichten
@@ -139,9 +151,33 @@ Vergleichstabelle Ost – West: Alltag und Jugend:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Viele erlebten Sicherheit bei Arbeit und Miete und zugleich Druck und Mangel. – Beides gehört zum Alltag und zu den Erinnerungen vieler.
-  - ✗ Die meisten Menschen in der DDR waren zufrieden, weil der Staat vieles regelte. – Das übernimmt nur die Deutung der SED.
-  - ✗ Das Leben war wie im Westen, nur mit anderen Namen für die Einrichtungen. – Es gab keine freie Wahl der Organisationen.
-  - ✗ Die meisten Menschen in der DDR litten ständig unter Hunger und Angst. – Das übernimmt nur eine Sicht und passt nicht zu allen Berichten.
+  - ✗ Die meisten Menschen in der DDR waren zufrieden, weil der Staat vieles regelte. – So sah es nur die SED. Der Druck und der Mangel fehlen.
+  - ✗ Das Leben war wie im Westen, nur mit anderen Namen für die Einrichtungen. – Im Westen konnte man Vereine frei wählen. In der DDR gab es nur die Organisationen des Staates für die Jugend.
+  - ✗ Die meisten Menschen in der DDR litten ständig unter Hunger und Angst. – Das sieht nur das Schlechte. Viele erlebten auch Sicherheit.
 - Lösung: Viele erlebten Sicherheit bei Arbeit und Miete und zugleich Druck und Mangel.
-- Erklärung: Ein begründetes Urteil lässt beide Erfahrungen gelten.
+- Erklärung: Ein faires Urteil nennt beides: die Sicherheit und den Zwang.
 - Link: [../?via=tutor#sichten](../?via=tutor#sichten)
+
+### Aufgabe lage-1953
+
+- Aufgabe: Zum Schluss denkst du noch einmal an den Aufstand von 1953. Beschreibe in eigenen Worten, wie die Lage in der DDR im Juni 1953 war und was die Menschen dazu brachte, gegen die Regierung aufzustehen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Arbeiter sollten für denselben Lohn mehr arbeiten. Quelle: [/ddr/aufstand-17-juni/#erklaerung](../../../ddr/aufstand-17-juni/#erklaerung)
+  - P2 (Inhalt) Die Unzufriedenheit ging über die Arbeitsnormen hinaus: Viele wollten den Rücktritt der Regierung und freie Wahlen. Quelle: [/ddr/aufstand-17-juni/#erklaerung](../../../ddr/aufstand-17-juni/#erklaerung)
+  - P3 (Form) Ganze Sätze, die zeigen, wie alles zusammenhängt (weil, deshalb).
+- Musterantwort: 1953 fehlte es in der DDR an Geld und an vielen Waren. Deshalb verlangte die Regierung von den Arbeitern mehr Arbeit für denselben Lohn. Viele waren schon vorher unzufrieden, und nun protestierten sie. Weil auch die Rücknahme der höheren Normen ihnen nicht mehr genügte, forderten sie den Rücktritt der Regierung und freie Wahlen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-1953](../?via=tutor#lage-1953)
+
+### Aufgabe anders-1953
+
+- Aufgabe: Was hätte sich von außen ändern müssen, damit die Menschen im Juni 1953 anders gehandelt hätten?
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich nenne eine Änderung bei Arbeit, Lohn oder Versorgung. Quelle: [/ddr/aufstand-17-juni/#erklaerung](../../../ddr/aufstand-17-juni/#erklaerung)
+  - P2 (Inhalt) Ich nenne eine politische Änderung, zum Beispiel freie Wahlen. Quelle: [/ddr/aufstand-17-juni/#erklaerung](../../../ddr/aufstand-17-juni/#erklaerung)
+  - P3 (Form) Ich begründe jede Änderung mit „weil“.
+- Musterantwort: Hätte die Regierung nicht mehr Arbeit für denselben Lohn verlangt und hätte es genug Waren gegeben, wäre der Protest wahrscheinlich nicht so ausgebrochen, weil der Anlass gefehlt hätte. Hätte man die SED in freien Wahlen abwählen können, hätten die Menschen ohne Aufstand etwas ändern können. Dafür hätte aber auch die Sowjetunion freie Wahlen zulassen müssen, weil die SED sich auf ihre Macht stützte. Das sind begründete Vermutungen, keine Tatsachen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#anders-1953](../?via=tutor#anders-1953)

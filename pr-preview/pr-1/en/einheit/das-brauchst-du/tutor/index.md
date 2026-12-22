@@ -43,6 +43,10 @@ Revision: the Cuban Missile Crisis of 1962.
 
 ### Where we are
 
+When does this chapter take place? The timeline shows it.
+
 Interactive: Timeline: this chapter runs from 1969 to unity in 1990. Marked: 1970 Eastern treaties; 1972 Basic Treaty; 1989 Fall of the Wall; 1990 Unity.
 
-Can you do this already? I can describe how the Cuban Missile Crisis of 1962 brought the world to the brink of a nuclear war and how it was resolved. The USA and the Soviet Union faced each other with nuclear missiles. Afterwards both wanted to avoid a repeat of such a near-war. That is the background of the policy of détente, which this chapter takes up first.
+Can you do this already? I can describe how the Cuban Missile Crisis of 1962 brought the world to the brink of a nuclear war and how it was resolved.
+
+Back then the USA and the Soviet Union faced each other with nuclear missiles. Afterwards both wanted to stop war from coming so close again. That is why they talked to each other more again. This policy of **détente** is the first topic of this chapter.

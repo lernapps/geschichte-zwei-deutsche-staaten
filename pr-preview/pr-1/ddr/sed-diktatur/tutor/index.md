@@ -39,44 +39,54 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die SED-Diktatur“
 
-Merkmale der SED-Diktatur beschreiben, zum Beispiel die Überwachung durch die Staatssicherheit.
+Beschreiben, wie die SED in der DDR herrschte, zum Beispiel mit der Überwachung durch die Stasi.
 
 ### Ankes Wahlzettel
 
 **Leitfrage: Wer herrschte in der DDR, und wie sicherte die Partei ihre Macht?**
 
-Anke (erfunden) darf 1967 mit 17 nicht wählen, aber ihre Eltern gehen zur Wahl. Auf dem Zettel steht eine Liste. Wer sie nicht ändern will, faltet den Zettel und wirft ihn ein. Ankes Vater sagt: „Wer in die Kabine geht, fällt auf.“ Die Szene ist erfunden. Dass offenes Ablehnen auffiel, beschreiben Forschung und Zeitzeugen.
+Anke (erfunden) ist 1967 erst 17 und darf noch nicht wählen. Ihre Eltern gehen zur Wahl. Auf dem Wahlzettel steht nur eine Liste mit Namen. Wer mit ihr einverstanden ist, faltet den Zettel und wirft ihn ein. Wer Namen streichen will, muss dafür in die Wahlkabine gehen. Deshalb sagt Ankes Vater: „Wer in die Kabine geht, fällt auf.“
+
+Die Szene ist erfunden. Forschung und Zeitzeugen berichten aber, dass offenes Ablehnen auffiel.
 
 ### Ein Foto aus einem Staatsbetrieb
 
+Wie zeigte sich der Chef der SED den Menschen? Das Foto stammt aus einem Betrieb, der dem Staat gehörte.
+
 Bild: Ein Mann in dunklem Anzug spricht an einem Rednerpult in einer Werkhalle, hinter ihm steht ein weiterer Mann, vorn sitzen Zuhörer. Bildunterschrift: Walter Ulbricht spricht 1954 im Werk für Fernmeldewesen in Berlin-Oberschöneweide. Er war Chef der SED und der mächtigste Mann der DDR.
 
-Quellenkärtchen zum Ulbricht-Foto (SED-Umfeld):
+Quellenkärtchen zum Ulbricht-Foto (aus einem Staatsbetrieb):
 - Frage | Antwort
 - Was? | Ein Foto einer Rede im Betrieb
 - Wer? | Unbekannter Fotograf im Auftrag des staatlichen Werkes
 - Wann? | Januar 1954
 - Für wen? | Für das Werk und die Öffentlichkeit der DDR
-- Warum? | Es zeigt den Parteiführer nah an den Arbeitern
+- Warum? | Es soll zeigen: Der Chef der SED ist den Arbeitern nah
 - Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Tradition: bewusst für die Öffentlichkeit gemacht
 
 ### Partei, Wahlen, Stasi
 
-Die **SED** (Sozialistische Einheitspartei Deutschlands) entstand 1946 aus dem Zusammenschluss von KPD und SPD in der sowjetischen Zone, unter dem Druck der Besatzungsmacht. Sie beanspruchte die Führung in Staat und Gesellschaft, seit 1968 sogar in der Verfassung.
+**Die Partei:** In der DDR herrschte die **SED** (Sozialistische Einheitspartei Deutschlands). Sie entstand 1946 in der sowjetischen Besatzungszone. Dort mussten sich zwei Parteien zusammenschließen, weil die sowjetische Besatzungsmacht Druck machte: die KPD und die SPD. Die KPD war kommunistisch, sie wollte Betriebe und Land in gemeinsames Eigentum überführen und allein führen. Die SPD war sozialdemokratisch, sie wollte Verbesserungen für die Arbeiter durch freie Wahlen erreichen. Die SED war überzeugt, dass nur sie den richtigen Weg in die Zukunft kenne. Deshalb wollte sie Staat und Gesellschaft allein führen. Seit 1968 stand dieser Anspruch sogar in der Verfassung.
 
-- **Wahlen:** Es gab neben der SED weitere Parteien, aber alle standen auf einer **Einheitsliste** der „Nationalen Front“. Die Sitze waren vorher verteilt. Echte Wahl zwischen Parteien gab es nicht.
-- **Zensur:** Zeitungen, Rundfunk und Fernsehen folgten der Parteilinie.
-- **Stasi:** Das Ministerium für Staatssicherheit gab es seit 1950. Es verstand sich als Schutz und Waffe der Partei. Es hatte zehntausende hauptamtliche und mehr als hunderttausend **inoffizielle Mitarbeiter (IM)**: Menschen, die ihre Nachbarn, Kollegen oder Freunde heimlich meldeten. Die Stasi legte über Menschen dicke Akten an. Heute kann jeder seine Akte beim Stasi-Unterlagen-Archiv beantragen.
+**Wahlen:** Die SED wollte ihre Macht nicht durch Wahlen verlieren. Neben ihr gab es zwar weitere Parteien. Doch alle standen gemeinsam auf einer **Einheitsliste** der „Nationalen Front“. Wie viele Sitze jede Partei im Parlament der DDR, der Volkskammer, bekam, stand schon vor der Wahl fest. Zwischen Parteien wählen konnte also niemand. Trotzdem gingen die meisten hin, auch weil sie Nachteile fürchteten.
 
-**Ostsicht und Westsicht:** Die SED nannte die DDR eine sozialistische Demokratie. Westliche Beobachter und viele Menschen in der DDR sprachen von einer Diktatur. Der Grund: Man konnte die Partei nicht abwählen.
+**Zensur:** Kritik sollte sich nicht verbreiten. Deshalb mussten Zeitungen, Rundfunk und Fernsehen berichten, was die Partei wollte.
 
-**Merke:** Eine Stasi-Akte zeigt, wie die Stasi eine Person sah, nicht, wie die Person war.
+**Stasi:** Die SED wollte früh wissen, wer gegen sie war. Dafür gab es seit 1950 das Ministerium für Staatssicherheit, kurz Stasi. Die Stasi verstand sich als Schutz und Waffe der Partei. Sie hatte zehntausende hauptamtliche Mitarbeiter. Dazu kamen mehr als hunderttausend **inoffizielle Mitarbeiter (IM)**: Menschen, die heimlich über Nachbarn, Kollegen oder Freunde berichteten. Manche taten das aus Überzeugung, andere für Vorteile oder unter Druck.
+
+**Akten:** Was die Stasi erfuhr, sammelte sie in Akten. Manche Akten sind sehr dick. Eine Akte zeigt, wie die Stasi einen Menschen sah, und nicht, wie er wirklich war. Heute kann man beim Stasi-Unterlagen-Archiv beantragen, die eigene Akte zu lesen.
+
+**Ostsicht und Westsicht:** Die SED nannte die DDR eine sozialistische Demokratie. Westliche Beobachter und viele Menschen in der DDR nannten sie eine Diktatur, weil man die Partei nicht abwählen konnte.
+
+**Merke:** Die SED sicherte ihre Macht mit Wahlen ohne Auswahl, mit Zensur und mit der Überwachung durch die Stasi.
 
 - **Stasi**: Das Ministerium für Staatssicherheit der DDR: Geheimpolizei und Nachrichtendienst der SED.
 
 - **Inoffizieller Mitarbeiter (IM)**: Ein Mensch, der heimlich für die Stasi über andere berichtete, ohne dort angestellt zu sein.
 
-Vergleichstabelle Ost – West: Politik:
+Die Tabelle stellt die Bundesrepublik und die DDR nebeneinander. In der Bundesrepublik setzen Gesetze der Presse und der Überwachung Grenzen. Kein Gesetz darf dabei die Grundrechte aufheben. „Parteilinie“ heißt: Es gilt, was die Partei vorgibt.
+
+Wer konnte in West und Ost politisch mitbestimmen und kontrollieren?:
 - Merkmal | Westen | Osten
 - Wahlen | Wettbewerb mehrerer Parteien | Einheitsliste, Sitze vorher verteilt
 - Presse | Frei, mit Grenzen | Parteilinie
@@ -96,37 +106,37 @@ Vergleichstabelle Ost – West: Politik:
 
 ### Aufgabe merkmale
 
-- Aufgabe: Welche Merkmale der SED-Diktatur lassen sich beweisen? Wähle alle richtigen.
+- Aufgabe: Was gehörte zur SED-Diktatur? Wähle alle richtigen Aussagen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Wählenden konnten nicht zwischen konkurrierenden Parteien entscheiden. – Die Einheitsliste legte die Sitze vorher fest.
-  - ✗ Die SED musste sich alle vier Jahre in freien Wahlen bewähren. – Es gab keine Wahl zwischen Parteien, die Sitze waren vorher verteilt.
-  - ✓ Die Stasi sammelte mit Hilfe von Mitbürgern Informationen über Menschen. – Das waren die inoffiziellen Mitarbeiter.
-  - ✗ Die Stasi war eine normale Polizei, die nur Verbrechen aufklärte. – Die Stasi überwachte Menschen und sammelte Akten über sie.
+  - ✓ Bei Wahlen konnte niemand zwischen verschiedenen Parteien wählen. – Auf der Einheitsliste standen die Sitze schon vorher fest.
+  - ✗ Die SED musste sich alle vier Jahre in freien Wahlen behaupten. – Es gab keine freien Wahlen. Die Sitze waren vorher verteilt.
+  - ✓ Die Stasi ließ Menschen heimlich von ihren Mitmenschen beobachten. – Das waren die inoffiziellen Mitarbeiter.
+  - ✗ Die Stasi war eine normale Polizei, die nur Verbrechen aufklärte. – Die Stasi überwachte Menschen und legte Akten über sie an. Sie schützte die Macht der SED.
   - ✓ Die SED beanspruchte die Führung in Staat und Gesellschaft. – Seit 1968 stand das sogar in der Verfassung.
-- Lösung: Die Wählenden konnten nicht zwischen konkurrierenden Parteien entscheiden.; Die Stasi sammelte mit Hilfe von Mitbürgern Informationen über Menschen.; Die SED beanspruchte die Führung in Staat und Gesellschaft.
-- Erklärung: Wer Macht nicht abgeben muss und Kritik überwacht, regiert als Diktatur.
+- Lösung: Bei Wahlen konnte niemand zwischen verschiedenen Parteien wählen.; Die Stasi ließ Menschen heimlich von ihren Mitmenschen beobachten.; Die SED beanspruchte die Führung in Staat und Gesellschaft.
+- Erklärung: Eine Partei, die ihre Macht nicht abgeben muss und Kritiker überwacht, herrscht als Diktatur.
 - Link: [../?via=tutor#merkmale](../?via=tutor#merkmale)
 
 ### Aufgabe akte-lesen
 
-- Aufgabe: Stell dir ein erfundenes Beispiel vor: In einer Stasi-Akte steht, ein Nachbar sei „unzuverlässig“. Was weißt du dadurch?
+- Aufgabe: Ein erfundenes Beispiel: In einer Stasi-Akte steht, ein Nachbar sei „unzuverlässig“. Was weißt du dann sicher?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Was die Stasi über den Nachbarn dachte und wissen wollte – Die Akte ist eine Quelle für die Sicht der Stasi.
-  - ✗ Dass der Nachbar gegen den Staat gearbeitet hatte – Die Stasi bewertete oft Haltungen, nicht Taten.
-  - ✗ Dass die meisten Menschen in der DDR ihn so sahen – Eine Akte zeigt die Sicht einzelner Berichtender.
-  - ✗ Dass ein Gericht den Nachbarn verurteilt hatte – Eine Akte ist kein Urteil.
-- Lösung: Was die Stasi über den Nachbarn dachte und wissen wollte
-- Erklärung: Eine Quelle der Stasi sagt zuerst etwas über die Stasi.
+  - ✓ Wie die Stasi den Nachbarn damals einschätzte – Die Akte ist eine Quelle dafür, wie die Stasi dachte.
+  - ✗ Dass der Nachbar gegen den Staat gearbeitet hatte – Die Stasi urteilte oft über Meinungen. Das beweist keine Tat.
+  - ✗ Dass die meisten Menschen in der DDR ihn so sahen – Eine Akte zeigt nur, was die Stasi und ihre Berichterstatter meinten.
+  - ✗ Dass ein Gericht den Nachbarn verurteilt hatte – Eine Akte ist kein Urteil eines Gerichts.
+- Lösung: Wie die Stasi den Nachbarn damals einschätzte
+- Erklärung: Eine Quelle der Stasi verrät vor allem, wie die Stasi dachte.
 - Link: [../?via=tutor#akte-lesen](../?via=tutor#akte-lesen)
 
 ### Aufgabe begriffe
 
 - Aufgabe: Ordne jedem Begriff die passende Erklärung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: SED – Staatspartei, die die Führung beanspruchte; Stasi – Geheimpolizei, die Menschen überwachte; IM – Mensch, der heimlich über andere berichtete; Einheitsliste – Wahlzettel mit vorher verteilten Sitzen
-- Erklärung: Die vier Begriffe beschreiben zusammen, wie die Macht gesichert wurde.
+- Lösung: SED – Partei, die den Staat allein führen wollte; Stasi – Geheimpolizei, die Menschen überwachte; IM – Mensch, der heimlich über andere berichtete; Einheitsliste – Wahlzettel, bei dem die Sitze vorher feststehen
+- Erklärung: Alle vier Begriffe gehören dazu, wie die SED ihre Macht sicherte.
 - Link: [../?via=tutor#begriffe](../?via=tutor#begriffe)
 
 ### Aufgabe aufbau
@@ -139,13 +149,13 @@ Vergleichstabelle Ost – West: Politik:
 
 ### Aufgabe sichten
 
-- Aufgabe: Die SED nannte die DDR eine Demokratie, westliche Politiker nannten sie eine Diktatur. Welche Tatsache stützt die westliche Sicht am besten?
+- Aufgabe: Die SED nannte die DDR eine Demokratie, westliche Beobachter nannten sie eine Diktatur. Welche Tatsache spricht am stärksten für die westliche Sicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine Partei konnte nach der Verfassung nicht abgelöst werden. – Das ist das Kernmerkmal einer Diktatur.
+  - ✓ Die führende Partei konnte nicht abgewählt werden. – In einer Demokratie kann man die Regierenden abwählen.
   - ✗ Der Staat hatte eine Armee und eine Grenzpolizei. – Auch Demokratien haben Armeen und Grenzpolizei.
   - ✗ Der Staat war kleiner und ärmer als die Bundesrepublik. – Das sagt etwas über die Wirtschaft, nicht über die Herrschaft.
   - ✗ Die DDR hatte eine Hauptstadt in Ost-Berlin und einen Parteichef. – Hauptstadt und Parteichef gibt es auch in Demokratien.
-- Lösung: Eine Partei konnte nach der Verfassung nicht abgelöst werden.
-- Erklärung: Eine Diktatur erkennst du daran, wie Macht vergeben und kontrolliert wird.
+- Lösung: Die führende Partei konnte nicht abgewählt werden.
+- Erklärung: Frag bei jedem Staat: Wer bekommt die Macht, und wer kann sie kontrollieren oder wieder nehmen?
 - Link: [../?via=tutor#sichten](../?via=tutor#sichten)

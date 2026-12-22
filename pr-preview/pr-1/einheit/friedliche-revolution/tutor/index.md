@@ -39,15 +39,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Friedliche Revolution 1989“
 
-Beschreiben, wie die Friedliche Revolution in der DDR 1989 zum Fall der Mauer führte, mit drei Quellen.
+Beschreiben, wie die Friedliche Revolution in der DDR 1989 zum Fall der Mauer führte, anhand von drei Quellen.
 
 ### Ankes Montag in Leipzig
 
 **Leitfrage: Wie führte der Protest der Menschen 1989 zum Fall der Mauer?**
 
-Anke (erfunden) ist 39 und lebt in Leipzig. Am Montag, dem 9. Oktober 1989, geht sie nach der Arbeit durch die Stadt. Überall stehen Polizei und Soldaten. Ihr Mann bleibt zu Hause: „Das kann schiefgehen.“ Anke ist unsicher: Soll sie zur Demonstration?
+Anke (erfunden) ist 39 und lebt in Leipzig. Am Montag, dem 9. Oktober 1989, geht sie nach der Arbeit durch die Stadt. Überall stehen Polizisten und Soldaten. Ihr Mann bleibt zu Hause, denn er hat Angst: „Das kann schiefgehen.“ Auch Anke ist unsicher. Soll sie zur Demonstration gehen?
 
 ### Drei Quellen aus dem Herbst 1989
+
+Was wollten die Menschen im Herbst 1989, und wie antwortete die SED? Darüber geben drei Quellen Auskunft: ein Aufruf aus Leipzig, ein Transparent und ein Satz aus der SED-Führung. Zu jeder gehört ein Quellenkärtchen.
 
 > Unsere gemeinsame Sorge und Verantwortung haben uns heute zusammengeführt. Wir sind von der Entwicklung in unserer Stadt betroffen und suchen nach einer Lösung. Wir alle brauchen einen freien Meinungsaustausch über die Weiterführung des Sozialismus in unserem Land. Deshalb versprechen die Genannten heute allen Bürgern, ihre ganze Kraft und Autorität dafür einzusetzen, daß dieser Dialog nicht nur im Bezirk Leipzig, sondern auch mit unserer Regierung geführt wird. Wir bitten Sie dringend um Besonnenheit, damit der friedliche Dialog möglich wird.
 >
@@ -56,7 +58,7 @@ Anke (erfunden) ist 39 und lebt in Leipzig. Am Montag, dem 9. Oktober 1989, geht
 Quellenkärtchen zum Aufruf der Sechs:
 - Frage | Antwort
 - Was? | Ein kurzer Aufruf, am 9. Oktober verbreitet
-- Wer? | Sechs Leipziger, darunter der Dirigent Kurt Masur und drei SED-Funktionäre (SED beteiligt)
+- Wer? | Sechs Leipziger, darunter der Dirigent Kurt Masur und drei Funktionäre, also Amtsträger, der SED (SED beteiligt)
 - Wann? | 9. Oktober 1989
 - Für wen? | Für die Leipziger Bevölkerung
 - Warum? | Sie sollten Gewalt verhindern und einen Dialog beginnen
@@ -83,20 +85,28 @@ Quellenkärtchen zu Schabowskis Antwort (SED-Quelle):
 - Wer? | Günter Schabowski, Mitglied des SED-Politbüros
 - Wann? | 9. November 1989, am Abend
 - Für wen? | Für Journalisten und das Fernsehpublikum
-- Warum? | Er sollte eine neue Reiseregelung bekannt geben
-- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Tradition: bewusst für die Öffentlichkeit gesprochen, aber unsicher vorgetragen
+- Warum? | Er sollte eine neue Regel für Reisen bekannt geben
+- Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)? | Tradition: bewusst für die Öffentlichkeit gesprochen, wenn auch unsicher
 
 ### Von Leipzig bis zum 9. November
 
-Im Spätsommer und Herbst 1989 verließen Zehntausende die DDR über Ungarn und über die Botschaften in Prag und Warschau. Wer blieb, forderte Reformen. In Leipzig trafen sich Menschen montags nach den Friedensgebeten in der Nikolaikirche zu **Montagsdemonstrationen**. Am 9. Oktober gingen nach Schätzungen etwa 70 000 durch die Stadt (die Angaben reichen bis etwa 100 000). Der Aufruf der Sechs bat um Besonnenheit. Die Sicherheitskräfte griffen nicht ein. Das war der Durchbruch der **Friedlichen Revolution**. Im Oktober trat Erich Honecker, der Staats- und Parteichef, zurück. Am 4. November demonstrierten nach Schätzungen mehrere Hunderttausend in Ost-Berlin.
+Viele Menschen in der DDR waren unzufrieden: Sie durften nicht frei reisen und nicht frei wählen, die Stasi überwachte sie, und oft fehlten Waren. Als Ungarn seine Grenze öffnete, sahen viele einen Ausweg. Im Spätsommer und Herbst 1989 verließen Zehntausende die DDR über Ungarn oder über die Botschaften, also die Vertretungen der Bundesrepublik, in Prag und Warschau. Wer dorthin geflüchtet war, durfte am Ende ausreisen.
 
-Am Abend des 9. November gab Günter Schabowski auf einer Pressekonferenz eine neue Reiseregelung bekannt. Auf die Frage, ab wann sie gelte, antwortete er unsicher: „sofort, unverzüglich“. Tausende gingen zu den Grenzübergängen. Schließlich öffneten die Grenzsoldaten die Schlagbäume. Die Mauer war gefallen.
+Wer blieb, forderte Reformen. In Leipzig trafen sich Menschen montags zum Friedensgebet, einer Andacht für den Frieden, in der Nikolaikirche. Danach zogen sie durch die Stadt. Diese Märsche heißen **Montagsdemonstrationen**.
 
-**Ostsicht und Westsicht:** Die SED-Führung versuchte zunächst, Proteste mit Polizei zu unterdrücken. Im Westen sah man auf die Bilder und staunte. Heute spricht man von der **Friedlichen Revolution**, weil die Demonstrierenden gewaltfrei blieben. Zuvor hatte der Staat Gewalt angewandt, etwa Anfang Oktober gegen Demonstrierende.
+Die SED-Führung wollte ihre Macht behalten und ging zunächst mit der Polizei gegen Proteste vor, etwa Anfang Oktober. Am 9. Oktober fürchteten deshalb viele Gewalt. Trotzdem gingen nach Schätzungen etwa 70 000 Menschen durch Leipzig (die Angaben reichen bis etwa 100 000). Sechs bekannte Leipziger baten in einem Aufruf um Besonnenheit. Die Demonstrierenden blieben friedlich, und die Sicherheitskräfte griffen nicht ein. Das war der Durchbruch: Nun trauten sich immer mehr Menschen auf die Straße.
 
-**Merke:** Historiker deuten Schabowskis Satz als Versehen: Die Regel sollte erst am nächsten Tag gelten.
+Im Oktober trat Erich Honecker, der Staats- und Parteichef, zurück. Am 4. November demonstrierten in Ost-Berlin nach Schätzungen mehrere Hunderttausend Menschen.
 
-- **Friedliche Revolution**: Der von den Demonstrierenden gewaltfrei getragene Umsturz der SED-Herrschaft in der DDR im Herbst 1989.
+Die SED versuchte, die Menschen mit einer neuen Reiseregel zu beruhigen. Am Abend des 9. November stellte Günter Schabowski, ein Mitglied des Politbüros, der kleinen Spitze der SED, sie vor Journalisten vor. Auf die Frage, ab wann sie gelte, antwortete er unsicher: „sofort, unverzüglich“. Daraufhin gingen Tausende zu den Grenzübergängen. Schließlich öffneten die Grenzsoldaten die Schlagbäume. Die Mauer war gefallen. Im Westen sahen viele die Bilder und staunten.
+
+Die Öffnung kam früher als geplant. Historiker deuten Schabowskis Satz als Versehen, denn die Regel sollte erst am nächsten Tag gelten.
+
+Nach der Öffnung der Mauer riefen viele Demonstrierende auch nach der Einheit. Das Transparent von Ende November zeigt das.
+
+**Merke:** Die Menschen blieben gewaltfrei, obwohl der Staat Gewalt angewandt hatte. Deshalb spricht man von der **Friedlichen Revolution**. Ihr Protest und ein Versehen öffneten die Mauer.
+
+- **Friedliche Revolution**: Der Sturz der SED-Herrschaft in der DDR im Herbst 1989 durch Menschen, die ohne Gewalt demonstrierten.
 
 ### Übung
 
@@ -115,12 +125,12 @@ Am Abend des 9. November gab Günter Schabowski auf einer Pressekonferenz eine n
 - Aufgabe: Bring die Ereignisse des Herbstes 1989 in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. DDR-Bürger fliehen über Ungarn in den Westen, 2. Zehntausende Menschen ziehen friedlich durch Leipzig, 3. Honecker tritt als Staats- und Parteichef zurück, 4. Sehr viele Menschen demonstrieren in Ost-Berlin, 5. Schabowski gibt die neue Reiseregelung bekannt
-- Erklärung: Von September über den 9. Oktober und den 4. November zum 9. November.
+- Erklärung: Erst flohen viele, dann wuchs der Protest: am 9. Oktober und am 4. November. Am 9. November fiel die Mauer.
 - Link: [../?via=tutor#ablauf](../?via=tutor#ablauf)
 
 ### Aufgabe schabowski
 
-- Aufgabe: Auf die Frage, ab wann die Reiseregelung gilt, antwortete Schabowski: „sofort, unverzüglich“. Was sagt dieser Satz über den Moment der Öffnung?
+- Aufgabe: Ab wann gilt die neue Reiseregel? Schabowski antwortete: „sofort, unverzüglich“. Was verrät dieser Satz darüber, wie es zur Öffnung kam?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er kannte den Termin nicht genau, und die Öffnung kam früher als geplant. – Die Regel sollte erst am nächsten Tag gelten, und er hatte den Termin offenbar nicht im Kopf.
@@ -128,21 +138,21 @@ Am Abend des 9. November gab Günter Schabowski auf einer Pressekonferenz eine n
   - ✗ Er wollte die Reisen weiter verbieten, solange der Ministerrat nicht zustimmt. – Er kündigte Reisen an, kein Verbot.
   - ✗ Er sprach für die Bundesregierung und drängte den Osten, die Grenze zu öffnen. – Er war ein Mitglied des SED-Politbüros.
 - Lösung: Er kannte den Termin nicht genau, und die Öffnung kam früher als geplant.
-- Erklärung: Eine Quelle der Macht kann etwas auslösen, das die Macht nicht wollte.
+- Erklärung: Auch ein Mächtiger kann mit einem Satz etwas auslösen, das er nicht wollte.
 - Link: [../?via=tutor#schabowski](../?via=tutor#schabowski)
 
 ### Aufgabe ursachen
 
-- Aufgabe: Was führte 1989 in der DDR zum Fall der Mauer? Wähle alle richtigen.
+- Aufgabe: Was führte 1989 zum Fall der Mauer? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Viele verließen die DDR über Ungarn und Botschaften. – Das zeigte, wie unzufrieden viele waren.
   - ✓ Die Menschen demonstrierten ohne Gewalt, zuerst in Leipzig. – Die Sicherheitskräfte griffen am 9. Oktober nicht ein.
   - ✗ Die Sowjetunion zwang die SED zum Rücktritt. – Sie griff nicht ein und zwang auch niemanden zum Rücktritt.
   - ✓ Eine missverständlich verkündete Reiseregelung am 9. November. – Sie löste den Ansturm auf die Grenzübergänge aus.
-  - ✗ Honecker erlaubte am 9. Oktober freie Ausreise. – Honecker trat erst im Oktober zurück, ohne Ausreise zu erlauben.
+  - ✗ Honecker erlaubte am 9. Oktober freie Ausreise. – Er erlaubte das nicht. Wenig später trat er zurück.
 - Lösung: Viele verließen die DDR über Ungarn und Botschaften.; Die Menschen demonstrierten ohne Gewalt, zuerst in Leipzig.; Eine missverständlich verkündete Reiseregelung am 9. November.
-- Erklärung: Flucht, Protest und ein Missverständnis kamen zusammen.
+- Erklärung: Flucht und Protest setzten die SED unter Druck. Ein Versehen beschleunigte dann die Öffnung.
 - Link: [../?via=tutor#ursachen](../?via=tutor#ursachen)
 
 ### Aufgabe tage
@@ -150,7 +160,7 @@ Am Abend des 9. November gab Günter Schabowski auf einer Pressekonferenz eine n
 - Aufgabe: Wie viele Tage lagen zwischen der Leipziger Demonstration am 9. Oktober 1989 und dem Fall der Mauer am 9. November 1989? (Ein Fehler von einem Tag ist in Ordnung.)
 - Antwortformat: eine Zahl eintippen (Tage)
 - Lösung: 31 Tage (erlaubte Abweichung: 1 Tage)
-- Erklärung: Der Oktober hat 31 Tage, also vom 9. Oktober bis zum 9. November genau 31 Tage.
+- Erklärung: Der Oktober hat 31 Tage. Deshalb liegen zwischen dem 9. Oktober und dem 9. November genau 31 Tage.
 - Link: [../?via=tutor#tage](../?via=tutor#tage)
 
 ### Aufgabe aufruf
@@ -158,10 +168,10 @@ Am Abend des 9. November gab Günter Schabowski auf einer Pressekonferenz eine n
 - Aufgabe: Der Aufruf der Sechs spricht von der „Weiterführung des Sozialismus“. Was zeigt das über die Lage am 9. Oktober 1989?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Unterzeichner wünschten Gespräche über Reformen, noch kein Ende der DDR. – Die Forderung nach Einheit kam erst später.
+  - ✓ Die Unterzeichner wollten Gespräche über Reformen, noch kein Ende der DDR. – Sie wollten den Sozialismus weiterführen. Die Forderung nach Einheit kam erst später.
   - ✗ Die Unterzeichner forderten die sofortige Einheit mit der Bundesrepublik. – Das Wort Einheit kommt im Aufruf nicht vor.
   - ✗ Die Unterzeichner sprachen für die SED-Führung und stützten deren Kurs. – Sie baten um Dialog mit der Regierung, nicht um Zustimmung.
   - ✗ Die Unterzeichner riefen zu Gewalt gegen die Polizei auf. – Sie baten ausdrücklich um Besonnenheit.
-- Lösung: Die Unterzeichner wünschten Gespräche über Reformen, noch kein Ende der DDR.
-- Erklärung: Aus einem Aufruf liest du, was die Verfasser wollten, nicht, was später geschah.
+- Lösung: Die Unterzeichner wollten Gespräche über Reformen, noch kein Ende der DDR.
+- Erklärung: Ein Aufruf zeigt dir, was die Verfasser damals wollten. Was später geschah, konnten sie nicht wissen.
 - Link: [../?via=tutor#aufruf](../?via=tutor#aufruf)

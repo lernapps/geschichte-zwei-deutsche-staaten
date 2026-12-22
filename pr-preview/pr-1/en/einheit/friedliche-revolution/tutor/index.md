@@ -45,9 +45,11 @@ Describe how the Peaceful Revolution in the GDR in 1989 led to the fall of the W
 
 **Key question: How did people's protest in 1989 lead to the fall of the Wall?**
 
-Anke (invented) is 39 and lives in Leipzig. On Monday, 9 October 1989 she walks through the city after work. Police and soldiers are everywhere. Her husband stays at home: "This could go wrong." Anke is unsure: should she go to the demonstration?
+Anke (invented) is 39 and lives in Leipzig. On Monday, 9 October 1989, she walks through the city after work. There are police officers and soldiers everywhere. Her husband stays at home because he is afraid: "This could go wrong." Anke is unsure too. Should she go to the demonstration?
 
 ### Three sources from autumn 1989
+
+What did people want in autumn 1989, and how did the SED respond? Three sources tell us: an appeal from Leipzig, a banner and a sentence from the SED leadership. Each has a source card.
 
 > "Our shared concern and responsibility have brought us together today. We are affected by developments in our city and are looking for a solution. We all need a free exchange of opinions on how to continue socialism in our country. That is why the persons named today promise all citizens to devote all their strength and authority to making sure this dialogue is held not only in the Leipzig district but also with our government. We urgently ask you for calm, so that the peaceful dialogue becomes possible." (own translation)
 >
@@ -56,7 +58,7 @@ Anke (invented) is 39 and lives in Leipzig. On Monday, 9 October 1989 she walks 
 Source card for the appeal of the Six:
 - Question | Answer
 - What? | A short appeal, spread on 9 October
-- Who? | Six people from Leipzig, among them the conductor Kurt Masur and three SED officials (SED involved)
+- Who? | Six people from Leipzig, among them the conductor Kurt Masur and three officials of the SED (SED involved)
 - When? | 9 October 1989
 - For whom? | For the people of Leipzig
 - Why? | They wanted to prevent violence and start a dialogue
@@ -84,19 +86,27 @@ Source card for Schabowski's answer (SED source):
 - When? | 9 November 1989, in the evening
 - For whom? | For journalists and the television audience
 - Why? | He was to announce a new travel rule
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: said deliberately for the public, but delivered uncertainly
+- Relic (passed on unintentionally) or tradition (made deliberately for others)? | Tradition: said deliberately for the public, even if uncertainly
 
 ### From Leipzig to 9 November
 
-In late summer and autumn of 1989 tens of thousands left the GDR via Hungary and via the embassies in Prague and Warsaw. Those who stayed demanded reforms. In Leipzig people met on Mondays after the peace prayers in the Nikolai church for **Monday demonstrations**. On 9 October an estimated 70,000 walked through the city (estimates go up to about 100,000). The appeal of the Six asked for calm. The security forces did not intervene. That was the breakthrough of the **Peaceful Revolution**. In October Erich Honecker, the head of state and party, resigned. On 4 November an estimated several hundred thousand demonstrated in East Berlin.
+Many people in the GDR were unhappy: they were not allowed to travel freely or vote freely, the Stasi watched them, and goods were often missing. When Hungary opened its border, many saw a way out. In late summer and autumn 1989 tens of thousands left the GDR via Hungary or via the embassies, the Federal Republic's missions, in Prague and Warsaw. Those who had fled there were allowed to leave in the end.
 
-On the evening of 9 November Günter Schabowski announced a new travel rule at a press conference. Asked from when it applied, he answered uncertainly: "immediately, without delay". Thousands went to the border crossings. In the end the border guards opened the barriers. The Wall had fallen.
+Those who stayed demanded reforms. In Leipzig people met on Mondays for the peace prayer, a short church service for peace, in the Nikolai church. Afterwards they marched through the city. These marches are called the **Monday demonstrations**.
 
-**Eastern view and western view:** The SED leadership first tried to suppress protests with police. In the west people looked at the pictures and marvelled. Today it is called the **Peaceful Revolution** because the demonstrators stayed non-violent. Before that the state had used violence, for example against demonstrators in early October.
+The SED leadership wanted to keep its power and at first used the police against protests, for example in early October. So on 9 October many feared violence. Still, an estimated 70,000 people walked through Leipzig (estimates go up to about 100,000). Six well-known people from Leipzig asked for calm in an appeal. The demonstrators stayed peaceful, and the security forces did not intervene. That was the breakthrough: now more and more people dared to take to the streets.
 
-**Note:** Historians read Schabowski's sentence as a slip: the rule was meant to apply only the next day.
+In October Erich Honecker, the head of state and party, resigned. On 4 November an estimated several hundred thousand people demonstrated in East Berlin.
 
-- **Peaceful Revolution**: The overthrow of SED rule carried by non-violent demonstrators in the GDR in autumn 1989.
+The SED tried to calm people with a new travel rule. On the evening of 9 November Günter Schabowski, a member of the Politburo, the small group at the top of the SED, presented it to journalists. Asked from when it applied, he answered uncertainly: "immediately, without delay". Thousands then went to the border crossings. In the end the border guards opened the barriers. The Wall had fallen. In the west many watched the pictures and marvelled.
+
+The opening came earlier than planned. Historians read Schabowski's sentence as a slip, because the rule was meant to apply only the next day.
+
+After the Wall opened, many demonstrators also called for unity. The banner from late November shows this.
+
+**Note:** The people stayed non-violent, although the state had used violence. That is why it is called the **Peaceful Revolution**. Their protest and a slip opened the Wall.
+
+- **Peaceful Revolution**: The fall of SED rule in the GDR in autumn 1989, brought about by people who demonstrated without violence.
 
 ### Practice
 
@@ -115,42 +125,42 @@ On the evening of 9 November Günter Schabowski announced a new travel rule at a
 - Task: Put the events of autumn 1989 in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. GDR citizens flee west via Hungary, 2. Tens of thousands of people march peacefully through Leipzig, 3. Honecker resigns as head of state and party, 4. Very many people demonstrate in East Berlin, 5. Schabowski announces the new travel rule
-- Explanation: From September via 9 October and 4 November to 9 November.
+- Explanation: First many fled, then the protest grew: on 9 October and 4 November, and on 9 November the Wall fell.
 - Link: [../?via=tutor#ablauf](../?via=tutor#ablauf)
 
 ### Exercise schabowski
 
-- Task: Asked from when the travel rule applied, Schabowski answered: "immediately, without delay". What does this sentence say about the moment of the opening?
+- Task: From when does the new travel rule apply? Schabowski answered: "immediately, without delay". What does this sentence tell you about how the opening came about?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He was poorly prepared, and the opening happened faster than planned. – The transcript shows uncertainty and a question about the start date he did not know.
-  - ✗ He deliberately wanted to open the Wall and acted according to plan. – The rule was meant to apply only the next day.
-  - ✗ He wanted to calm people and to keep banning travel. – He announced travel, not a ban.
-  - ✗ He spoke as a spokesman of the federal government and pressed for freedom to travel. – He was a member of the SED Politburo.
-- Solution: He was poorly prepared, and the opening happened faster than planned.
-- Explanation: A source of power can trigger something the power did not want.
+  - ✓ He did not know the exact date, and the opening came earlier than planned. – The rule was meant to apply only the next day, and he apparently did not have the date in mind.
+  - ✗ He deliberately brought the date forward, and the SED Politburo knew about it. – The rule was meant to apply only the next day.
+  - ✗ He wanted to keep banning travel as long as the Council of Ministers did not agree. – He announced travel, not a ban.
+  - ✗ He spoke for the federal government and pushed the east to open the border. – He was a member of the SED Politburo.
+- Solution: He did not know the exact date, and the opening came earlier than planned.
+- Explanation: Even a powerful person can set off something with one sentence that they did not want.
 - Link: [../?via=tutor#schabowski](../?via=tutor#schabowski)
 
 ### Exercise ursachen
 
-- Task: What led to the fall of the Wall in the GDR in 1989? Choose all correct ones.
+- Task: What led to the fall of the Wall in 1989? Choose all correct ones.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Many left the GDR via Hungary and embassies. – That showed how dissatisfied many were.
   - ✓ People demonstrated without violence, first in Leipzig. – The security forces did not intervene on 9 October.
-  - ✗ The Soviet Union sent tanks to support the GDR. – It did not intervene.
+  - ✗ The Soviet Union forced the SED to resign. – It did not intervene and did not force anyone to resign.
   - ✓ An unclearly presented travel rule on 9 November. – It triggered the rush on the border crossings.
-  - ✗ The federal government opened the borders with an order. – The GDR opened the borders.
+  - ✗ Honecker allowed people to leave freely on 9 October. – He did not allow that. A short time later he resigned.
 - Solution: Many left the GDR via Hungary and embassies.; People demonstrated without violence, first in Leipzig.; An unclearly presented travel rule on 9 November.
-- Explanation: Flight, protest and a misunderstanding came together.
+- Explanation: Flight and protest put the SED under pressure. A slip then sped up the opening.
 - Link: [../?via=tutor#ursachen](../?via=tutor#ursachen)
 
 ### Exercise tage
 
-- Task: How many days lay between the Leipzig demonstration on 9 October 1989 and the fall of the Wall on 9 November 1989?
+- Task: How many days lay between the Leipzig demonstration on 9 October 1989 and the fall of the Wall on 9 November 1989? (Being one day off is fine.)
 - Answer format: type a number (days)
 - Solution: 31 days (allowed difference: 1 days)
-- Explanation: October has 31 days, so from 9 October to 9 November is exactly 31 days.
+- Explanation: October has 31 days. So there are exactly 31 days between 9 October and 9 November.
 - Link: [../?via=tutor#tage](../?via=tutor#tage)
 
 ### Exercise aufruf
@@ -158,10 +168,10 @@ On the evening of 9 November Günter Schabowski announced a new travel rule at a
 - Task: The appeal of the Six speaks of "continuing socialism". What does that show about the situation on 9 October 1989?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The signatories first wanted talks about reforms, not yet the end of the GDR. – The demand for unity came later.
+  - ✓ The signatories wanted talks about reforms, not yet an end of the GDR. – They wanted to continue socialism. The demand for unity came only later.
   - ✗ The signatories demanded immediate unity with the Federal Republic. – The word unity does not appear in the appeal.
   - ✗ The signatories spoke for the SED leadership and backed its course. – They asked for dialogue with the government, not for approval.
   - ✗ The signatories called for violence against the police. – They explicitly asked for calm.
-- Solution: The signatories first wanted talks about reforms, not yet the end of the GDR.
-- Explanation: From an appeal you read what the authors wanted, not what happened later.
+- Solution: The signatories wanted talks about reforms, not yet an end of the GDR.
+- Explanation: An appeal shows you what its authors wanted at the time. They could not know what happened later.
 - Link: [../?via=tutor#aufruf](../?via=tutor#aufruf)

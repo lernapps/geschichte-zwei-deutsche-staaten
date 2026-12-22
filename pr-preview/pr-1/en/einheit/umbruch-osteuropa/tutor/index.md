@@ -39,17 +39,21 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Upheaval in Eastern Europe”
 
-Explain how Gorbachev's reforms made the upheaval in Eastern Europe from 1989 possible, with a map in four stages.
+Explain how Gorbachev's reforms made the upheaval in Eastern Europe from 1989 possible, with a map in four steps.
 
 ### Anke listens to the news
 
-**Key question: Why were upheavals possible in Eastern Europe in 1989 that had been stopped with tanks before?**
+**Key question: Why could people in Eastern Europe overthrow their governments in 1989, although tanks had ended such uprisings before?**
 
-In the summer of 1989 Anke (invented) listens to western radio in the evening with her husband. They learn that Hungary is opening its border to Austria. Their neighbour is already gone. How can that be? The Soviet Union sent tanks before, in 1953, 1956 and 1968.
+In the summer of 1989 Anke (invented) listens to radio from the west with her husband in the evening. That is how they learn that Hungary is opening its border to Austria. Their neighbour has already fled to the west via Hungary. Why does nobody stop Hungary? The Soviet Union used to send tanks: to the GDR in 1953, to Hungary in 1956 and to Czechoslovakia in 1968.
 
-Interactive: Map of Eastern Europe in 1989 in four stages: June Poland (partly free election), summer Hungary added (border opening), autumn the GDR added (fall of the Wall), end of 1989 Czechoslovakia, Bulgaria and Romania added.
+Where and when did things change in 1989? The map shows it in four steps.
+
+Interactive: Map of Eastern Europe in 1989 in four steps: June Poland (partly free election), summer Hungary added (border opening), autumn the GDR added (fall of the Wall), end of 1989 Czechoslovakia, Bulgaria and Romania added.
 
 ### A speech at the United Nations
+
+Why did no tanks come in 1989? Part of the answer is in a speech. Mikhail Gorbachev, the leader of the Soviet Union, gave it at the United Nations (UN) in 1988. The UN brings together almost all states of the world.
 
 > Freedom of choice is a universal principle and there should be no exceptions.
 >
@@ -61,18 +65,24 @@ Source card for Gorbachev's speech:
 - Who? | Mikhail Gorbachev, leader of the Soviet Union
 - When? | 7 December 1988
 - For whom? | For the states of the world and for his own allies
-- Why? | Historians read it this way: the Soviet Union would no longer force other paths
+- Why? | Historians read it this way: he wanted to show that the Soviet Union would no longer force a path on others
 - Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time, an official UN text
 
 ### Reforms from above, pressure from below
 
-From 1985 **Mikhail Gorbachev** led the Soviet Union. He wanted to renew the country with **glasnost** (openness) and **perestroika** (restructuring), because the economy was weak. In 1988 he told the UN that every people had freedom of choice. That meant: the Soviet Union would no longer send tanks to force other states of the eastern bloc.
+From 1985 **Mikhail Gorbachev** led the Soviet Union. He was General Secretary, that is the head, of the Communist Party (CPSU). His country's economy was weak, and in the conflict with the west both sides built more and more weapons. That cost a lot of money. So he wanted to renew the country: with **glasnost** (openness) and **perestroika** (restructuring).
 
-In **Poland** the trade union Solidarność had put pressure on for years. In June 1989 there was a partly free election, which it won. In **Hungary** the dismantling of the border installations began; in September 1989 GDR citizens were allowed to leave for Austria. In **Czechoslovakia** the "Velvet Revolution" toppled the government by December 1989, essentially without violence. In **Romania** the dictatorship ended in December 1989 with violence.
+In 1988 he told the UN that every people could freely choose its own path. For the **eastern bloc**, the states led by the Soviet Union, this meant: Moscow would no longer send tanks to force them. Now people there could demand reforms.
 
-**Eastern view and western view:** The SED leadership rejected reforms. Many in the west had long thought such a development impossible.
+In **Poland** the trade union Solidarność, an organisation of workers, had put pressure on for years, because people wanted more rights and a better life. In June 1989 there was a partly free election: only some of the seats could be freely contested. Solidarność won this election. **Hungary** began to take down its border installations. In September 1989 it let GDR citizens leave for Austria.
 
-**Note:** Reforms from above made the upheaval possible. People in the streets pushed it through.
+In **Czechoslovakia** the people had overthrown the government by December 1989, essentially without violence. This is called the "Velvet Revolution". In Bulgaria too the leadership gave way. In **Romania** the dictatorship ended in December 1989 with violence.
+
+**Eastern view:** The SED leadership rejected reforms because it wanted to keep its power.
+
+**Western view:** Many in the west had long thought such a development impossible.
+
+**Note:** Gorbachev's reforms made the upheaval possible. The people in the streets pushed it through.
 
 - **Glasnost and perestroika**: Gorbachev's policy of openness (glasnost) and restructuring (perestroika) in the Soviet Union.
 
@@ -93,28 +103,28 @@ In **Poland** the trade union Solidarność had put pressure on for years. In Ju
 - Task: In 1988 Gorbachev told the UN: "Freedom of choice is a universal principle and there should be no exceptions." What did that mean for the states of the eastern bloc?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Soviet Union would no longer force its path by violence. – So reforms could go ahead without Soviet tanks.
-  - ✗ The states were to obtain Moscow's approval for every reform. – The opposite was meant: decisions of their own without compulsion.
-  - ✗ The Soviet Union wanted to save the GDR as an ally at all costs. – The sentence says nothing of that.
-  - ✗ The states of the eastern bloc now had to coordinate their policies more. – The opposite was meant: more decisions of their own.
-- Solution: The Soviet Union would no longer force its path by violence.
-- Explanation: The sentence shows a change in Soviet policy that made the upheaval possible.
+  - ✓ The Soviet Union would no longer dictate their path to them by force. – That is why reformers no longer had to fear Soviet tanks.
+  - ✗ The states had to ask Moscow for permission before every reform. – The opposite was meant: they were to decide for themselves without pressure.
+  - ✗ The Soviet Union wanted to save the GDR as an ally at all costs. – The sentence says nothing about saving the GDR.
+  - ✗ The states of the eastern bloc were to coordinate their politics more closely with Moscow. – The opposite was meant: the states were to decide more for themselves.
+- Solution: The Soviet Union would no longer dictate their path to them by force.
+- Explanation: The sentence shows that the Soviet Union had changed its policy. That made the upheaval possible.
 - Link: [../?via=tutor#wahlfreiheit](../?via=tutor#wahlfreiheit)
 
 ### Exercise laender
 
-- Task: Match each country to its event of 1989.
+- Task: What happened in which country in 1989? Match them.
 - Answer format: match each item on the left with one on the right
 - Solution: Poland – Partly free election in June; Hungary – Border opening to Austria; Czechoslovakia – Velvet Revolution without violence; Romania – Violent fall of the dictatorship
-- Explanation: The upheaval went differently in each country.
+- Explanation: The upheaval went differently in each country, mostly peacefully, in Romania with violence.
 - Link: [../?via=tutor#laender](../?via=tutor#laender)
 
 ### Exercise reihenfolge
 
 - Task: Put the events of the upheaval in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Gorbachev announces freedom of choice at the UN, 2. Poland holds a partly free election, 3. Hungary opens the border to Austria for GDR citizens, 4. In Czechoslovakia the government falls, 5. The Romanian dictatorship ends with violence
-- Explanation: From December 1988 to December 1989.
+- Solution: 1. Gorbachev promises freedom of choice at the UN, 2. Poland holds a partly free election, 3. Hungary opens the border to Austria for GDR citizens, 4. In Czechoslovakia the government falls, 5. The Romanian dictatorship ends with violence
+- Explanation: The events run from December 1988 to December 1989.
 - Link: [../?via=tutor#reihenfolge](../?via=tutor#reihenfolge)
 
 ### Exercise panzer
@@ -122,7 +132,7 @@ In **Poland** the trade union Solidarność had put pressure on for years. In Ju
 - Task: In 1989 the Soviet Union sent tanks to Prague to stop the Velvet Revolution.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: Gorbachev had announced freedom of choice, and the Soviet Union did not intervene.
+- Explanation: The Soviet Union did not intervene, because Gorbachev had promised freedom of choice.
 - Link: [../?via=tutor#panzer](../?via=tutor#panzer)
 
 ### Exercise voraussetzungen
@@ -130,11 +140,11 @@ In **Poland** the trade union Solidarność had put pressure on for years. In Ju
 - Task: What made the upheaval of 1989 possible? Choose all correct ones.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Soviet Union no longer forced other states by violence. – That was the precondition from above.
-  - ✓ People demonstrated and demanded reforms. – Pressure from below was necessary.
+  - ✓ The Soviet Union no longer forced other states by violence. – Without this promise from Moscow tanks would probably have come again.
+  - ✓ People demonstrated and demanded reforms. – Only their pressure made the governments give in.
   - ✗ The Federal Republic paid the eastern bloc money for opening up. – There is no evidence for that.
-  - ✓ The economy of the eastern bloc was weak. – That drove Gorbachev to reforms.
+  - ✓ The economy of the eastern bloc was weak. – That is why Gorbachev started reforms.
   - ✗ Gorbachev wanted to dissolve the eastern bloc. – He wanted to renew it, not dissolve it.
 - Solution: The Soviet Union no longer forced other states by violence.; People demonstrated and demanded reforms.; The economy of the eastern bloc was weak.
-- Explanation: Weakness, reforms from above and protest from below came together.
+- Explanation: The weak economy led to Gorbachev's reforms. They made the people's protest possible.
 - Link: [../?via=tutor#voraussetzungen](../?via=tutor#voraussetzungen)

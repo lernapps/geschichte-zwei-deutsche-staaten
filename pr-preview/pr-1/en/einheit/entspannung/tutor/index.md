@@ -43,13 +43,17 @@ Explain how détente and the Eastern treaties changed relations between east and
 
 ### Katrin visits Anke
 
-**Key question: How did the Eastern treaties change the relationship between the two German states, and what stayed the same?**
+**Key question: How did the Eastern treaties and the Basic Treaty change the relationship between the two German states, and what stayed the same?**
 
-In 1973 Katrin (invented) may travel to Leipzig for the first time. She needs a visa and has to exchange western money into eastern money. Anke (invented) meets her at the station. They have not seen each other since 1961. The trip is possible because the governments had eased travel.
+In 1973 Katrin (invented) may travel to Leipzig for the first time. For this she needs a visa, which is a permit to enter. She also has to exchange D-Mark, the money of the Federal Republic, for GDR money. The GDR demands this because it needs D-Mark. Anke (invented) meets her at the station. The two have not seen each other since the Wall was built in 1961. Now the trip is possible because the two governments have negotiated and made visits easier.
+
+How tense was the relationship between east and west from 1961 to 1972? The curve shows an assessment, not a measurement.
 
 Interactive: Curve of the tension between east and west: 1961 Wall (crisis), 1962 Cuban Missile Crisis (risk of war), 1970 Eastern treaties (rapprochement), 1972 Basic Treaty (détente). Open: 1979 NATO Double-Track Decision.
 
 ### A treaty text and a photo
+
+What did the two German states agree on? The first article of their treaty shows it. The photo shows the man whose government negotiated it: Willy Brandt. Each of the two sources has a source card.
 
 > "The Federal Republic of Germany and the German Democratic Republic shall develop normal good-neighbourly relations with each other on the basis of equality." (own translation)
 >
@@ -61,10 +65,10 @@ Source card for the Basic Treaty:
 - Who? | The governments of the Federal Republic and the GDR
 - When? | 21 December 1972
 - For whom? | For both governments, the world of states and the population
-- Why? | It settled the relationship of the two states
+- Why? | It was to settle the relationship between the two states
 - Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time, an official text
 
-Picture: Willy Brandt smiles and speaks into a microphone, behind him a building with tall windows and a guard. Caption: Federal Chancellor Willy Brandt in Paris, 26 January 1971. His government negotiated the Eastern treaties. The photo does not show him in Warsaw, where he knelt in December 1970.
+Picture: Willy Brandt smiles and speaks into a microphone, behind him a building with tall windows and a guard. Caption: Federal Chancellor Willy Brandt in Paris, 26 January 1971. His government negotiated the Eastern treaties.
 
 Source card for the Brandt photo:
 - Question | Answer
@@ -77,13 +81,25 @@ Source card for the Brandt photo:
 
 ### Change through rapprochement
 
-After the Cuban Missile Crisis the superpowers wanted to ease tensions. In the Federal Republic the Brandt government relied from 1969 on **détente**: people should talk to the east so that something would change there in the long run ("change through rapprochement", a formula of Egon Bahr, 1963). The **Eastern treaties** were part of this: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. The Federal Republic renounced force and accepted the existing borders in Europe, Poland's western border included. In 1972 the **Basic Treaty** with the GDR followed. Both states treated each other as states, but the Federal Republic did not see the GDR as a foreign country and held on to the aim of unity. In 1975, 35 states signed the Final Act of the "Conference on Security and Co-operation in Europe" (CSCE) in Helsinki. It dealt with human rights and borders.
+After the Cuban Missile Crisis the USA and the Soviet Union wanted to reduce tension. The two most powerful states in the world, the **superpowers**, feared a nuclear war.
 
-**Western view:** The CDU/CSU criticised that the treaties confirmed the division. **Eastern view:** The SED wanted recognition and trade, but no opening. Later, people in the GDR referred to the human rights of Helsinki.
+In the Federal Republic Willy Brandt's government relied on **détente** from 1969. The Wall separated many families, and being tough had changed nothing about that. So the government wanted to talk to the east. It hoped that things there would change over time. Egon Bahr, an adviser to Brandt, had coined the formula "change through rapprochement" for this in 1963.
 
-**Note:** The curve shows an assessment of the situation, not a measurement.
+To do this the Federal Republic concluded the **Eastern treaties**: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. Do not confuse this treaty with the "Warsaw Pact": that was the military alliance of the Soviet Union and its allies. During his visit to Warsaw Brandt knelt down to remember the victims of German crimes. It promised not to use force and accepted the existing borders in Europe. These included Poland's western border. This mattered to the Soviet Union and Poland because they wanted secure borders.
+
+In 1972 the **Basic Treaty** with the GDR followed. In it both treated each other as states. Still, the Federal Republic did not see the GDR as a foreign country, because it still wanted unity.
+
+In 1975, 35 states signed the Final Act, a joint closing declaration, of the "Conference on Security and Co-operation in Europe" (CSCE) in Helsinki. It dealt with borders and human rights.
+
+**Western view:** The parties CDU and CSU, then in opposition, that is, not in government, criticised the treaties. They feared the treaties would make the division permanent.
+
+**Eastern view:** The SED wanted the GDR to be recognised as a state, and it wanted trade with the west. But it did not want to open the border, because many people would then have left. Later, people in the GDR referred to the human rights that had been promised in Helsinki.
+
+**Note:** The treaties brought more talks and visits. The division and the Wall remained.
 
 - **Détente**: The policy of reducing tension between east and west through talks, treaties and trade.
+
+What did the two German states want from each other, and what did they think about unity?
 
 Comparison table east – west: relationship to each other:
 - Feature | West | East
@@ -104,32 +120,32 @@ Comparison table east – west: relationship to each other:
 
 ### Exercise kurve-hoehe
 
-- Task: In 1979 NATO decided to station new medium-range missiles in western Europe if negotiations with Moscow failed. Which levels of the curve are defensible for this point? Choose all.
+- Task: In 1979 NATO, the defence alliance of the west, decided: if the negotiations with Moscow fail, we will station new medium-range missiles in western Europe. On which levels of the curve could you place this point with good reasons? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Détente – The threat of arming rather ended détente.
-  - ✗ Rapprochement – Talks continued, but the decision cooled the climate.
-  - ✓ Distrust – Both sides armed again without war looming.
-  - ✓ Crisis – It can be read as a new crisis: missiles soon faced each other again.
-  - ✗ Risk of war – Unlike 1962 no immediate war was at hand.
+  - ✗ Détente – Announcing new missiles does not fit with détente.
+  - ✗ Rapprochement – There were still talks, but the decision moved the two sides apart.
+  - ✓ Distrust – Both sides built up weapons again, but no war was about to start.
+  - ✓ Crisis – You can read it as a new crisis, because new missiles soon faced each other again.
+  - ✗ Risk of war – Unlike in 1962, no war was about to break out.
 - Solution: Distrust; Crisis
-- Explanation: Several judgements are defensible if you can give reasons.
+- Explanation: Several judgements are right here if you can give reasons for them.
 - Link: [../?via=tutor#kurve-hoehe](../?via=tutor#kurve-hoehe)
 
 ### Exercise vertraege
 
-- Task: Match each step to its content.
+- Task: What was agreed where? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: Treaty of Moscow – Renunciation of force and inviolability of borders in Europe; Treaty of Warsaw – Recognition of Poland's western border; Basic Treaty – Normal relations between the Federal Republic and the GDR; CSCE Final Act – Declaration on borders and human rights in Europe
-- Explanation: All four steps lowered tension, each in a different area.
+- Solution: Treaty of Moscow – No use of force and respect for all borders in Europe; Treaty of Warsaw – Recognition of Poland's western border; Basic Treaty – Normal relations between the Federal Republic and the GDR; CSCE Final Act – Declaration on borders and human rights in Europe
+- Explanation: All four agreements reduced tension because the states had made firm promises.
 - Link: [../?via=tutor#vertraege](../?via=tutor#vertraege)
 
 ### Exercise einheit-aufgegeben
 
-- Task: The Basic Treaty of 1972 made the GDR a state that the Federal Republic did not regard as a foreign country.
+- Task: Since the Basic Treaty of 1972 the Federal Republic treated the GDR as a state, but not as a foreign country.
 - Answer format: choose “true” or “false”
 - Solution: The statement is true.
-- Explanation: Both states exchanged permanent missions instead of embassies. The Federal Republic held on to unity as an aim and said so explicitly.
+- Explanation: That is why the two states did not send each other ambassadors but set up 'permanent missions'. Ambassadors are what a state sends to a foreign country. The Federal Republic said explicitly that it still wanted unity.
 - Link: [../?via=tutor#einheit-aufgegeben](../?via=tutor#einheit-aufgegeben)
 
 ### Exercise vertragsfolge
@@ -137,18 +153,18 @@ Comparison table east – west: relationship to each other:
 - Task: Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The Treaty of Moscow, 2. The Treaty of Warsaw, 3. The Basic Treaty, 4. The CSCE Final Act of Helsinki
-- Explanation: 1970, December 1970, 1972, 1975.
+- Explanation: August 1970, December 1970, 1972 and 1975.
 - Link: [../?via=tutor#vertragsfolge](../?via=tutor#vertragsfolge)
 
 ### Exercise urteil
 
-- Task: The opposition in the west said in 1972 that the Basic Treaty confirmed the division. Brandt's government said it made the division more bearable. Which argument supports the government?
+- Task: In 1972 people in the west argued about the Basic Treaty. The opposition, the parties not in government, said: it confirms the division. Brandt's government said: it makes the division easier to bear. What speaks for the government?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Visits by West Germans to the GDR were made easier. – More contacts made the division more bearable for families.
-  - ✗ By the treaty the GDR recognised the Basic Law. – The treaty says nothing of that.
-  - ✗ The Wall was opened at once by the treaty. – The Wall stayed closed until 1989.
-  - ✗ Afterwards the SED was allowed to ban free elections. – There were no free elections in the GDR before either.
+  - ✓ Visits by West Germans to the GDR were made easier. – Families could see each other more often. That made the division easier for them to bear.
+  - ✗ By the treaty the GDR accepted the Basic Law as its constitution. – The treaty says nothing of that.
+  - ✗ By the treaty the Wall was opened for visits in both directions. – The Wall stayed closed until 1989.
+  - ✗ After the treaty the SED had to allow free elections. – The treaty did not require free elections.
 - Solution: Visits by West Germans to the GDR were made easier.
-- Explanation: Both sides had an argument. You judge by testing them against consequences.
+- Explanation: Both sides had a reason for their opinion. To judge, you check what followed from the treaty.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)

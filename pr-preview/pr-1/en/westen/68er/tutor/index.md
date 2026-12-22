@@ -39,15 +39,17 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The 1968 movement”
 
-Describe what the 1968 movement stood for and how it changed the Federal Republic.
+Describe what the 1968 movement wanted, why it protested and how it changed the Federal Republic.
 
 ### Katrin goes to a demonstration
 
 **Key question: What did young people protest for in 1968, and what changed as a result?**
 
-Katrin (invented) is 18 and studies in Hamburg. She goes to a demonstration. Her grandfather has said: "Decent people don't demonstrate." Katrin replies: "And what did you do back then?"
+Katrin (invented) is 18 and studies in Hamburg. She goes to a demonstration. Her grandfather has said: "Decent people don't demonstrate." Katrin replies: "And what did you do back then?" She means the time of National Socialism.
 
 ### A picture and a sentence
+
+Who protested, and how did politics respond? You see two sources: a photo of a well-known face of the student movement and an extract from a speech by the Federal Chancellor in 1969. Each source has a card: who made it, when and why?
 
 Picture: Two young men sit in an audience and talk, the one on the right gesturing, a briefcase on his knees. Caption: Rudi Dutschke (right) at a protest meeting against the Vietnam War in Amsterdam, February 1968. He was one of the best-known faces of the student movement.
 
@@ -60,6 +62,8 @@ Source card for the photo:
 - Why? | It recorded a news event
 - Relic or tradition? | A relic of its time
 
+In 1969 Willy Brandt became Federal Chancellor. A new chancellor tells parliament what the government plans to do. This is called a **government statement**. In it Brandt meant: good order only works if many people help to decide and take responsibility.
+
 > "Our people, like any other, needs its inner order. But in the 1970s we shall have in this country only as much order as we encourage shared responsibility. Such a democratic order needs extraordinary patience in listening and extraordinary effort to understand each other. We want to dare more democracy." (own translation)
 >
 > – Willy Brandt (Federal Chancellor), Government statement in the Bundestag, 1969
@@ -71,24 +75,32 @@ Source card for the government statement:
 - When? | 28 October 1969
 - For whom? | For the Bundestag and the public
 - Why? | He set out what his government wanted
-- Relic or tradition? | A relic: the official record of the sitting
+- Relic or tradition? | A relic: the official record only noted what was said in the sitting
 
 ### What did the 1968 generation want?
 
-The **1968 movement** was a protest movement mainly of young people and students. It had several causes:
+The **1968 movement** was a protest movement mainly of young people and students. Many of them had grown up after the war. Older people had lived through war and hardship and wanted calm and order. Many young people found this order too strict. They wanted to have a say themselves.
 
-- They protested against the USA's **Vietnam War**.
+The protest had several causes:
+
+- The young people protested against the USA's **Vietnam War**. The pictures of violence and suffering outraged them.
 - They accused the parents' generation of keeping silent about the Nazi period.
-- They wanted reforms at universities and more say.
-- They opposed the **emergency laws**, which could restrict basic rights in an emergency.
+- They wanted reforms at universities and more say there.
+- They opposed the planned **emergency laws**.
 
-On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in Berlin. That radicalised many. In April 1968 Rudi Dutschke was shot at. In May 1968 the Bundestag passed the emergency laws. The movement changed how people dealt with each other: less obedience, more questions. The women's movement and the environmental movement built on it. A small group later turned to violence, the **RAF**.
+With the emergency laws the government wanted to make sure that the state could also act in a crisis, for example in a war. For this it was allowed to restrict some **basic rights**. These are rights that every person has, for example the right to say what you think. The opponents feared that a government could misuse this. Despite the protests, the Bundestag passed the laws in May 1968.
 
-**Eastern view:** In the GDR there was no comparable protest movement in 1968. The crushing of the "Prague Spring" in August 1968 caused scattered protests there.
+Violence made the quarrel worse. On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in Berlin. After that many students thought and acted more radically. In April 1968 Rudi Dutschke was shot at.
 
-**Note:** Brandt's sentence "Dare more democracy" took up the demand for participation.
+In 1969 the new Federal Chancellor Willy Brandt said: "We want to dare more democracy." With this he took up the wish for participation.
 
-- **1968 movement**: A protest movement of young people in the 1960s that demanded more say and questioned the parents' generation about the Nazi period.
+The movement changed how people dealt with each other: they obeyed less and asked more. The women's movement and the environmental movement later built on this movement. A small group, however, later turned to violence, the "Red Army Faction" (**RAF**).
+
+**Eastern view:** In the GDR there was no comparable protest movement in 1968. But 1968 was a restless year in the east too. In August tanks of the Soviet Union and its allies ended the "Prague Spring", the attempt in Czechoslovakia to create more freedom. Some individuals in the GDR protested against this.
+
+**Note:** young people protested against the war, the silence, the rules at universities and the emergency laws. Their protest changed the Federal Republic: more people wanted to have a say.
+
+- **1968 movement**: A protest movement of young people in the 1960s. It demanded more say and questioned the parents' generation about the Nazi period.
 
 ### Practice
 
@@ -100,12 +112,14 @@ On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in
 
 - Exercise `wirkung` (below)
 
+- Exercise `lage-und-gruende` (below)
+
 ### Exercise anlaesse
 
 - Task: Match each cause of the protests to the matching demand.
 - Answer format: match each item on the left with one on the right
 - Solution: Vietnam War – The USA should end its war; Silence of the parents' generation – Open questions about roles in National Socialism; Emergency laws – Protection of basic rights even in an emergency; Universities with fixed rules – More say for students
-- Explanation: All four causes belonged together, not only the war in Vietnam.
+- Explanation: The movement did not have just one cause. Besides the Vietnam War there were the silence, the universities and the emergency laws.
 - Link: [../?via=tutor#anlaesse](../?via=tutor#anlaesse)
 
 ### Exercise brandt-absicht
@@ -113,19 +127,19 @@ On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in
 - Task: Brandt said in 1969: "We want to dare more democracy." What intention lies behind it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Citizens were to be more involved and better informed. – The extract speaks of shared responsibility and patience in listening.
-  - ✗ The government wanted to ban the students' protests. – Brandt partly took up the demand for participation.
+  - ✓ Citizens were to get more shared responsibility. – The extract speaks of shared responsibility and patience in listening.
+  - ✗ The government wanted to ban the protests of the students. – Brandt spoke of more shared responsibility, not of bans.
   - ✗ The Federal Republic was to become more like the GDR. – The extract does not mention that.
-  - ✗ The federal government wanted to decide important questions alone. – The extract says the opposite: encourage shared responsibility.
-- Solution: Citizens were to be more involved and better informed.
-- Explanation: A head of government speaks here for his government, so it is its intention, not everybody's opinion.
+  - ✗ The government wanted to settle important questions mainly among experts. – The extract says the opposite: encourage shared responsibility.
+- Solution: Citizens were to get more shared responsibility.
+- Explanation: Brandt speaks for his government as its head. So the sentence shows what it wanted, not what everybody thought.
 - Link: [../?via=tutor#brandt-absicht](../?via=tutor#brandt-absicht)
 
 ### Exercise ereignisse-68
 
 - Task: Put the events in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. A policeman shoots the student Benno Ohnesorg, 2. An attempt is made on Rudi Dutschke's life, 3. The Bundestag passes the emergency laws, 4. Brandt announces more democracy in his government statement
+- Solution: 1. A policeman shoots the student Benno Ohnesorg, 2. Rudi Dutschke is shot at, 3. The Bundestag passes the emergency laws, 4. Brandt announces more democracy in his government statement
 - Explanation: The events ran from June 1967 to October 1969.
 - Link: [../?via=tutor#ereignisse-68](../?via=tutor#ereignisse-68)
 
@@ -134,10 +148,23 @@ On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in
 - Task: How is the effect of the 1968 movement best judged today?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It opened society to questions and participation, but a small group turned to violence. – Both belong to the balance.
-  - ✗ It changed nothing because the government rejected all demands. – Brandt took up part of the demands, and society changed.
-  - ✗ It led at once to the end of the quarrel with the parents' generation. – The argument about the Nazi period continued.
-  - ✗ It was a pure outbreak of violence without political aims. – Most protesters were non-violent and had clear aims.
-- Solution: It opened society to questions and participation, but a small group turned to violence.
+  - ✓ It brought more questions and more say, but a small group turned to violence. – A judgement needs both: what got better and where there was violence.
+  - ✗ It changed little because the government rejected almost all demands. – Brandt took up part of the demands, and society changed.
+  - ✗ It quickly ended the quarrel with the parents' generation about the Nazi period. – The argument about the Nazi period continued.
+  - ✗ It was mainly a revolt against authority without clear aims. – Most protesters were non-violent and had clear aims.
+- Solution: It brought more questions and more say, but a small group turned to violence.
 - Explanation: A reasoned judgement names effect and limits, not only one of the two.
 - Link: [../?via=tutor#wirkung](../?via=tutor#wirkung)
+
+### Exercise lage-und-gruende
+
+- Task: (a) Describe in your own words what the situation of young people in the Federal Republic was like around 1968 and what led them to protest. (b) What would have had to change around them for the young people to act differently?
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) I describe the situation: many young people wanted a say and found the older generation's order too strict. Source: [/westen/68er/#erklaerung](../../../westen/68er/#erklaerung)
+  - P2 (content) I name at least two causes of the protest and explain why they moved the young people. Source: [/westen/68er/#erklaerung](../../../westen/68er/#erklaerung)
+  - P3 (content) I name a change from outside and say which cause it would have removed. Source: [/westen/68er/#erklaerung](../../../westen/68er/#erklaerung)
+  - P4 (form) I give reasons with "because" or "so".
+- Model answer: (a) Many young people had grown up after the war. Older people wanted calm and order, the young wanted to have a say. They protested because they found the USA's Vietnam War terrible. Also, many older people kept silent about the Nazi period, and students had little say at universities. The emergency laws frightened them, because with these the state could restrict basic rights. When a policeman shot Benno Ohnesorg, the protest became sharper for many. (b) The young people might have protested less if their reasons had gone: if the USA had ended the war, the parents had talked openly about the Nazi period, students had had more say at universities and the government had responded to their worries about the emergency laws. Nobody can know this for sure.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#lage-und-gruende](../?via=tutor#lage-und-gruende)

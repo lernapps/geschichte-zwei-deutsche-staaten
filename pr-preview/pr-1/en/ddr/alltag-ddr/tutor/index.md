@@ -45,9 +45,13 @@ Describe daily life in the GDR: school, leisure, work and shopping, with eastern
 
 **Key question: What was life like for children and adults in the GDR, and what was not free about it?**
 
-Anke (invented) is 14. In spring 1964 she takes part in the **Jugendweihe**, a state ceremony that in the GDR took the place of confirmation for many. Her parents are not thrilled, but they want no trouble. Anke was a Pioneer and is now in the FDJ. Both her parents work.
+Anke (invented) is 14. In spring 1964 she takes part in the **Jugendweihe**. This is a ceremony of the state that marks young people's step towards adulthood. In the GDR it took the place of confirmation, a ceremony of the Protestant church, for many. Anke's parents are not thrilled. They go along all the same, because they want no trouble.
+
+As a child Anke was in the Pioneers, the organisation for children. Now she is in the FDJ, the organisation for young people. Both her parents work.
 
 ### A factory photo
+
+What does a photo from a firm tell us about everyday life? This one is about a television.
 
 Picture: Two young men, a man and a woman sit on chairs and look at a television in a cabinet. Caption: Four people in front of a television built in the factory, GDR 1953/54.
 
@@ -56,23 +60,27 @@ Source card for the factory photo:
 - What? | A photo of people in front of a GDR television
 - Who? | Unknown photographer of the telecommunications works
 - When? | 1953/54
-- For whom? | For the firm, as factory documentation
+- For whom? | For the firm, to record its work
 - Why? | It shows a product of the works
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time, but probably staged (photo of 1953/54, scene of 1964: a different time)
+- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time, but the scene was probably set up for the photo. Note: it is about ten years older than Anke's Jugendweihe
 
 ### School, work, shopping
 
-**School and youth:** All children went to the same school for ten years. There was the children's organisation of the **Pioneers** (Young Pioneers and Thälmann Pioneers) and then the youth organisation **FDJ**. The subject civics taught the SED's view. Those who refused could face disadvantages at university and at work.
+**School and youth:** The SED wanted to win children over to the state early. All went to the same kind of school for ten years. Almost all joined the **Pioneers**, the organisation for children (Young Pioneers and Thälmann Pioneers). After that came the **FDJ** (Free German Youth), the organisation for young people. In the subject civics pupils learned the SED's view. Those who did not take part might not get a university place or the job they wanted. The churches, too, were under pressure, because the SED wanted no influence besides its own.
 
-**Work:** Almost everyone had a job, most women too. Firms often offered nurseries and holiday places. That was social security.
+**Work:** Almost everyone had a job, most women too. The state needed them as workers. That is why many firms offered nurseries, and often holiday places as well. This gave families security. In the GDR there was a right to work, but also a duty to work.
 
-**Housing and shopping:** Rents and basic foods were cheap. But homes, cars and much of everyday life were lacking. For a car like the Trabant people waited many years. In areas with western reception many watched western television. People had niches, such as the allotment garden, where they were among themselves.
+**Housing and shopping:** Rents and basic foods such as bread were cheap, because the state fixed the prices. Still, much was lacking: there were too few homes, too few cars and often too few everyday things. For a Trabant, a car made in the GDR, people waited many years.
 
-**Eastern view and western view:** The SED spoke of social security and community. In the west people mainly saw the lack of freedom and choice. Many people in the GDR experienced both.
+**Leisure:** Where western stations could be received, many watched western television. Many also looked for a place where the state had little say, such as an allotment garden, a small rented garden on the edge of town. There they were among themselves.
+
+**Eastern view and western view:** The SED praised social security and community. In the west people mainly saw that freedom and choice were missing. Many people in the GDR experienced both.
+
+**Note:** Everyday life in the GDR offered security in work and rent. In return the state expected people to take part, and much was lacking.
 
 - **Jugendweihe**: A state ceremony for 14-year-olds in the GDR that took the place of confirmation for many.
 
-Comparison table east – west: daily life and youth:
+What were youth, work and shopping like in west and east?:
 - Feature | West | East
 - Youth | Clubs, churches, leisure | Pioneers and FDJ, churches under pressure
 - Work | Work for most | Right and duty to work
@@ -90,12 +98,16 @@ Comparison table east – west: daily life and youth:
 
 - Exercise `sichten` (below)
 
+- Exercise `lage-1953` (below)
+
+- Exercise `anders-1953` (below)
+
 ### Exercise einrichtungen
 
 - Task: Match each GDR institution to its task.
 - Answer format: match each item on the left with one on the right
-- Solution: Pioneer organisation – Children's organisation that appeared at school; FDJ – Youth organisation that many joined from 14; Jugendweihe – State ceremony in place of confirmation; Civics – School subject with the SED's view
-- Explanation: All four institutions tied children early to the state.
+- Solution: Pioneer organisation – Organisation for children, closely linked to school; FDJ – Organisation for young people from the age of 14; Jugendweihe – Ceremony of the state in place of confirmation; Civics – School subject with the SED's view
+- Explanation: All four were meant to tie young people to the state early.
 - Link: [../?via=tutor#einrichtungen](../?via=tutor#einrichtungen)
 
 ### Exercise sicherheit-und-mangel
@@ -103,13 +115,13 @@ Comparison table east – west: daily life and youth:
 - Task: What was part of daily life in the GDR? Choose all correct ones.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Almost all adults, most women too, had work. – That was a security many later missed.
-  - ✗ You could buy a car in a shop at any time on request. – People waited many years for a Trabant.
+  - ✓ Almost all adults, most women too, had work. – Many later missed the secure jobs.
+  - ✗ A car could usually be bought in a shop after waiting a few months. – People waited many years for a Trabant.
   - ✓ Rent and basic foods were cheap. – The state fixed these prices.
   - ✓ Whoever refused the Jugendweihe could face disadvantages. – That shows how much the state intervened in daily life.
-  - ✗ School deliberately left the party's view out of lessons. – Civics taught the SED's view.
+  - ✗ School kept the party's opinion out of lessons. – Civics taught the SED's view.
 - Solution: Almost all adults, most women too, had work.; Rent and basic foods were cheap.; Whoever refused the Jugendweihe could face disadvantages.
-- Explanation: Social security and pressure belonged together.
+- Explanation: The state gave security and at the same time expected people to take part.
 - Link: [../?via=tutor#sicherheit-und-mangel](../?via=tutor#sicherheit-und-mangel)
 
 ### Exercise lebensweg
@@ -117,7 +129,7 @@ Comparison table east – west: daily life and youth:
 - Task: Put Anke's path through the institutions of the GDR in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Joining the Pioneer organisation, 2. Jugendweihe, 3. Vocational training, 4. Work in a firm
-- Explanation: The state accompanied life from school to the firm.
+- Explanation: From school to the firm the state was always there.
 - Link: [../?via=tutor#lebensweg](../?via=tutor#lebensweg)
 
 ### Exercise werksfoto
@@ -125,12 +137,12 @@ Comparison table east – west: daily life and youth:
 - Task: The factory photo shows people in front of a GDR television. What can you conclude from the photo alone about daily life in the GDR?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ That the works built televisions and took staged photos of them – The card says: factory documentation, staged.
-  - ✗ That every family in the GDR owned a television in 1954 – A works photo does not show how common something was in the whole country.
+  - ✓ That the works built televisions and took staged photos of them – The works had the photo made for itself, and the scene is probably staged.
+  - ✗ That every family in the GDR owned a television in 1954 – A photo from one works does not tell how many families in the whole country had a television.
   - ✗ That people in the GDR could shape their daily lives freely – The photo says nothing about that.
   - ✗ That television in the GDR came only from the west – The set was built in the GDR.
 - Solution: That the works built televisions and took staged photos of them
-- Explanation: A photo proves exactly what it shows, not the whole of daily life.
+- Explanation: A photo shows only a small part, not the whole of daily life.
 - Link: [../?via=tutor#werksfoto](../?via=tutor#werksfoto)
 
 ### Exercise sichten
@@ -139,9 +151,33 @@ Comparison table east – west: daily life and youth:
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Many experienced security in work and rent and at the same time pressure and shortages. – Both belong to daily life and to many memories.
-  - ✗ All people in the GDR were happy because the state arranged everything. – That takes over only the SED's view.
-  - ✗ Life was like in the west, only with other names for the institutions. – There was no free choice of organisations.
-  - ✗ All people in the GDR suffered constantly from hunger and fear. – That takes over only one view and does not fit all accounts.
+  - ✗ Most people in the GDR were content because the state arranged many things. – Only the SED saw it like that. The pressure and the shortages are missing.
+  - ✗ Life was like in the west, only with other names for the institutions. – In the west people could choose clubs freely. In the GDR there were only the state's organisations for the young.
+  - ✗ Most people in the GDR suffered constantly from hunger and fear. – That sees only the bad side. Many also experienced security.
 - Solution: Many experienced security in work and rent and at the same time pressure and shortages.
-- Explanation: A reasoned judgement lets both experiences stand.
+- Explanation: A fair judgement names both: the security and the pressure.
 - Link: [../?via=tutor#sichten](../?via=tutor#sichten)
+
+### Exercise lage-1953
+
+- Task: To finish, think back to the uprising of 1953. Describe in your own words what the situation in the GDR was like in June 1953 and what led people to rise up against the government.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The workers were to work more for the same wage. Source: [/ddr/aufstand-17-juni/#erklaerung](../../../ddr/aufstand-17-juni/#erklaerung)
+  - P2 (content) The discontent went beyond the work norms: many wanted the government to resign and free elections. Source: [/ddr/aufstand-17-juni/#erklaerung](../../../ddr/aufstand-17-juni/#erklaerung)
+  - P3 (form) Full sentences that show how things are connected (because, so).
+- Model answer: In 1953 the GDR was short of money and of many goods. So the government demanded more work from the workers for the same wage. Many were already unhappy, and now they protested. Because even the withdrawal of the higher norms was no longer enough for them, they demanded that the government resign and that there be free elections.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#lage-1953](../?via=tutor#lage-1953)
+
+### Exercise anders-1953
+
+- Task: What would have had to change around them for people to act differently in June 1953?
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) I name a change in work, pay or supplies. Source: [/ddr/aufstand-17-juni/#erklaerung](../../../ddr/aufstand-17-juni/#erklaerung)
+  - P2 (content) I name a political change, for example free elections. Source: [/ddr/aufstand-17-juni/#erklaerung](../../../ddr/aufstand-17-juni/#erklaerung)
+  - P3 (form) I give a reason for each change with "because".
+- Model answer: If the government had not demanded more work for the same wage and if there had been enough goods, the protest would probably not have broken out in this way, because the trigger would have been missing. If people had been able to vote the SED out in free elections, they could have changed things without an uprising. But for that the Soviet Union would also have had to allow free elections, because the SED relied on its power. These are reasoned guesses, not facts.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#anders-1953](../?via=tutor#anders-1953)

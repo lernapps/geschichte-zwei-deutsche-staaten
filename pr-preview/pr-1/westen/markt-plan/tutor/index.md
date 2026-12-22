@@ -39,21 +39,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Marktwirtschaft und Planwirtschaft“
 
-Soziale Marktwirtschaft im Westen und Planwirtschaft im Osten vergleichen, mit zwei Quellen und einer Tabelle.
+Die soziale Marktwirtschaft im Westen mit der Planwirtschaft im Osten vergleichen, mit zwei Quellen und einer Tabelle.
 
 ### Zwei Puppen, zwei Läden
 
 **Leitfrage: Wer entschied in Ost und West, was hergestellt und verkauft wurde?**
 
-Katrin und Anke sind **erfundene** Cousinen. Beide werden 1959 neun Jahre alt (beide sind 1950 geboren). Katrin sucht sich in Köln im Kaufhaus eine Puppe aus: Es gibt viele Modelle. Anke bekommt in Leipzig auch eine Puppe, aber ihre Mutter musste dafür in mehreren Läden fragen. Nach diesem Kapitel kannst du erklären, woran das lag.
+Katrin und Anke sind **erfundene** Cousinen. Beide sind 1950 geboren und werden 1959 neun Jahre alt. Katrin sucht sich in Köln im Kaufhaus eine Puppe aus. Dort gibt es viele Modelle. Anke bekommt in Leipzig auch eine Puppe. Ihre Mutter musste dafür aber in mehreren Läden fragen. Am Ende dieser Seite kannst du erklären, woran das lag.
 
 ### Zwei Quellen nebeneinander
+
+Was versprach die DDR den Menschen, und wie begründete man im Westen die Marktwirtschaft? Darauf antworten zwei Quellen: ein Plakat aus dem Osten und eine Rede aus dem Westen. Mit dem Plakat wollte die Staatspartei der DDR die Menschen für ihren Plan gewinnen. Mit der Rede verteidigte ein Politiker aus dem Westen seine Wirtschaftspolitik.
 
 Bild: Rot-beige Plakatkarte der DDR mit vielen roten Symbolen für Bauvorhaben, links Balkendiagramme, oben der rote Titel. Bildunterschrift: Plakatkarte der SED zum Siebenjahrplan 1959: Bauvorhaben, die bis 1965 fertig sein sollten. Die SED war die Staatspartei der DDR.
 
 > Mit der wirtschaftspolitischen Wendung von der Zwangswirtschaft hin zur Marktwirtschaft haben wir mehr getan, als nur im engeren Sinne marktwirtschaftliche Maßnahmen getroffen.
 >
 > – Ludwig Erhard (1948 Wirtschaftsdirektor der Bizone), Auszug aus „Wohlstand für alle“ (1957), beruht auf einer Rede von 1948
+
+Wer hat die beiden Quellen gemacht, und warum? Das zeigen die zwei Quellenkärtchen. Sie fragen auch: Ist die Quelle ein **Überrest** oder eine **Tradition**? Ein Überrest ist unabsichtlich erhalten geblieben, zum Beispiel ein Alltagsgegenstand. Eine Tradition wurde bewusst für andere gestaltet, zum Beispiel ein Plakat oder ein Buch. Denk daran: Das Plakat zeigt, was die SED versprach, nicht, was in den Läden lag.
 
 Quellenkärtchen: Plakatkarte der SED (Ostsicht):
 - Frage | Antwort
@@ -62,32 +66,40 @@ Quellenkärtchen: Plakatkarte der SED (Ostsicht):
 - Wann? | 1959
 - Für wen? | Für die Bevölkerung der DDR
 - Warum? | Sie sollte für den Plan werben und Stolz wecken
-- Überrest (aus der Zeit) oder Tradition (später erzählt)? | Tradition: bewusst für die Öffentlichkeit gestaltete Werbung
+- Überrest oder Tradition? | Tradition: bewusst für die Öffentlichkeit gestaltete Werbung
 
 Quellenkärtchen: Rede Erhards (Westsicht):
 - Frage | Antwort
 - Was? | Auszug aus einer Rede, später gedruckt
-- Wer? | Ludwig Erhard, 1948 Wirtschaftsdirektor der Bizone, später Wirtschaftsminister
+- Wer? | Ludwig Erhard, 1948 Wirtschaftsdirektor der Bizone (amerikanische und britische Besatzungszone), später Wirtschaftsminister
 - Wann? | Rede 1948, Buch 1957
 - Für wen? | Für Zuhörer auf einem Parteitag, später für Leser seines Buches
-- Warum? | Er verteidigte die Wende zur Marktwirtschaft und wertete die frühere Lenkung ab
-- Überrest (aus der Zeit) oder Tradition (später erzählt)? | Tradition: bewusst gehaltene Rede, 1957 rückblickend gedruckt
+- Warum? | Er wollte die Wende zur Marktwirtschaft verteidigen und kritisierte die frühere Lenkung durch den Staat
+- Überrest oder Tradition? | Tradition: Erhard wählte die Rede 1957 im Rückblick für sein Buch aus
 
 ### Wer entscheidet über die Wirtschaft?
 
-**Soziale Marktwirtschaft** (Bundesrepublik): Unternehmen gehören Privatleuten. Sie entscheiden selbst, was sie herstellen. Die **Preise** entstehen auf dem Markt aus Angebot und Nachfrage. Der Staat sorgt für Regeln und für sozialen Ausgleich, zum Beispiel mit Renten. Schon im Juni 1948 hatte die **Währungsreform** in den Westzonen neues Geld gebracht: Danach kamen Waren zurück in die Läden.
+Nach dem Krieg fehlten viele Waren. Beide deutsche Staaten mussten deshalb entscheiden: Wer bestimmt, was hergestellt wird? Sie gaben darauf verschiedene Antworten.
 
-**Planwirtschaft** (DDR): Eine staatliche Plankommission legt in Plänen fest, was in welcher Menge hergestellt wird. Die großen Betriebe waren „volkseigen“ (**VEB**, „Volkseigener Betrieb“), also Staatsbesitz. Der **Siebenjahrplan** (1959 bis 1965) war so ein Plan. Der Staat legte auch viele Preise fest. Das hielt Mieten und Brot billig. Aber der Plan passte oft nicht zu dem, was die Menschen wollten. So fehlten Waren, die nicht im Plan standen.
+**Soziale Marktwirtschaft** (Bundesrepublik): Die meisten Unternehmen gehören Privatleuten. Sie entscheiden selbst, was sie herstellen. Die **Preise** entstehen auf dem Markt: Sie hängen davon ab, wie viel angeboten und wie viel gekauft wird. Der Staat macht dafür Regeln. Er hilft auch Menschen, die Unterstützung brauchen, zum Beispiel mit Renten. Deshalb heißt diese Marktwirtschaft „sozial“.
 
-**Merke:** Die Plakatkarte zeigt, was die SED versprach, nicht, was in den Läden lag. Beim Kärtchen heißt „Überrest“: Etwas wurde unabsichtlich überliefert, zum Beispiel ein Alltagsgegenstand. „Tradition“ ist etwas, das bewusst für andere gestaltet wurde, wie ein Plakat oder eine Rede. Erhard spricht von der **Zwangswirtschaft**: So nannte er die Zeit nach dem Krieg, in der der Staat Waren zuteilte und Preise festlegte. Das Wort ist seine eigene, abwertende Wertung.
+Am Anfang stand die **Währungsreform**: Im Juni 1948 bekamen die Westzonen neues Geld, die **D-Mark**. Danach kamen wieder Waren in die Läden. Erhard und andere wollten den Markt, weil sie glaubten: Wenn Unternehmen selbst entscheiden und verdienen können, stellen sie mehr her.
 
-**Darstellung:** Dieser Text ist selbst eine Darstellung von heute, keine Quelle.
+Die Zeit davor nennt Erhard **Zwangswirtschaft**. Damals teilte der Staat Waren zu und legte Preise fest. Mit dem Wort „Zwang“ zeigt Erhard, dass er das schlecht fand.
 
-- **Soziale Marktwirtschaft**: Eine Wirtschaft mit privaten Betrieben und Preisen aus Angebot und Nachfrage, in der der Staat für Regeln und sozialen Ausgleich sorgt.
+**Planwirtschaft** (DDR): Eine staatliche Plankommission schreibt in Plänen vor, was in welcher Menge hergestellt wird. Die großen Betriebe gehörten dem Staat. Sie hießen „volkseigen“, kurz **VEB** („Volkseigener Betrieb“). Der **Siebenjahrplan** (1959 bis 1965) war so ein Plan.
+
+Die SED wollte die Planwirtschaft, weil sie den privaten Besitz großer Betriebe für ungerecht hielt. Der Staat sollte alle versorgen. Deshalb legte er auch viele Preise fest. So blieben Mieten und Brot billig. Trotzdem fehlten oft Waren, denn der Plan passte nicht immer zu den Wünschen der Menschen. Was nicht im Plan stand, gab es oft nicht zu kaufen.
+
+**Merke:** Im Westen entschieden vor allem Unternehmen und der Markt, was hergestellt wurde. Im Osten entschied der staatliche Plan.
+
+- **Soziale Marktwirtschaft**: Eine Wirtschaft mit privaten Betrieben und Preisen aus Angebot und Nachfrage. Der Staat macht Regeln und unterstützt Menschen, die Hilfe brauchen.
 
 - **Planwirtschaft**: Eine Wirtschaft, in der der Staat in Plänen festlegt, was hergestellt wird, und viele Preise bestimmt.
 
 - **SED**: Die Sozialistische Einheitspartei Deutschlands, die Staatspartei der DDR.
+
+Wie kamen die Waren und Dienstleistungen zustande, die man kaufen konnte? Die Tabelle vergleicht, wer entschied, wem die Betriebe gehörten und wer die Preise festlegte.
 
 Vergleichstabelle Ost – West: Wirtschaft:
 - Merkmal | Westen | Osten
@@ -111,10 +123,10 @@ Vergleichstabelle Ost – West: Wirtschaft:
 
 ### Aufgabe plakat-einordnen
 
-- Aufgabe: Die Plakatkarte der SED zeigt viele Bauvorhaben des Siebenjahrplans. Welche Aussage ist aus Karte und Kärtchen am besten belegt?
+- Aufgabe: Die Plakatkarte der SED zeigt viele Bauvorhaben des Siebenjahrplans. Was kannst du mit der Karte und ihrem Kärtchen sicher belegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dass 1959 die Partei diese Bauten als ihre Ziele zeigte – Das ist es, was Karte und Kärtchen zeigen.
+  - ✓ Dass 1959 die Partei diese Bauten als ihre Ziele zeigte – Genau das zeigen Karte und Kärtchen: Ziele der Partei.
   - ✗ Dass alle gezeigten Bauten bis 1965 wirklich fertig wurden – Die Karte erschien 1959 und zeigt Geplantes, nicht Fertiges.
   - ✗ Dass die Karte beweist, wie gut die Wirtschaft der DDR 1959 funktionierte – Eine Karte der Partei beweist nicht, dass der Plan gelang.
   - ✗ Dass die meisten Menschen in der DDR den Plan 1959 gut fanden – Die Karte sagt nichts über die Meinung der Menschen.
@@ -131,7 +143,7 @@ Vergleichstabelle Ost – West: Wirtschaft:
   - ✗ Der Staat legte nur die Preise fest, die Mengen bestimmten die Betriebe. – Auch die Mengen standen im staatlichen Plan.
   - ✓ Waren, die nicht im Plan standen, fehlten oft in den Läden. – Der Plan passte nicht immer zu dem, was die Menschen suchten.
   - ✗ Jeder große Betrieb entschied selbst, was er herstellen wollte. – Die großen Betriebe waren volkseigen und folgten dem Plan.
-  - ✗ Die Währungsreform von 1948 führte im Westen die Planwirtschaft ein. – Die Währungsreform brachte im Westen neues Geld und leitete die Marktwirtschaft ein.
+  - ✗ Die Währungsreform von 1948 führte im Westen die Planwirtschaft ein. – Die Währungsreform brachte im Westen die D-Mark und leitete die Marktwirtschaft ein.
 - Lösung: Der Staat bestimmte viele Preise, auch für Brot und Mieten.; Waren, die nicht im Plan standen, fehlten oft in den Läden.
 - Erklärung: In der DDR entschied der Staat vorher über Mengen und viele Preise.
 - Link: [../?via=tutor#planwirtschaft-folgen](../?via=tutor#planwirtschaft-folgen)
@@ -141,12 +153,12 @@ Vergleichstabelle Ost – West: Wirtschaft:
 - Aufgabe: Ein Betrieb der DDR stellt mehr Fernseher her, als der Plan vorsieht. Die Kundschaft sucht aber Kühlschränke. Was folgt am wahrscheinlichsten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Fernseher bleiben liegen, und Kühlschränke fehlen weiter. – Der Plan reagiert nicht von selbst auf die Nachfrage.
+  - ✓ Fernseher bleiben liegen, und Kühlschränke fehlen weiter. – Der Plan ändert sich nicht von selbst, wenn die Kundschaft etwas anderes sucht.
   - ✗ Der Staat ändert den Plan sofort, und die Läden füllen sich mit Kühlschränken. – Pläne wurden nur langsam und von oben geändert.
   - ✗ Der Betrieb darf die Fernseher billiger anbieten, bis sie verkauft sind. – Viele Preise legte der Staat fest.
   - ✗ Kühlschränke werden aus dem Westen eingeführt und billig verteilt. – Dafür fehlte der DDR das Geld.
 - Lösung: Fernseher bleiben liegen, und Kühlschränke fehlen weiter.
-- Erklärung: Ein starrer Plan kann Angebot und Nachfrage nicht gut abgleichen.
+- Erklärung: Ein Plan steht lange vorher fest. Deshalb passt das Angebot oft nicht zu dem, was die Menschen kaufen wollen.
 - Link: [../?via=tutor#weg-des-plans](../?via=tutor#weg-des-plans)
 
 ### Aufgabe wirtschaft-ost-west
@@ -161,7 +173,7 @@ Vergleichstabelle Ost – West: Wirtschaft:
 
 - Aufgabe: Ordne jedem Begriff das passende Beispiel zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: VEB – Eine Bäckerei in Leipzig, die dem Staat gehört; Währungsreform 1948 – Neue Mark in den Westzonen, danach füllen sich die Regale; Soziale Marktwirtschaft – Ein Händler senkt den Preis, weil kaum jemand kauft; Siebenjahrplan – Die Regierung legt fest, wie viele Wohnungen entstehen sollen
+- Lösung: VEB – Eine Bäckerei in Leipzig, die dem Staat gehört; Währungsreform 1948 – Die D-Mark kommt in die Westzonen, danach füllen sich die Regale; Soziale Marktwirtschaft – Ein Händler senkt den Preis, weil kaum jemand kauft; Siebenjahrplan – Die Regierung legt fest, wie viele Wohnungen entstehen sollen
 - Erklärung: Jedes Beispiel zeigt den Begriff im Alltag: Eigentum, Geld, Preis oder Plan.
 - Link: [../?via=tutor#begriffe-zuordnen](../?via=tutor#begriffe-zuordnen)
 
@@ -170,10 +182,10 @@ Vergleichstabelle Ost – West: Wirtschaft:
 - Aufgabe: Katrins Mutter wählt 1959 zwischen vielen Puppen, Ankes Mutter fragt in mehreren Läden. Welcher Unterschied der Wirtschaftsordnungen erklärt das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Osten legte der Staat Mengen vorher fest, im Westen richteten Händler sich nach den Kunden. – Das trifft den Kern: Plan gegen Markt.
+  - ✓ Im Osten legte der Staat die Mengen vorher fest, im Westen richteten sich Händler nach den Kunden. – Richtig: Im Osten bestimmte der Plan das Angebot, im Westen der Markt.
   - ✗ Im Osten fehlte der Rohstoff für Spielzeug, im Westen wurde er billig aus den USA geliefert. – Auch im Osten gab es Fabriken und Spielzeug.
   - ✗ Im Westen legte der Staat alle Preise fest, im Osten setzten Händler sie nach den Kunden. – Das ist vertauscht: Im Osten bestimmte der Staat viele Preise.
-  - ✗ Im Osten durfte Spielzeug nur an Kinder von Parteimitgliedern verkauft werden. – Spielzeug war nicht verboten. Es wurde nur nach Plan hergestellt.
-- Lösung: Im Osten legte der Staat Mengen vorher fest, im Westen richteten Händler sich nach den Kunden.
+  - ✗ Im Osten durfte Spielzeug nur an Kinder von Parteimitgliedern verkauft werden. – So eine Regel gab es nicht. Spielzeug wurde aber nach Plan hergestellt.
+- Lösung: Im Osten legte der Staat die Mengen vorher fest, im Westen richteten sich Händler nach den Kunden.
 - Erklärung: Die Szene der beiden Cousinen ist erfunden und zeigt den Unterschied nur als Beispiel. Belege dafür liefern die Quellen und der Text.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)

@@ -39,17 +39,21 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “German reunification”
 
-Describe the steps to German unity on 3 October 1990, with the Two-Plus-Four Treaty, a look back and questions for eyewitnesses.
+Describe the steps to German unity on 3 October 1990, get to know the Two-Plus-Four Treaty, look back and put questions to eyewitnesses.
 
 ### Katrin and Anke at the Brandenburg Gate
 
 **Key question: How did it go from the open border in November 1989 to unity on 3 October 1990, and who had to agree?**
 
-On 3 October 1990 Katrin and Anke (both invented, both 40) meet in Berlin. They stand at the Brandenburg Gate. Katrin says: "Now we are one country." Anke answers: "And tomorrow I start applying for jobs, because my firm is closing."
+On 3 October 1990 Katrin and Anke (both invented, both 40) meet in Berlin. They stand at the Brandenburg Gate. Katrin says: "Now we are one country." Anke is glad, but she is also worried: "And tomorrow I start applying for jobs, because my firm is closing. It cannot keep up with firms in the west."
+
+What changed on the map on 3 October 1990? Compare the two stages.
 
 Interactive: Map of Germany in two stages: until 1990 the Federal Republic and the GDR, since 3 October 1990 a united Germany.
 
 ### Three sources on unity
+
+What did unity mean, and who had to agree to it? Look at three sources: a sentence by Willy Brandt, a treaty and a photo. On 10 November 1989 Brandt gave a speech at the Schöneberg town hall in West Berlin. On the same day he spoke to the radio station SFB. The sentence comes from that interview. Each has a source card.
 
 > "Now we are in a situation in which what belongs together is growing together again." (own translation)
 >
@@ -61,23 +65,23 @@ Source card for Brandt's sentence (western view):
 - Who? | Willy Brandt, former Federal Chancellor
 - When? | 10 November 1989, one day after the fall of the Wall
 - For whom? | For radio listeners
-- Why? | He put the day in context
-- Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time
+- Why? | He wanted to explain what the day meant
+- Relic (passed on unintentionally) or tradition (made deliberately for others)? | For the year 1989 a relic of its time
 
 > "The united Germany shall comprise the territories of the Federal Republic of Germany, the German Democratic Republic and the whole of Berlin. Its external borders shall be the borders of the German Democratic Republic and the Federal Republic of Germany and shall be definitive from the date on which the present treaty comes into force." (own translation)
 >
-> – FRG, GDR, France, United Kingdom, USSR, USA, Two-Plus-Four Treaty, Article 1, 12 September 1990
+> – Federal Republic, GDR, France, Britain, Soviet Union, USA, Two-Plus-Four Treaty, Article 1, 12 September 1990
 
 Source card for the Two-Plus-Four Treaty:
 - Question | Answer
-- What? | The first article of a treaty under international law
+- What? | The first article of a treaty between states
 - Who? | The two German states and the four victorious powers of the Second World War
 - When? | 12 September 1990
 - For whom? | For the governments of the world and the population
-- Why? | It fixed the borders of united Germany
+- Why? | The states wanted to fix the borders of united Germany
 - Relic (passed on unintentionally) or tradition (made deliberately for others)? | A relic of its time, an official text
 
-Picture: Officers in various uniforms and two gentlemen in suits walk across the cobbled courtyard of a palace, a military band on the left and soldiers lined up on the right. Caption: Farewell ceremony of the western city commandants in front of Charlottenburg Palace, 1990, in connection with German unity (exact date unclear).
+Picture: Officers in various uniforms and two gentlemen in suits walk across the cobbled courtyard of a palace, a military band on the left and soldiers lined up on the right. Caption: The city commandants commanded the troops of the western victorious powers in Berlin. With unity their task ended, so they were given a farewell in front of Charlottenburg Palace in 1990 (exact date unclear).
 
 Source card for the photo of the farewell ceremony:
 - Question | Answer
@@ -90,11 +94,23 @@ Source card for the photo of the farewell ceremony:
 
 ### The steps to unity
 
-On 18 March 1990 the first free election of the Volkskammer took place in the GDR. On 1 July 1990 the D-Mark came to the GDR. That was the **currency union**. On 31 August 1990 both states concluded the Unification Treaty. The four victorious powers also had to agree, because they had held rights in Germany since 1945. That was settled by the **Two-Plus-Four Treaty** of 12 September 1990: the two German states negotiated with the USA, the Soviet Union, Britain and France. The borders were confirmed. The border with Poland was fixed in November 1990 in a treaty of its own. On 3 October 1990 the GDR joined the Federal Republic.
+After the fall of the Wall many people in the GDR wanted to live freely and as well as people in the west. On 18 March 1990 they freely elected their parliament, the Volkskammer, for the first time. Most voted for parties that wanted unity quickly.
 
-**Western view and eastern view:** In the west many celebrated unity but worried about costs. In the east many linked unity with freedom and travel, but also with closing firms and unemployment.
+Many were still moving to the west. So on 1 July 1990 the D-Mark, the money of the Federal Republic, came to the GDR. That was the **currency union**.
+
+The federal government wanted unity too, because it had long been its aim. On 31 August 1990 the two German states concluded the Unification Treaty. It settled how two states were to become one.
+
+But the Germans could not decide this alone. The four victorious powers of the Second World War, the USA, the Soviet Union, Britain and France, had held rights in Germany since 1945. The neighbours also wanted to be sure that a larger Germany would not move any borders. So the two German states negotiated with the four powers. On 12 September 1990 all six signed the **Two-Plus-Four Treaty**. It confirmed the borders. The shared border was especially important to Poland. It was fixed in November 1990 in a treaty of its own.
+
+On 3 October 1990 the GDR joined the Federal Republic.
+
+**Western view:** Many celebrated unity but worried about the costs.
+
+**Eastern view:** Many were glad about freedom and travel. At the same time many firms could not keep up with competition from the west. They closed, and many people lost their jobs.
 
 - **Two-Plus-Four Treaty**: The 1990 treaty in which the four victorious powers agreed to unity and the borders of united Germany were recognised.
+
+How did the two states differ until 1990? The table sums up what you compared in the chapters.
 
 Looking back: comparison table east – west:
 - Feature | West | East
@@ -102,7 +118,6 @@ Looking back: comparison table east – west:
 - Politics | Democracy | SED dictatorship
 - Daily life | Wide choice | Security and shortages
 - Youth | Free clubs | Pioneers and FDJ
-- Weakness | Inequality and unemployment | Shortages and pressure
 
 ### Practice
 
@@ -116,7 +131,9 @@ Looking back: comparison table east – west:
 
 ### Developing questions for eyewitnesses
 
-**Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**: vivid, but personal. A good question is open and does not steer the answer. You can find published interviews in the eyewitness portal. Before your own conversation, ask whether you may take notes.
+**Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**. They are vivid, but they show one person's view.
+
+A good question is open: it does not put the answer in the other person's mouth. You can find published interviews in the eyewitness portal. If you hold a conversation yourself, ask first whether you may take notes.
 
 - Exercise `fragen` (below)
 
@@ -124,22 +141,28 @@ Looking back: comparison table east – west:
 
 ### What remains today?
 
-**3 October** is the Day of German Unity, a public holiday. The Berlin Wall Memorial on Bernauer Straße recalls the division. Those affected can look at their Stasi files in the Stasi Records Archive. The Basic Law secures in Article 1 the dignity of every person and in Article 5 freedom of opinion. In the GDR criticism of the SED was in practice not tolerated.
+The division is over, but it is still remembered. **3 October** is a public holiday, the Day of German Unity. Until 1990 another holiday in the Federal Republic had a similar name: 17 June was the "Day of German Unity". The Berlin Wall Memorial on Bernauer Straße recalls the division. Anyone the Stasi watched can read their file at the Stasi Records Archive.
+
+Today the Basic Law protects the dignity of every person (Article 1) and freedom of opinion (Article 5) in the whole of Germany. In the GDR, by contrast, the SED tolerated practically no criticism.
+
+- Exercise `lage-1989` (below)
+
+- Exercise `von-aussen` (below)
 
 ### Exercise schritte
 
 - Task: Put the steps to unity in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The first free Volkskammer election in the GDR, 2. The D-Mark comes to the GDR, 3. Both German states conclude the Unification Treaty, 4. The victorious powers agree in the Two-Plus-Four Treaty, 5. The GDR joins the Federal Republic
-- Explanation: 18 March, 1 July, 31 August, 12 September, 3 October 1990.
+- Explanation: It all happened in 1990: on 18 March, 1 July, 31 August, 12 September and 3 October.
 - Link: [../?via=tutor#schritte](../?via=tutor#schritte)
 
 ### Exercise warum-vier
 
-- Task: The Two-Plus-Four Treaty has two German states and four victorious powers as partners. Why were the four powers needed?
+- Task: Two German states and four victorious powers signed the Two-Plus-Four Treaty. Why were the four powers needed?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They had held rights in Germany since 1945, which only a treaty could end. – Without their consent unity would not have been secure under international law.
+  - ✓ They had held rights in Germany since 1945, which only a treaty could end. – Without their yes, other states would not have had to recognise unity.
   - ✗ They were to decide on the new constitution. – The Germans settled the constitution themselves.
   - ✗ They had to divide Germany into four new occupation zones. – On the contrary: the occupation rights ended.
   - ✗ They paid the costs of unity. – Germany bore the costs.
@@ -149,15 +172,15 @@ Looking back: comparison table east – west:
 
 ### Exercise brandt-quelle
 
-- Task: The sentence "Now what belongs together is growing together" is often credited to Brandt's speech at the Schöneberg town hall. Brandt said the sentence in a radio interview the day after the Wall fell. What follows for your work with sources?
+- Task: Brandt's short sentence "Now what belongs together is growing together" is famous. Many believe it comes from his speech at the Schöneberg town hall. But only the radio interview is documented. There he said word for word (own translation): "Now we are in a situation in which what belongs together is growing together again." What do you learn from this for working with sources?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ You check in which text the sentence really appears and name that one. – The foundation documents the sentence in the interview, not in the speech.
-  - ✗ You always take the best-known attribution, it is usually right. – Well known does not mean documented.
-  - ✗ You leave the sentence out because quotations are never certain. – With evidence quotations can be used safely.
-  - ✗ You attribute it to both appearances so nobody objects. – That would be wrong if it appears in only one.
-- Solution: You check in which text the sentence really appears and name that one.
-- Explanation: A quotation is documented only once you know the text with the wording.
+  - ✓ You check in which text the sentence really appears and say where you found it. – The Brandt Foundation shows that the sentence is in the interview, not in the speech.
+  - ✗ You take the best-known version, because it is often repeated. – Well known does not mean documented.
+  - ✗ You leave the sentence out, because quotes from radio and TV are uncertain. – If a quote is documented, you can use it.
+  - ✗ You credit it to both occasions, because Brandt spoke in a similar way. – That would be wrong if it is documented in only one place.
+- Solution: You check in which text the sentence really appears and say where you found it.
+- Explanation: A quote is only documented once you know the text in which it appears word for word.
 - Link: [../?via=tutor#brandt-quelle](../?via=tutor#brandt-quelle)
 
 ### Exercise sichten
@@ -165,12 +188,12 @@ Looking back: comparison table east – west:
 - Task: What did people in east and west experience differently with unity? Choose all correct ones.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many in the east linked freedom with worry about their jobs. – Many firms closed.
+  - ✓ Many in the east were glad about freedom and feared for their jobs. – Many firms closed.
   - ✓ Many in the west worried about the cost of unity. – Unity cost a lot of money.
-  - ✗ Everyone in the east wished for a return to the GDR. – Opinions varied greatly.
-  - ✗ Everyone in the west rejected unity. – Many celebrated it.
-- Solution: Many in the east linked freedom with worry about their jobs.; Many in the west worried about the cost of unity.
-- Explanation: Experiences differed within east and west too.
+  - ✗ Most people in the east wanted the GDR back. – Opinions differed a lot, and many had wanted unity.
+  - ✗ Most people in the west rejected unity. – Many celebrated it and supported it.
+- Solution: Many in the east were glad about freedom and feared for their jobs.; Many in the west worried about the cost of unity.
+- Explanation: Within the east and within the west, too, people experienced unity differently.
 - Link: [../?via=tutor#sichten](../?via=tutor#sichten)
 
 ### Exercise fragen
@@ -178,24 +201,49 @@ Looking back: comparison table east – west:
 - Task: Which questions suit a conversation with someone who lived through 9 November 1989? Choose all suitable ones.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ How did you experience the evening of 9 November 1989? – An open question leaves room to tell the story.
-  - ✗ That was lucky for everyone, wasn't it? – A leading question suggests the answer.
-  - ✓ What do you still remember exactly, and what not any more? – It makes the limits of memory visible.
-  - ✗ How many people exactly stood at the border crossing? – Other sources are better for exact numbers.
+  - ✓ How did you experience the evening of 9 November 1989? – This open question gives the person room to tell their story.
+  - ✗ That was lucky for everyone, wasn't it? – This question already suggests the answer.
+  - ✓ What do you still remember exactly, and what not any more? – This shows you where the memory is uncertain.
+  - ✗ How many people exactly stood at the border crossing? – One person can hardly have counted the crowd.
   - ✓ What did this day mean for your own life afterwards? – It asks for the personal consequence.
 - Solution: How did you experience the evening of 9 November 1989?; What do you still remember exactly, and what not any more?; What did this day mean for your own life afterwards?
-- Explanation: Good questions are open, narrative and not judging.
+- Explanation: Good questions are open, invite people to tell and do not judge.
 - Link: [../?via=tutor#fragen](../?via=tutor#fragen)
 
 ### Exercise zeitzeugen-quelle
 
-- Task: An eyewitness tells 9 November 1989 differently from how a textbook has it. What do you do?
+- Task: An eyewitness tells you something different about 9 November 1989 from what a textbook says. What do you do?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ I take both seriously and compare with further sources. – Memory is personal and can err, the textbook is an account.
-  - ✗ I believe the eyewitness because she was there, and discard the textbook. – Eyewitnesses too see only a part.
-  - ✗ I believe the textbook because it is printed, and discard the story. – A textbook too can contain errors and leaves out much.
-  - ✗ I ask no further because the sources contradict each other. – The contradiction is exactly what shows you what to check.
-- Solution: I take both seriously and compare with further sources.
-- Explanation: Eyewitnesses and accounts complement each other and are compared with one another.
+  - ✓ I take both seriously and look for further sources. – Memory is a source and can be wrong. The textbook is an account, written about the events later.
+  - ✗ I believe the eyewitness because she was there, and check nothing else. – Eyewitnesses too see only a part.
+  - ✗ I believe the textbook because it was checked, and check nothing else. – A textbook too can contain errors and leaves out much.
+  - ✗ I put both aside, because the sources contradict each other. – The contradiction is exactly what shows you what to check.
+- Solution: I take both seriously and look for further sources.
+- Explanation: Eyewitnesses and textbooks complement each other. That is why you compare them.
 - Link: [../?via=tutor#zeitzeugen-quelle](../?via=tutor#zeitzeugen-quelle)
+
+### Exercise lage-1989
+
+- Task: Describe in your own words what the situation in the GDR was like in autumn 1989 and what made people take to the streets.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) People could not travel or vote freely, the Stasi watched them, and goods were often missing. Source: [/einheit/friedliche-revolution/#erklaerung](../../../einheit/friedliche-revolution/#erklaerung)
+  - P2 (content) Many left the country. Those who stayed demanded reforms, which the SED rejected. Source: [/einheit/friedliche-revolution/#erklaerung](../../../einheit/friedliche-revolution/#erklaerung)
+  - P3 (content) Gorbachev's promise of free choice gave hope that no Soviet tanks would come. Source: [/einheit/umbruch-osteuropa/#erklaerung](../../../einheit/umbruch-osteuropa/#erklaerung)
+  - P4 (form) Full sentences with reasons (because, so)
+- Model answer: In autumn 1989 many people in the GDR were unhappy because they could not travel or vote freely, the Stasi watched them and goods were often missing. When Hungary opened the border, tens of thousands left. Those who stayed wanted things to change in their own country. The SED rejected reforms. Because Gorbachev had promised free choice, people could hope that no Soviet tanks would come. So they took to the streets, and when Leipzig stayed peaceful on 9 October, more and more dared to join.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#lage-1989](../?via=tutor#lage-1989)
+
+### Exercise von-aussen
+
+- Task: What would have had to be different outside the GDR for people to act differently?
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The Soviet Union: if it had still threatened with tanks, probably fewer people would have dared to protest. Source: [/einheit/umbruch-osteuropa/#erklaerung](../../../einheit/umbruch-osteuropa/#erklaerung)
+  - P2 (content) Hungary: without the open border far fewer people could have fled, and there would have been less pressure on the SED. Source: [/einheit/friedliche-revolution/#erklaerung](../../../einheit/friedliche-revolution/#erklaerung)
+  - P3 (form) Full sentences with reasons (because, so)
+- Model answer: If the Soviet Union had sent tanks as in 1953 or threatened to, many would probably have stayed at home out of fear. If Hungary had not opened its border, far fewer people could have fled. Then there would have been less pressure on the SED. Nobody can say for sure whether people would really have kept quiet, because their discontent would have remained.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#von-aussen](../?via=tutor#von-aussen)
