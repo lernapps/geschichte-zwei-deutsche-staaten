@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Wirtschaftswunder, en: Economic miracle }
 description:
-  de: "Erklären, warum die Bundesrepublik in den 1950er-Jahren wirtschaftlich aufstieg und welche Rolle Vertriebene und Gastarbeiter spielten."
-  en: "Explain why the Federal Republic rose economically in the 1950s and what role expellees and guest workers played."
+  de: "Erklären, warum die Wirtschaft der Bundesrepublik in den 1950er-Jahren so stark wuchs und was Vertriebene und Gastarbeiter dazu beitrugen."
+  en: "Explain why the Federal Republic's economy grew so strongly in the 1950s and what expellees and guest workers contributed."
 competencies: [wirtschaftswunder]
 blocks:
   - type: section
@@ -14,15 +14,21 @@ blocks:
           de: |
             **Leitfrage: Warum ging es der Bundesrepublik in den 1950er-Jahren wirtschaftlich so schnell besser?**
 
-            Katrin (erfunden) ist acht. 1958 bringt ihr Vater einen Fernseher nach Hause, den die Familie in Raten bezahlt. Wie konnte sich die Familie das leisten?
+            Katrin (erfunden) ist acht. 1958 bringt ihr Vater einen Fernseher nach Hause. Die Familie bezahlt ihn in Raten, also jeden Monat ein Stück. Wenige Jahre nach dem Krieg hatte vielen Menschen noch das Nötigste gefehlt. Wie konnte sich die Familie jetzt einen Fernseher leisten?
           en: |
             **Key question: Why did things get better so quickly for the Federal Republic's economy in the 1950s?**
 
-            Katrin (invented) is eight. In 1958 her father brings home a television that the family pays for in instalments. How could the family afford that?
+            Katrin (invented) is eight. In 1958 her father brings home a television. The family pays for it in instalments, that is, a bit every month. A few years after the war, many people had still lacked the bare necessities. How could the family now afford a television?
   - type: section
     id: quelle
     title: { de: Ein Bild aus der Schule, en: A picture made for schools }
     blocks:
+      - type: text
+        text:
+          de: |
+            Beim Aufschwung stellten Fabriken immer mehr Waren her. Wie sah die Arbeit in einer modernen Fabrik aus? Das sollte dieses Wandbild Schulkindern zeigen. Das Quellenkärtchen darunter sagt, wer es wofür gemacht hat.
+          en: |
+            During the upswing factories made more and more goods. What did work in a modern factory look like? This wall chart was meant to show that to school children. The source card below says who made it and for what.
       - type: figure
         image: images/vw-kaefer-fliessarbeit-wolfsburg-1952.jpg
         alt:
@@ -63,7 +69,7 @@ blocks:
               }
           - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - {
-                de: "Tradition: bewusst für den Unterricht gestaltete Darstellung",
+                de: "Tradition: ein Bild, bewusst für den Unterricht gestaltet",
                 en: "Tradition: a picture made deliberately for lessons",
               }
   - type: section
@@ -73,30 +79,40 @@ blocks:
       - type: text
         text:
           de: |
-            Man nennt den Aufstieg der 1950er-Jahre das **Wirtschaftswunder**. Die Industrie wuchs jedes Jahr stark, und bald hatten fast alle Arbeit. Ein Wunder war es nicht. Mehrere Dinge kamen zusammen:
+            In den 1950er-Jahren wuchs die Industrie in der Bundesrepublik jedes Jahr stark. Bald hatten fast alle Arbeit. Deshalb nennt man diese Zeit das **Wirtschaftswunder**. Ein Wunder war es aber nicht, denn mehrere Gründe kamen zusammen:
 
-            - **Neues Geld und Markt:** Seit der Währungsreform 1948 lohnte es sich wieder, Waren herzustellen.
-            - **Hilfe von außen:** Die USA gaben mit dem Marshallplan, der im April 1948 begann, Kredite und Waren.
-            - **Arbeitskräfte:** Millionen **Vertriebene** und Flüchtlinge aus dem Osten, die nach 1945 im Westen lebten, suchten Arbeit. Ab 1955 warb die Bundesrepublik zusätzlich **„Gastarbeiter“** an, zuerst in Italien, später in Spanien, Griechenland und der Türkei. Ihre Zahl wuchs vor allem in den 1960er-Jahren. „Gast“ hieß: Man dachte, sie gingen wieder. Viele blieben.
-            - **Nachholbedarf:** Nach dem Krieg fehlte fast alles, von Wohnungen bis zu Möbeln.
-            - **Flüchtlinge aus der DDR:** Bis 1961 kamen nach Schätzungen rund 2,7 Millionen Menschen aus der DDR in den Westen.
+            - **Neues Geld und Markt:** Seit der Währungsreform 1948 gab es die D-Mark. Nun lohnte es sich wieder, Waren herzustellen und zu verkaufen.
+            - **Hilfe von außen:** Die USA gaben mit dem Marshallplan Kredite und Waren. Er begann im April 1948. Die USA wollten, dass Westeuropa wieder stark wird. Es sollte nicht kommunistisch werden wie die Sowjetunion, wo nur eine Partei herrschte und die Betriebe dem Staat gehörten.
+            - **Nachholbedarf:** Nach dem Krieg fehlte fast alles, von Wohnungen bis zu Möbeln. Deshalb kauften die Menschen viel, sobald sie konnten.
+            - **Arbeitskräfte:** Für all diese Waren brauchten die Betriebe viele Menschen.
 
-            **Merke:** Nicht jeder profitierte gleich. Gastarbeiter bekamen oft die schwersten Arbeiten.
+            Arbeit suchten zuerst Millionen **Vertriebene** und Flüchtlinge aus dem Osten, die nach 1945 im Westen lebten. Viele hatten ihr Zuhause und ihren Besitz verloren und wollten neu anfangen.
+
+            Auch aus der DDR kamen Flüchtlinge, bis 1961 nach Schätzungen rund 2,7 Millionen Menschen. Viele von ihnen wollten freier und besser leben.
+
+            Trotzdem reichten die Arbeitskräfte nicht. Deshalb warb die Bundesrepublik ab 1955 **„Gastarbeiter“** an, zuerst in Italien, später in Spanien, Griechenland und der Türkei. Ihre Zahl wuchs vor allem in den 1960er-Jahren. Sie kamen, weil sie zu Hause wenig verdienten oder keine Arbeit fanden. Oft bekamen sie die schwersten Arbeiten. „Gast“ hieß: Man dachte, sie gingen wieder. Viele blieben.
+
+            **Merke:** Der Aufstieg hatte mehrere Gründe: die D-Mark, Hilfe aus den USA, große Nachfrage und viele Arbeitskräfte. Nicht alle hatten es dabei gleich leicht: Gastarbeiter bekamen oft die schwersten Arbeiten.
           en: |
-            The rise of the 1950s is called the **economic miracle**. Industry grew strongly every year, and soon almost everyone had work. It was no miracle. Several things came together:
+            In the 1950s industry in the Federal Republic grew strongly every year. Soon almost everyone had work. That is why this time is called the **economic miracle**. But it was no miracle, because several reasons came together:
 
-            - **New money and the market:** since the currency reform of 1948 it paid off again to make goods.
-            - **Help from outside:** the USA gave loans and goods through the Marshall Plan, which began in April 1948.
-            - **Workers:** millions of **expellees** and refugees from the east who lived in the west after 1945 were looking for work. From 1955 the Federal Republic also recruited **"guest workers"**, first in Italy, later in Spain, Greece and Turkey. Their numbers grew above all in the 1960s. "Guest" meant: people thought they would go home again. Many stayed.
-            - **Catching up:** after the war almost everything was missing, from homes to furniture.
-            - **Refugees from the GDR:** until 1961 an estimated 2.7 million people came from the GDR to the west.
+            - **New money and the market:** the currency reform of 1948 brought the D-Mark. Now it paid off again to make and sell goods.
+            - **Help from outside:** the USA gave loans and goods through the Marshall Plan. It began in April 1948. The USA wanted western Europe to become strong again. It was not to turn communist like the Soviet Union, where only one party ruled and the firms belonged to the state.
+            - **Catching up:** after the war almost everything was missing, from homes to furniture. So people bought a lot as soon as they could.
+            - **Workers:** the firms needed many people to make all these goods.
 
-            **Note:** not everyone gained equally. Guest workers were often given the hardest jobs.
+            The first to look for work were millions of **expellees** and refugees from the east who lived in the west after 1945. Many had lost their homes and belongings and wanted to start again.
+
+            Refugees also came from the GDR, an estimated 2.7 million people until 1961. Many of them wanted a freer and better life.
+
+            Still there were not enough workers. So from 1955 the Federal Republic recruited **"guest workers"**, first in Italy, later in Spain, Greece and Turkey. Their numbers grew above all in the 1960s. They came because they earned little at home or found no work there. They were often given the hardest jobs. "Guest" meant: people thought they would go home again. Many stayed.
+
+            **Note:** the rise had several reasons: the D-Mark, help from the USA, great demand and many workers. It was not equally easy for everyone: guest workers were often given the hardest jobs.
       - type: definition
         term: { de: Wirtschaftswunder, en: Economic miracle }
         explanation:
-          de: "Der schnelle wirtschaftliche Aufstieg der Bundesrepublik in den 1950er-Jahren."
-          en: "The fast economic rise of the Federal Republic in the 1950s."
+          de: "Das schnelle Wachstum der Wirtschaft in der Bundesrepublik in den 1950er-Jahren."
+          en: "The fast growth of the economy in the Federal Republic in the 1950s."
       - type: definition
         term: { de: Vertriebene, en: Expellees }
         explanation:
@@ -107,6 +123,12 @@ blocks:
         explanation:
           de: "So hießen Arbeitskräfte, die die Bundesrepublik seit 1955 im Ausland anwarb. Der Begriff stammt aus der Zeit; heute sagt man oft Arbeitsmigranten."
           en: "The name for workers whom the Federal Republic recruited abroad from 1955. The word comes from that time; today people often say labour migrants."
+      - type: text
+        text:
+          de: |
+            Wie ging es in beiden Staaten wirtschaftlich aufwärts, und wer leistete die Arbeit? Im Osten sollte ein staatlicher Plan den Aufbau lenken. Auch die DDR holte später Arbeitskräfte aus dem Ausland, zum Beispiel aus Vietnam. Diese **Vertragsarbeitenden** kamen für einige Jahre und sollten dann zurückkehren.
+          en: |
+            How did the economy move forward in the two states, and who did the work? In the east a state plan was to steer the rebuilding. The GDR later brought in workers from abroad too, for example from Vietnam. These **contract workers** came for a few years and were then meant to return.
       - type: table
         caption:
           {
@@ -138,25 +160,29 @@ blocks:
           - text:
               { de: "Kredite und Waren aus dem Marshallplan der USA", en: "Loans and goods from the US Marshall Plan" }
             correct: true
-            info: { de: "Die Hilfe half beim Wiederaufbau.", en: "The aid helped rebuilding." }
+            info:
+              {
+                de: "Mit den Krediten und Waren ging der Wiederaufbau schneller.",
+                en: "The loans and goods made rebuilding faster.",
+              }
           - text:
               { de: "Vertriebene und Flüchtlinge, die Arbeit suchten", en: "Expellees and refugees looking for work" }
             correct: true
             info:
               {
-                de: "Sie waren zusätzliche Arbeitskräfte für die wachsende Industrie.",
-                en: "They were extra workers for the growing industry.",
+                de: "Die wachsende Industrie brauchte diese Menschen als Arbeitskräfte.",
+                en: "The growing industry needed these people as workers.",
               }
           - text:
               {
-                de: "Der Erlass der Kriegsschulden durch die Siegermächte",
-                en: "The cancellation of war debts by the victorious powers",
+                de: "Die Siegermächte bezahlten alle neuen Fabriken im Westen",
+                en: "The victorious powers paid for all new factories in the west",
               }
             correct: false
             info:
               {
-                de: "Die Schulden mussten teils später zurückgezahlt werden.",
-                en: "Some debts had to be repaid later.",
+                de: "Die USA halfen mit Krediten und Waren. Sie bezahlten aber nicht alle Fabriken.",
+                en: "The USA helped with loans and goods. But it did not pay for all factories.",
               }
           - text:
               {
@@ -178,8 +204,8 @@ blocks:
             info: { de: "Die Anwerbung begann 1955 mit Italien.", en: "Recruitment began in 1955 with Italy." }
         explanation:
           {
-            de: "Mehrere Ursachen wirkten zusammen: Markt, Hilfe von außen und viele Arbeitskräfte.",
-            en: "Several causes worked together: the market, help from outside and many workers.",
+            de: "Mehrere Gründe wirkten zusammen: der Markt, die Hilfe von außen und viele Arbeitskräfte.",
+            en: "Several reasons worked together: the market, help from outside and many workers.",
           }
       - type: ordering
         id: weg-zum-wunder
@@ -188,7 +214,7 @@ blocks:
           en: "Put the events in the right order."
         items:
           - { de: "Der Marshallplan der USA beginnt", en: "The US Marshall Plan begins" }
-          - { de: "Neues Geld in den Westzonen", en: "New money in the western zones" }
+          - { de: "Die D-Mark kommt in die Westzonen", en: "The D-Mark comes to the western zones" }
           - { de: "Die Bundesrepublik wird gegründet", en: "The Federal Republic is founded" }
           - {
               de: "Die Bundesrepublik wirbt Arbeitskräfte in Italien an",
@@ -223,8 +249,8 @@ blocks:
           - { de: "Legte in einem Plan fest, was die Betriebe herstellen", en: "Fixed in a plan what firms make" }
         explanation:
           {
-            de: "Jede Gruppe half auf ihre Weise. Staatliche Pläne für Betriebe gab es nur im Osten.",
-            en: "Each group helped in its own way. State plans for firms existed only in the east.",
+            de: "Jede Gruppe half auf ihre Weise. Dass der Staat in einem Plan festlegte, was Betriebe herstellen, gab es nur im Osten.",
+            en: "Each group helped in its own way. Only in the east did the state fix in a plan what firms made.",
           }
       - type: single-choice
         id: schulwandbild
@@ -234,19 +260,19 @@ blocks:
         options:
           - text:
               {
-                de: "Eine für Schulklassen gedruckte Darstellung, die Arbeit geordnet zeigt.",
-                en: "It is a picture made for lessons and shows work in a tidy way, not all daily life.",
+                de: "Ein für Schulklassen gedrucktes Bild, das die Arbeit geordnet zeigt.",
+                en: "It is a picture printed for school classes that shows the work as tidy.",
               }
             correct: true
             info:
               {
-                de: "Das Kärtchen nennt: für Schulklassen gemacht, also bewusst ausgewählt.",
-                en: "The card says: made for school classes, so deliberately chosen.",
+                de: "Laut Kärtchen ist es für Schulklassen gemacht. Die Macher haben also ausgewählt, was es zeigt.",
+                en: "The card says it was made for school classes. So its makers chose what it shows.",
               }
           - text:
               {
                 de: "Ein zufälliger Schnappschuss, den ein Arbeiter heimlich aufnahm.",
-                en: "It is a random snapshot that shows without gloss how it was.",
+                en: "It is a chance snapshot that a worker took in secret.",
               }
             correct: false
             info:
@@ -257,7 +283,7 @@ blocks:
           - text:
               {
                 de: "Ein Werbeplakat des Werks, das neue Mitarbeiter anwerben sollte.",
-                en: "It is a trade union poster against the assembly line.",
+                en: "It is an advertising poster of the plant to recruit new staff.",
               }
             correct: false
             info:
@@ -268,7 +294,7 @@ blocks:
           - text:
               {
                 de: "Ein Foto eines Zeitzeugen, der später über seine Arbeit berichtete.",
-                en: "It is a picture from the GDR meant to run down western factories.",
+                en: "It is a photo by a witness who later reported on their work.",
               }
             correct: false
             info:

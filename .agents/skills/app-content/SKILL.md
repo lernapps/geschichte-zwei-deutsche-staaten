@@ -26,7 +26,11 @@ Katrin (Westen) und Anke (Osten) sind erfundene Cousinen und werden im Text so g
 
 ## Exercise patterns
 
-Keine trivialen Übungen: Falsche Optionen sind typische Fehlvorstellungen und gleich lang. `ordering` ohne Zahlen in den Optionen. Muster: (1) Quelle einordnen (`single-choice`, Quelle im Text), (2) Aussagen zum Begriff (`multiple-choice`), (3) Begriffe zuordnen (`matching`), (4) Urteil zur Leitfrage (`single-choice`). Beispiel: `src/westen/markt-plan.yaml`, Ids `plakat-einordnen`, `planwirtschaft-folgen`, `begriffe-zuordnen`, `urteil`.
+Keine trivialen Übungen: Falsche Optionen sind typische Fehlvorstellungen und gleich lang. `ordering` ohne Zahlen in den Optionen. Muster: (1) Quelle einordnen (`single-choice`, Quelle im Text), (2) Aussagen zum Begriff (`multiple-choice`), (3) Begriffe zuordnen (`matching`), (4) Urteil zur Leitfrage (`single-choice`). Beispiel: `src/westen/markt-plan.yaml`, Ids `plakat-einordnen`, `planwirtschaft-folgen`, `begriffe-zuordnen`, `urteil`. Am Ende jedes Kapitels stehen offene Aufgaben (`open-task`) zu Lage und Motiven und dazu, was sich von außen hätte ändern müssen, mit Punkten und Musterantwort.
+
+## Language
+
+Kurze Sätze, klare Zusammenhänge (weil, deshalb, trotzdem), Motive aller Beteiligten. Tabellen, Karten und Zeitstrahl bekommen einen Satz Kontext. „Darstellung“ steht nur neben einer Quelle. Gleich heißen: „D-Mark“, „Warschauer Pakt“ (Bündnis) und „Warschauer Vertrag“ (1970, mit Polen).
 
 ## Figures
 

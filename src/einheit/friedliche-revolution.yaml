@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Die Friedliche Revolution 1989, en: The Peaceful Revolution of 1989 }
 description:
-  de: "Beschreiben, wie die Friedliche Revolution in der DDR 1989 zum Fall der Mauer führte, mit drei Quellen."
+  de: "Beschreiben, wie die Friedliche Revolution in der DDR 1989 zum Fall der Mauer führte, anhand von drei Quellen."
   en: "Describe how the Peaceful Revolution in the GDR in 1989 led to the fall of the Wall, with three sources."
 competencies: [friedliche-revolution]
 blocks:
@@ -14,15 +14,21 @@ blocks:
           de: |
             **Leitfrage: Wie führte der Protest der Menschen 1989 zum Fall der Mauer?**
 
-            Anke (erfunden) ist 39 und lebt in Leipzig. Am Montag, dem 9. Oktober 1989, geht sie nach der Arbeit durch die Stadt. Überall stehen Polizei und Soldaten. Ihr Mann bleibt zu Hause: „Das kann schiefgehen.“ Anke ist unsicher: Soll sie zur Demonstration?
+            Anke (erfunden) ist 39 und lebt in Leipzig. Am Montag, dem 9. Oktober 1989, geht sie nach der Arbeit durch die Stadt. Überall stehen Polizisten und Soldaten. Ihr Mann bleibt zu Hause, denn er hat Angst: „Das kann schiefgehen.“ Auch Anke ist unsicher. Soll sie zur Demonstration gehen?
           en: |
             **Key question: How did people's protest in 1989 lead to the fall of the Wall?**
 
-            Anke (invented) is 39 and lives in Leipzig. On Monday, 9 October 1989 she walks through the city after work. Police and soldiers are everywhere. Her husband stays at home: "This could go wrong." Anke is unsure: should she go to the demonstration?
+            Anke (invented) is 39 and lives in Leipzig. On Monday, 9 October 1989, she walks through the city after work. There are police officers and soldiers everywhere. Her husband stays at home because he is afraid: "This could go wrong." Anke is unsure too. Should she go to the demonstration?
   - type: section
     id: quelle
     title: { de: "Drei Quellen aus dem Herbst 1989", en: "Three sources from autumn 1989" }
     blocks:
+      - type: text
+        text:
+          de: |
+            Was wollten die Menschen im Herbst 1989, und wie antwortete die SED? Darüber geben drei Quellen Auskunft: ein Aufruf aus Leipzig, ein Transparent und ein Satz aus der SED-Führung. Zu jeder gehört ein Quellenkärtchen.
+          en: |
+            What did people want in autumn 1989, and how did the SED respond? Three sources tell us: an appeal from Leipzig, a banner and a sentence from the SED leadership. Each has a source card.
       - type: quote
         text:
           {
@@ -55,8 +61,8 @@ blocks:
             - { de: "Ein kurzer Aufruf, am 9. Oktober verbreitet", en: "A short appeal, spread on 9 October" }
           - - { de: "Wer?", en: "Who?" }
             - {
-                de: "Sechs Leipziger, darunter der Dirigent Kurt Masur und drei SED-Funktionäre (SED beteiligt)",
-                en: "Six people from Leipzig, among them the conductor Kurt Masur and three SED officials (SED involved)",
+                de: "Sechs Leipziger, darunter der Dirigent Kurt Masur und drei Funktionäre, also Amtsträger, der SED (SED beteiligt)",
+                en: "Six people from Leipzig, among them the conductor Kurt Masur and three officials of the SED (SED involved)",
               }
           - - { de: "Wann?", en: "When?" }
             - { de: "9. Oktober 1989", en: "9 October 1989" }
@@ -155,14 +161,14 @@ blocks:
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Für Journalisten und das Fernsehpublikum", en: "For journalists and the television audience" }
           - - { de: "Warum?", en: "Why?" }
-            - { de: "Er sollte eine neue Reiseregelung bekannt geben", en: "He was to announce a new travel rule" }
+            - { de: "Er sollte eine neue Regel für Reisen bekannt geben", en: "He was to announce a new travel rule" }
           - - {
                 de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
                 en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - {
-                de: "Tradition: bewusst für die Öffentlichkeit gesprochen, aber unsicher vorgetragen",
-                en: "Tradition: said deliberately for the public, but delivered uncertainly",
+                de: "Tradition: bewusst für die Öffentlichkeit gesprochen, wenn auch unsicher",
+                en: "Tradition: said deliberately for the public, even if uncertainly",
               }
   - type: section
     id: erklaerung
@@ -171,26 +177,42 @@ blocks:
       - type: text
         text:
           de: |
-            Im Spätsommer und Herbst 1989 verließen Zehntausende die DDR über Ungarn und über die Botschaften in Prag und Warschau. Wer blieb, forderte Reformen. In Leipzig trafen sich Menschen montags nach den Friedensgebeten in der Nikolaikirche zu **Montagsdemonstrationen**. Am 9. Oktober gingen nach Schätzungen etwa 70 000 durch die Stadt (die Angaben reichen bis etwa 100 000). Der Aufruf der Sechs bat um Besonnenheit. Die Sicherheitskräfte griffen nicht ein. Das war der Durchbruch der **Friedlichen Revolution**. Im Oktober trat Erich Honecker, der Staats- und Parteichef, zurück. Am 4. November demonstrierten nach Schätzungen mehrere Hunderttausend in Ost-Berlin.
+            Viele Menschen in der DDR waren unzufrieden: Sie durften nicht frei reisen und nicht frei wählen, die Stasi überwachte sie, und oft fehlten Waren. Als Ungarn seine Grenze öffnete, sahen viele einen Ausweg. Im Spätsommer und Herbst 1989 verließen Zehntausende die DDR über Ungarn oder über die Botschaften, also die Vertretungen der Bundesrepublik, in Prag und Warschau. Wer dorthin geflüchtet war, durfte am Ende ausreisen.
 
-            Am Abend des 9. November gab Günter Schabowski auf einer Pressekonferenz eine neue Reiseregelung bekannt. Auf die Frage, ab wann sie gelte, antwortete er unsicher: „sofort, unverzüglich“. Tausende gingen zu den Grenzübergängen. Schließlich öffneten die Grenzsoldaten die Schlagbäume. Die Mauer war gefallen.
+            Wer blieb, forderte Reformen. In Leipzig trafen sich Menschen montags zum Friedensgebet, einer Andacht für den Frieden, in der Nikolaikirche. Danach zogen sie durch die Stadt. Diese Märsche heißen **Montagsdemonstrationen**.
 
-            **Ostsicht und Westsicht:** Die SED-Führung versuchte zunächst, Proteste mit Polizei zu unterdrücken. Im Westen sah man auf die Bilder und staunte. Heute spricht man von der **Friedlichen Revolution**, weil die Demonstrierenden gewaltfrei blieben. Zuvor hatte der Staat Gewalt angewandt, etwa Anfang Oktober gegen Demonstrierende.
+            Die SED-Führung wollte ihre Macht behalten und ging zunächst mit der Polizei gegen Proteste vor, etwa Anfang Oktober. Am 9. Oktober fürchteten deshalb viele Gewalt. Trotzdem gingen nach Schätzungen etwa 70 000 Menschen durch Leipzig (die Angaben reichen bis etwa 100 000). Sechs bekannte Leipziger baten in einem Aufruf um Besonnenheit. Die Demonstrierenden blieben friedlich, und die Sicherheitskräfte griffen nicht ein. Das war der Durchbruch: Nun trauten sich immer mehr Menschen auf die Straße.
 
-            **Merke:** Historiker deuten Schabowskis Satz als Versehen: Die Regel sollte erst am nächsten Tag gelten.
+            Im Oktober trat Erich Honecker, der Staats- und Parteichef, zurück. Am 4. November demonstrierten in Ost-Berlin nach Schätzungen mehrere Hunderttausend Menschen.
+
+            Die SED versuchte, die Menschen mit einer neuen Reiseregel zu beruhigen. Am Abend des 9. November stellte Günter Schabowski, ein Mitglied des Politbüros, der kleinen Spitze der SED, sie vor Journalisten vor. Auf die Frage, ab wann sie gelte, antwortete er unsicher: „sofort, unverzüglich“. Daraufhin gingen Tausende zu den Grenzübergängen. Schließlich öffneten die Grenzsoldaten die Schlagbäume. Die Mauer war gefallen. Im Westen sahen viele die Bilder und staunten.
+
+            Die Öffnung kam früher als geplant. Historiker deuten Schabowskis Satz als Versehen, denn die Regel sollte erst am nächsten Tag gelten.
+
+            Nach der Öffnung der Mauer riefen viele Demonstrierende auch nach der Einheit. Das Transparent von Ende November zeigt das.
+
+            **Merke:** Die Menschen blieben gewaltfrei, obwohl der Staat Gewalt angewandt hatte. Deshalb spricht man von der **Friedlichen Revolution**. Ihr Protest und ein Versehen öffneten die Mauer.
           en: |
-            In late summer and autumn of 1989 tens of thousands left the GDR via Hungary and via the embassies in Prague and Warsaw. Those who stayed demanded reforms. In Leipzig people met on Mondays after the peace prayers in the Nikolai church for **Monday demonstrations**. On 9 October an estimated 70,000 walked through the city (estimates go up to about 100,000). The appeal of the Six asked for calm. The security forces did not intervene. That was the breakthrough of the **Peaceful Revolution**. In October Erich Honecker, the head of state and party, resigned. On 4 November an estimated several hundred thousand demonstrated in East Berlin.
+            Many people in the GDR were unhappy: they were not allowed to travel freely or vote freely, the Stasi watched them, and goods were often missing. When Hungary opened its border, many saw a way out. In late summer and autumn 1989 tens of thousands left the GDR via Hungary or via the embassies, the Federal Republic's missions, in Prague and Warsaw. Those who had fled there were allowed to leave in the end.
 
-            On the evening of 9 November Günter Schabowski announced a new travel rule at a press conference. Asked from when it applied, he answered uncertainly: "immediately, without delay". Thousands went to the border crossings. In the end the border guards opened the barriers. The Wall had fallen.
+            Those who stayed demanded reforms. In Leipzig people met on Mondays for the peace prayer, a short church service for peace, in the Nikolai church. Afterwards they marched through the city. These marches are called the **Monday demonstrations**.
 
-            **Eastern view and western view:** The SED leadership first tried to suppress protests with police. In the west people looked at the pictures and marvelled. Today it is called the **Peaceful Revolution** because the demonstrators stayed non-violent. Before that the state had used violence, for example against demonstrators in early October.
+            The SED leadership wanted to keep its power and at first used the police against protests, for example in early October. So on 9 October many feared violence. Still, an estimated 70,000 people walked through Leipzig (estimates go up to about 100,000). Six well-known people from Leipzig asked for calm in an appeal. The demonstrators stayed peaceful, and the security forces did not intervene. That was the breakthrough: now more and more people dared to take to the streets.
 
-            **Note:** Historians read Schabowski's sentence as a slip: the rule was meant to apply only the next day.
+            In October Erich Honecker, the head of state and party, resigned. On 4 November an estimated several hundred thousand people demonstrated in East Berlin.
+
+            The SED tried to calm people with a new travel rule. On the evening of 9 November Günter Schabowski, a member of the Politburo, the small group at the top of the SED, presented it to journalists. Asked from when it applied, he answered uncertainly: "immediately, without delay". Thousands then went to the border crossings. In the end the border guards opened the barriers. The Wall had fallen. In the west many watched the pictures and marvelled.
+
+            The opening came earlier than planned. Historians read Schabowski's sentence as a slip, because the rule was meant to apply only the next day.
+
+            After the Wall opened, many demonstrators also called for unity. The banner from late November shows this.
+
+            **Note:** The people stayed non-violent, although the state had used violence. That is why it is called the **Peaceful Revolution**. Their protest and a slip opened the Wall.
       - type: definition
         term: { de: Friedliche Revolution, en: Peaceful Revolution }
         explanation:
-          de: "Der von den Demonstrierenden gewaltfrei getragene Umsturz der SED-Herrschaft in der DDR im Herbst 1989."
-          en: "The overthrow of SED rule carried by non-violent demonstrators in the GDR in autumn 1989."
+          de: "Der Sturz der SED-Herrschaft in der DDR im Herbst 1989 durch Menschen, die ohne Gewalt demonstrierten."
+          en: "The fall of SED rule in the GDR in autumn 1989, brought about by people who demonstrated without violence."
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -214,30 +236,30 @@ blocks:
           - { de: "Schabowski gibt die neue Reiseregelung bekannt", en: "Schabowski announces the new travel rule" }
         explanation:
           {
-            de: "Von September über den 9. Oktober und den 4. November zum 9. November.",
-            en: "From September via 9 October and 4 November to 9 November.",
+            de: "Erst flohen viele, dann wuchs der Protest: am 9. Oktober und am 4. November. Am 9. November fiel die Mauer.",
+            en: "First many fled, then the protest grew: on 9 October and 4 November, and on 9 November the Wall fell.",
           }
       - type: single-choice
         id: schabowski
         text:
-          de: "Auf die Frage, ab wann die Reiseregelung gilt, antwortete Schabowski: „sofort, unverzüglich“. Was sagt dieser Satz über den Moment der Öffnung?"
-          en: 'Asked from when the travel rule applied, Schabowski answered: "immediately, without delay". What does this sentence say about the moment of the opening?'
+          de: "Ab wann gilt die neue Reiseregel? Schabowski antwortete: „sofort, unverzüglich“. Was verrät dieser Satz darüber, wie es zur Öffnung kam?"
+          en: 'From when does the new travel rule apply? Schabowski answered: "immediately, without delay". What does this sentence tell you about how the opening came about?'
         options:
           - text:
               {
                 de: "Er kannte den Termin nicht genau, und die Öffnung kam früher als geplant.",
-                en: "He was poorly prepared, and the opening happened faster than planned.",
+                en: "He did not know the exact date, and the opening came earlier than planned.",
               }
             correct: true
             info:
               {
                 de: "Die Regel sollte erst am nächsten Tag gelten, und er hatte den Termin offenbar nicht im Kopf.",
-                en: "The transcript shows uncertainty and a question about the start date he did not know.",
+                en: "The rule was meant to apply only the next day, and he apparently did not have the date in mind.",
               }
           - text:
               {
                 de: "Er wollte den Termin bewusst vorverlegen, und das SED-Politbüro wusste davon.",
-                en: "He deliberately wanted to open the Wall and acted according to plan.",
+                en: "He deliberately brought the date forward, and the SED Politburo knew about it.",
               }
             correct: false
             info:
@@ -248,27 +270,27 @@ blocks:
           - text:
               {
                 de: "Er wollte die Reisen weiter verbieten, solange der Ministerrat nicht zustimmt.",
-                en: "He wanted to calm people and to keep banning travel.",
+                en: "He wanted to keep banning travel as long as the Council of Ministers did not agree.",
               }
             correct: false
             info: { de: "Er kündigte Reisen an, kein Verbot.", en: "He announced travel, not a ban." }
           - text:
               {
                 de: "Er sprach für die Bundesregierung und drängte den Osten, die Grenze zu öffnen.",
-                en: "He spoke as a spokesman of the federal government and pressed for freedom to travel.",
+                en: "He spoke for the federal government and pushed the east to open the border.",
               }
             correct: false
             info: { de: "Er war ein Mitglied des SED-Politbüros.", en: "He was a member of the SED Politburo." }
         explanation:
           {
-            de: "Eine Quelle der Macht kann etwas auslösen, das die Macht nicht wollte.",
-            en: "A source of power can trigger something the power did not want.",
+            de: "Auch ein Mächtiger kann mit einem Satz etwas auslösen, das er nicht wollte.",
+            en: "Even a powerful person can set off something with one sentence that they did not want.",
           }
       - type: multiple-choice
         id: ursachen
         text:
-          de: "Was führte 1989 in der DDR zum Fall der Mauer? Wähle alle richtigen."
-          en: "What led to the fall of the Wall in the GDR in 1989? Choose all correct ones."
+          de: "Was führte 1989 zum Fall der Mauer? Wähle alle richtigen."
+          en: "What led to the fall of the Wall in 1989? Choose all correct ones."
         options:
           - text:
               {
@@ -289,12 +311,13 @@ blocks:
                 en: "The security forces did not intervene on 9 October.",
               }
           - text:
-              {
-                de: "Die Sowjetunion zwang die SED zum Rücktritt.",
-                en: "The Soviet Union sent tanks to support the GDR.",
-              }
+              { de: "Die Sowjetunion zwang die SED zum Rücktritt.", en: "The Soviet Union forced the SED to resign." }
             correct: false
-            info: { de: "Sie griff nicht ein und zwang auch niemanden zum Rücktritt.", en: "It did not intervene." }
+            info:
+              {
+                de: "Sie griff nicht ein und zwang auch niemanden zum Rücktritt.",
+                en: "It did not intervene and did not force anyone to resign.",
+              }
           - text:
               {
                 de: "Eine missverständlich verkündete Reiseregelung am 9. November.",
@@ -309,31 +332,31 @@ blocks:
           - text:
               {
                 de: "Honecker erlaubte am 9. Oktober freie Ausreise.",
-                en: "The federal government opened the borders with an order.",
+                en: "Honecker allowed people to leave freely on 9 October.",
               }
             correct: false
             info:
               {
-                de: "Honecker trat erst im Oktober zurück, ohne Ausreise zu erlauben.",
-                en: "The GDR opened the borders.",
+                de: "Er erlaubte das nicht. Wenig später trat er zurück.",
+                en: "He did not allow that. A short time later he resigned.",
               }
         explanation:
           {
-            de: "Flucht, Protest und ein Missverständnis kamen zusammen.",
-            en: "Flight, protest and a misunderstanding came together.",
+            de: "Flucht und Protest setzten die SED unter Druck. Ein Versehen beschleunigte dann die Öffnung.",
+            en: "Flight and protest put the SED under pressure. A slip then sped up the opening.",
           }
       - type: number
         id: tage
         text:
           de: "Wie viele Tage lagen zwischen der Leipziger Demonstration am 9. Oktober 1989 und dem Fall der Mauer am 9. November 1989? (Ein Fehler von einem Tag ist in Ordnung.)"
-          en: "How many days lay between the Leipzig demonstration on 9 October 1989 and the fall of the Wall on 9 November 1989?"
+          en: "How many days lay between the Leipzig demonstration on 9 October 1989 and the fall of the Wall on 9 November 1989? (Being one day off is fine.)"
         answer: 31
         tolerance: 1
         unit: { de: Tage, en: days }
         explanation:
           {
-            de: "Der Oktober hat 31 Tage, also vom 9. Oktober bis zum 9. November genau 31 Tage.",
-            en: "October has 31 days, so from 9 October to 9 November is exactly 31 days.",
+            de: "Der Oktober hat 31 Tage. Deshalb liegen zwischen dem 9. Oktober und dem 9. November genau 31 Tage.",
+            en: "October has 31 days. So there are exactly 31 days between 9 October and 9 November.",
           }
       - type: single-choice
         id: aufruf
@@ -343,11 +366,15 @@ blocks:
         options:
           - text:
               {
-                de: "Die Unterzeichner wünschten Gespräche über Reformen, noch kein Ende der DDR.",
-                en: "The signatories first wanted talks about reforms, not yet the end of the GDR.",
+                de: "Die Unterzeichner wollten Gespräche über Reformen, noch kein Ende der DDR.",
+                en: "The signatories wanted talks about reforms, not yet an end of the GDR.",
               }
             correct: true
-            info: { de: "Die Forderung nach Einheit kam erst später.", en: "The demand for unity came later." }
+            info:
+              {
+                de: "Sie wollten den Sozialismus weiterführen. Die Forderung nach Einheit kam erst später.",
+                en: "They wanted to continue socialism. The demand for unity came only later.",
+              }
           - text:
               {
                 de: "Die Unterzeichner forderten die sofortige Einheit mit der Bundesrepublik.",
@@ -376,6 +403,6 @@ blocks:
             info: { de: "Sie baten ausdrücklich um Besonnenheit.", en: "They explicitly asked for calm." }
         explanation:
           {
-            de: "Aus einem Aufruf liest du, was die Verfasser wollten, nicht, was später geschah.",
-            en: "From an appeal you read what the authors wanted, not what happened later.",
+            de: "Ein Aufruf zeigt dir, was die Verfasser damals wollten. Was später geschah, konnten sie nicht wissen.",
+            en: "An appeal shows you what its authors wanted at the time. They could not know what happened later.",
           }

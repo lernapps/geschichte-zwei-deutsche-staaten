@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Die 68er-Bewegung, en: The 1968 movement }
 description:
-  de: "Beschreiben, wofür die 68er-Bewegung eintrat und wie sie die Bundesrepublik veränderte."
-  en: "Describe what the 1968 movement stood for and how it changed the Federal Republic."
+  de: "Beschreiben, was die 68er-Bewegung wollte, warum sie protestierte und wie sie die Bundesrepublik veränderte."
+  en: "Describe what the 1968 movement wanted, why it protested and how it changed the Federal Republic."
 competencies: [68er-bewegung]
 blocks:
   - type: section
@@ -14,15 +14,21 @@ blocks:
           de: |
             **Leitfrage: Wofür protestierten junge Menschen 1968, und was änderte sich dadurch?**
 
-            Katrin (erfunden) ist 18 und studiert in Hamburg. Sie geht zu einer Demonstration. Ihr Großvater hat gesagt: „Ordentliche Leute demonstrieren nicht.“ Katrin antwortet: „Und was habt ihr damals getan?“
+            Katrin (erfunden) ist 18 und studiert in Hamburg. Sie geht zu einer Demonstration. Ihr Großvater hat gesagt: „Ordentliche Leute demonstrieren nicht.“ Katrin antwortet: „Und was habt ihr damals getan?“ Sie meint die Zeit des Nationalsozialismus.
           en: |
             **Key question: What did young people protest for in 1968, and what changed as a result?**
 
-            Katrin (invented) is 18 and studies in Hamburg. She goes to a demonstration. Her grandfather has said: "Decent people don't demonstrate." Katrin replies: "And what did you do back then?"
+            Katrin (invented) is 18 and studies in Hamburg. She goes to a demonstration. Her grandfather has said: "Decent people don't demonstrate." Katrin replies: "And what did you do back then?" She means the time of National Socialism.
   - type: section
     id: quelle
     title: { de: Ein Bild und ein Satz, en: A picture and a sentence }
     blocks:
+      - type: text
+        text:
+          de: |
+            Wer protestierte, und wie antwortete die Politik? Dazu siehst du zwei Quellen: ein Foto eines bekannten Kopfes der Studentenbewegung und einen Auszug aus einer Rede des Bundeskanzlers von 1969. Zu jeder Quelle gehört ein Kärtchen: Wer hat sie gemacht, wann und warum?
+          en: |
+            Who protested, and how did politics respond? You see two sources: a photo of a well-known face of the student movement and an extract from a speech by the Federal Chancellor in 1969. Each source has a card: who made it, when and why?
       - type: figure
         image: images/dutschke-amsterdam-1968.jpg
         alt:
@@ -60,6 +66,12 @@ blocks:
             - { de: "Es hielt ein Ereignis der Nachrichten fest", en: "It recorded a news event" }
           - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
+      - type: text
+        text:
+          de: |
+            1969 wurde Willy Brandt Bundeskanzler. Ein neuer Kanzler erklärt dem Parlament, was er vorhat. Das heißt **Regierungserklärung**. Brandt meinte darin: Eine gute Ordnung gelingt nur, wenn viele mitentscheiden und Verantwortung übernehmen.
+          en: |
+            In 1969 Willy Brandt became Federal Chancellor. A new chancellor tells parliament what the government plans to do. This is called a **government statement**. In it Brandt meant: good order only works if many people help to decide and take responsibility.
       - type: quote
         text:
           {
@@ -95,7 +107,10 @@ blocks:
           - - { de: "Warum?", en: "Why?" }
             - { de: "Er stellte vor, was seine Regierung wollte", en: "He set out what his government wanted" }
           - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
-            - { de: "Überrest: das amtliche Protokoll der Sitzung", en: "A relic: the official record of the sitting" }
+            - {
+                de: "Überrest: Das Protokoll schrieb nur mit, was in der Sitzung gesagt wurde",
+                en: "A relic: the official record only noted what was said in the sitting",
+              }
   - type: section
     id: erklaerung
     title: { de: "Was wollten die 68er?", en: "What did the 1968 generation want?" }
@@ -103,36 +118,52 @@ blocks:
       - type: text
         text:
           de: |
-            Die **68er-Bewegung** war eine Protestbewegung vor allem junger Menschen und Studierender. Sie hatte mehrere Anlässe:
+            Die **68er-Bewegung** war eine Protestbewegung vor allem junger Menschen und Studierender. Viele von ihnen waren nach dem Krieg aufgewachsen. Die Älteren hatten Krieg und Not erlebt und wünschten sich Ruhe und Ordnung. Viele Junge fanden diese Ordnung zu streng. Sie wollten selbst mitreden.
 
-            - Sie protestierten gegen den **Vietnamkrieg** der USA.
+            Der Protest hatte mehrere Anlässe:
+
+            - Die jungen Leute protestierten gegen den **Vietnamkrieg** der USA. Die Bilder von Gewalt und Leid empörten sie.
             - Sie warfen der Elterngeneration vor, über die NS-Zeit zu schweigen.
-            - Sie wollten Reformen an den Hochschulen und mehr Mitbestimmung.
-            - Sie wandten sich gegen die **Notstandsgesetze**, die Grundrechte im Notfall einschränken konnten.
+            - Sie wollten Reformen an den Hochschulen und dort mehr mitbestimmen.
+            - Sie wandten sich gegen die geplanten **Notstandsgesetze**.
 
-            Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei einer Demonstration. Das radikalisierte viele. Im April 1968 wurde auf Rudi Dutschke geschossen. Im Mai 1968 beschloss der Bundestag die Notstandsgesetze. Die Bewegung veränderte, wie Menschen miteinander umgingen: weniger Gehorsam, mehr Fragen. Frauenbewegung und Umweltbewegung bauten darauf auf. Eine kleine Gruppe ging später zur Gewalt über, die „Rote Armee Fraktion“ (**RAF**).
+            Mit den Notstandsgesetzen wollte die Regierung dafür sorgen, dass der Staat auch in einer Krise handeln kann, zum Beispiel im Krieg. Dafür durfte er manche **Grundrechte** einschränken. Das sind Rechte, die jeder Mensch hat, zum Beispiel das Recht, die eigene Meinung zu sagen. Die Gegner fürchteten, eine Regierung könnte das missbrauchen. Trotz der Proteste beschloss der Bundestag die Gesetze im Mai 1968.
 
-            **Ostsicht:** In der DDR gab es 1968 keine vergleichbare Protestbewegung. Die Niederschlagung des „Prager Frühlings“ im August 1968 löste dort vereinzelt Proteste aus.
+            Gewalt verschärfte den Streit. Am 2. Juni 1967 erschoss ein Polizist in Berlin den Studenten Benno Ohnesorg bei einer Demonstration. Danach dachten und handelten viele Studierende radikaler. Im April 1968 wurde auf Rudi Dutschke geschossen.
 
-            **Merke:** Brandts Satz „Mehr Demokratie wagen“ nahm die Forderung nach Beteiligung auf.
+            1969 sagte der neue Bundeskanzler Willy Brandt: „Wir wollen mehr Demokratie wagen.“ Damit griff er den Wunsch nach Beteiligung auf.
+
+            Die Bewegung veränderte, wie Menschen miteinander umgingen: Sie gehorchten weniger und fragten mehr. Auf dieser Bewegung bauten später die Frauenbewegung und die Umweltbewegung auf. Eine kleine Gruppe ging dagegen später zur Gewalt über, die „Rote Armee Fraktion“ (**RAF**).
+
+            **Ostsicht:** In der DDR gab es 1968 keine vergleichbare Protestbewegung. Unruhig war das Jahr 1968 aber auch im Osten. Im August beendeten Panzer der Sowjetunion und ihrer Verbündeten den „Prager Frühling“, den Versuch in der Tschechoslowakei, mehr Freiheit zu schaffen. Dagegen protestierten in der DDR einzelne Menschen.
+
+            **Merke:** Junge Menschen protestierten gegen den Krieg, das Schweigen, die Regeln an den Hochschulen und die Notstandsgesetze. Ihr Protest veränderte die Bundesrepublik: Mehr Menschen wollten mitreden.
           en: |
-            The **1968 movement** was a protest movement mainly of young people and students. It had several causes:
+            The **1968 movement** was a protest movement mainly of young people and students. Many of them had grown up after the war. Older people had lived through war and hardship and wanted calm and order. Many young people found this order too strict. They wanted to have a say themselves.
 
-            - They protested against the USA's **Vietnam War**.
+            The protest had several causes:
+
+            - The young people protested against the USA's **Vietnam War**. The pictures of violence and suffering outraged them.
             - They accused the parents' generation of keeping silent about the Nazi period.
-            - They wanted reforms at universities and more say.
-            - They opposed the **emergency laws**, which could restrict basic rights in an emergency.
+            - They wanted reforms at universities and more say there.
+            - They opposed the planned **emergency laws**.
 
-            On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in Berlin. That radicalised many. In April 1968 Rudi Dutschke was shot at. In May 1968 the Bundestag passed the emergency laws. The movement changed how people dealt with each other: less obedience, more questions. The women's movement and the environmental movement built on it. A small group later turned to violence, the **RAF**.
+            With the emergency laws the government wanted to make sure that the state could also act in a crisis, for example in a war. For this it was allowed to restrict some **basic rights**. These are rights that every person has, for example the right to say what you think. The opponents feared that a government could misuse this. Despite the protests, the Bundestag passed the laws in May 1968.
 
-            **Eastern view:** In the GDR there was no comparable protest movement in 1968. The crushing of the "Prague Spring" in August 1968 caused scattered protests there.
+            Violence made the quarrel worse. On 2 June 1967 a policeman shot the student Benno Ohnesorg at a demonstration in Berlin. After that many students thought and acted more radically. In April 1968 Rudi Dutschke was shot at.
 
-            **Note:** Brandt's sentence "Dare more democracy" took up the demand for participation.
+            In 1969 the new Federal Chancellor Willy Brandt said: "We want to dare more democracy." With this he took up the wish for participation.
+
+            The movement changed how people dealt with each other: they obeyed less and asked more. The women's movement and the environmental movement later built on this movement. A small group, however, later turned to violence, the "Red Army Faction" (**RAF**).
+
+            **Eastern view:** In the GDR there was no comparable protest movement in 1968. But 1968 was a restless year in the east too. In August tanks of the Soviet Union and its allies ended the "Prague Spring", the attempt in Czechoslovakia to create more freedom. Some individuals in the GDR protested against this.
+
+            **Note:** young people protested against the war, the silence, the rules at universities and the emergency laws. Their protest changed the Federal Republic: more people wanted to have a say.
       - type: definition
         term: { de: 68er-Bewegung, en: 1968 movement }
         explanation:
-          de: "Protestbewegung junger Menschen in den 1960er-Jahren, die mehr Mitbestimmung forderte und die Elterngeneration nach der NS-Zeit befragte."
-          en: "A protest movement of young people in the 1960s that demanded more say and questioned the parents' generation about the Nazi period."
+          de: "Protestbewegung junger Menschen in den 1960er-Jahren. Sie forderte mehr Mitbestimmung und fragte die Elterngeneration nach der NS-Zeit."
+          en: "A protest movement of young people in the 1960s. It demanded more say and questioned the parents' generation about the Nazi period."
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -158,8 +189,8 @@ blocks:
             right: { de: "Mehr Mitbestimmung für Studierende", en: "More say for students" }
         explanation:
           {
-            de: "Alle vier Anlässe gehörten zusammen, nicht nur der Krieg in Vietnam.",
-            en: "All four causes belonged together, not only the war in Vietnam.",
+            de: "Die Bewegung hatte nicht nur einen Anlass. Zum Vietnamkrieg kamen das Schweigen, die Hochschulen und die Notstandsgesetze.",
+            en: "The movement did not have just one cause. Besides the Vietnam War there were the silence, the universities and the emergency laws.",
           }
       - type: single-choice
         id: brandt-absicht
@@ -170,7 +201,7 @@ blocks:
           - text:
               {
                 de: "Bürgerinnen und Bürger sollten mehr Mitverantwortung bekommen.",
-                en: "Citizens were to be more involved and better informed.",
+                en: "Citizens were to get more shared responsibility.",
               }
             correct: true
             info:
@@ -180,14 +211,14 @@ blocks:
               }
           - text:
               {
-                de: "Die Regierung wollte den Protest in feste Bahnen lenken und beschränken.",
-                en: "The government wanted to ban the students' protests.",
+                de: "Die Regierung wollte die Proteste der Studierenden verbieten.",
+                en: "The government wanted to ban the protests of the students.",
               }
             correct: false
             info:
               {
-                de: "Brandt sprach von mehr Beteiligung, nicht von Verboten.",
-                en: "Brandt partly took up the demand for participation.",
+                de: "Brandt sprach von mehr Mitverantwortung, nicht von Verboten.",
+                en: "Brandt spoke of more shared responsibility, not of bans.",
               }
           - text:
               {
@@ -199,7 +230,7 @@ blocks:
           - text:
               {
                 de: "Die Regierung wollte wichtige Fragen vor allem unter Fachleuten klären.",
-                en: "The federal government wanted to decide important questions alone.",
+                en: "The government wanted to settle important questions mainly among experts.",
               }
             correct: false
             info:
@@ -209,8 +240,8 @@ blocks:
               }
         explanation:
           {
-            de: "Ein Regierungschef spricht hier für seine Regierung, deshalb ist es ihre Absicht, nicht die Meinung aller.",
-            en: "A head of government speaks here for his government, so it is its intention, not everybody's opinion.",
+            de: "Brandt spricht als Regierungschef für seine Regierung. Der Satz zeigt also, was sie wollte, nicht, was alle meinten.",
+            en: "Brandt speaks for his government as its head. So the sentence shows what it wanted, not what everybody thought.",
           }
       - type: ordering
         id: ereignisse-68
@@ -222,7 +253,7 @@ blocks:
               de: "Ein Polizist erschießt den Studenten Benno Ohnesorg",
               en: "A policeman shoots the student Benno Ohnesorg",
             }
-          - { de: "Auf Rudi Dutschke wird ein Attentat verübt", en: "An attempt is made on Rudi Dutschke's life" }
+          - { de: "Auf Rudi Dutschke wird geschossen", en: "Rudi Dutschke is shot at" }
           - { de: "Der Bundestag beschließt die Notstandsgesetze", en: "The Bundestag passes the emergency laws" }
           - {
               de: "Brandt kündigt in der Regierungserklärung mehr Demokratie an",
@@ -241,15 +272,19 @@ blocks:
         options:
           - text:
               {
-                de: "Sie öffnete die Gesellschaft für Fragen, doch eine kleine Gruppe wandte sich der Gewalt zu.",
-                en: "It opened society to questions and participation, but a small group turned to violence.",
+                de: "Sie brachte mehr Fragen und Mitsprache, doch eine kleine Gruppe wandte sich der Gewalt zu.",
+                en: "It brought more questions and more say, but a small group turned to violence.",
               }
             correct: true
-            info: { de: "Beides gehört zur Bilanz.", en: "Both belong to the balance." }
+            info:
+              {
+                de: "Zum Urteil gehört beides: was besser wurde und wo es Gewalt gab.",
+                en: "A judgement needs both: what got better and where there was violence.",
+              }
           - text:
               {
                 de: "Sie änderte wenig, weil die Regierung fast alle Forderungen ablehnte.",
-                en: "It changed nothing because the government rejected all demands.",
+                en: "It changed little because the government rejected almost all demands.",
               }
             correct: false
             info:
@@ -260,7 +295,7 @@ blocks:
           - text:
               {
                 de: "Sie beendete rasch den Streit mit der Elterngeneration über die NS-Zeit.",
-                en: "It led at once to the end of the quarrel with the parents' generation.",
+                en: "It quickly ended the quarrel with the parents' generation about the Nazi period.",
               }
             correct: false
             info:
@@ -268,7 +303,7 @@ blocks:
           - text:
               {
                 de: "Sie war vor allem ein Aufruhr gegen Autoritäten ohne klare Ziele.",
-                en: "It was a pure outbreak of violence without political aims.",
+                en: "It was mainly a revolt against authority without clear aims.",
               }
             correct: false
             info:
@@ -281,3 +316,44 @@ blocks:
             de: "Ein begründetes Urteil nennt Wirkung und Grenzen, nicht nur eins von beiden.",
             en: "A reasoned judgement names effect and limits, not only one of the two.",
           }
+      - type: open-task
+        id: lage-und-gruende
+        task:
+          de: |
+            (a) Beschreibe in eigenen Worten, wie die Lage der jungen Menschen in der Bundesrepublik um 1968 war und was sie dazu brachte, zu protestieren.
+
+            (b) Was hätte sich von außen ändern müssen, damit die jungen Menschen anders gehandelt hätten?
+          en: |
+            (a) Describe in your own words what the situation of young people in the Federal Republic was like around 1968 and what led them to protest.
+
+            (b) What would have had to change around them for the young people to act differently?
+        points:
+          - text:
+              {
+                de: "Ich beschreibe die Lage: Viele Junge wollten mitreden und fanden die Ordnung der Älteren zu streng.",
+                en: "I describe the situation: many young people wanted a say and found the older generation's order too strict.",
+              }
+            source: /westen/68er/#erklaerung
+          - text:
+              {
+                de: "Ich nenne mindestens zwei Anlässe des Protests und erkläre, warum sie die jungen Menschen bewegten.",
+                en: "I name at least two causes of the protest and explain why they moved the young people.",
+              }
+            source: /westen/68er/#erklaerung
+          - text:
+              {
+                de: "Ich nenne eine Änderung von außen und sage, welchen Anlass sie beseitigt hätte.",
+                en: "I name a change from outside and say which cause it would have removed.",
+              }
+            source: /westen/68er/#erklaerung
+          - text: { de: "Ich begründe mit „weil“ oder „deshalb“.", en: 'I give reasons with "because" or "so".' }
+            kind: form
+        solution:
+          de: |
+            (a) Viele junge Menschen waren nach dem Krieg aufgewachsen. Die Älteren wünschten sich Ruhe und Ordnung, die Jungen wollten mitreden. Sie protestierten, weil sie den Vietnamkrieg der USA schrecklich fanden. Außerdem schwiegen viele Ältere über die NS-Zeit, und an den Hochschulen durften Studierende wenig mitbestimmen. Die Notstandsgesetze machten ihnen Angst, weil der Staat damit Grundrechte einschränken konnte. Als ein Polizist Benno Ohnesorg erschoss, wurde der Protest bei vielen schärfer.
+
+            (b) Die jungen Menschen hätten vielleicht weniger protestiert, wenn ihre Gründe weggefallen wären: wenn die USA den Krieg beendet hätten, die Eltern offen über die NS-Zeit gesprochen hätten, die Studierenden an den Hochschulen mehr hätten mitbestimmen dürfen und die Regierung auf ihre Sorgen wegen der Notstandsgesetze eingegangen wäre. Sicher wissen kann man das nicht.
+          en: |
+            (a) Many young people had grown up after the war. Older people wanted calm and order, the young wanted to have a say. They protested because they found the USA's Vietnam War terrible. Also, many older people kept silent about the Nazi period, and students had little say at universities. The emergency laws frightened them, because with these the state could restrict basic rights. When a policeman shot Benno Ohnesorg, the protest became sharper for many.
+
+            (b) The young people might have protested less if their reasons had gone: if the USA had ended the war, the parents had talked openly about the Nazi period, students had had more say at universities and the government had responded to their worries about the emergency laws. Nobody can know this for sure.

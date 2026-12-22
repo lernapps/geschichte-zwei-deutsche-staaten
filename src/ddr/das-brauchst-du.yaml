@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Das brauchst du hier, en: What you need here }
 description:
-  de: "Wiederholung: Merkmale einer totalitären Diktatur."
-  en: "Revision: features of a totalitarian dictatorship."
+  de: "Wiederholung: Woran erkennt man eine totalitäre Diktatur?"
+  en: "Revision: how do you recognise a totalitarian dictatorship?"
 recap: geschichte/totalitaere-diktatur
 blocks:
   - type: section
@@ -27,6 +27,7 @@ blocks:
               { name: { de: "Mauerfall", en: "Fall of the Wall" }, jahr: 1989 },
             ]
           texte:
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
@@ -50,6 +51,14 @@ blocks:
       - type: text
         text:
           de: |
-            Kannst du das schon? Ich kann die Merkmale einer totalitären Diktatur nennen und am NS-Staat zeigen. Dazu gehören eine Partei, die allein herrscht, keine freien Wahlen, Zensur, eine Geheimpolizei und der Anspruch, das ganze Leben der Menschen zu lenken. Genau danach fragst du in diesem Kapitel bei der DDR. Die DDR war nicht der NS-Staat. Aber auch dort herrschte eine Partei, die sich nicht abwählen ließ.
+            Kannst du das schon? Ich kann die Merkmale einer **totalitären Diktatur** nennen und am NS-Staat zeigen.
+
+            Totalitär heißt: Der Staat will das ganze Leben der Menschen lenken. Eine Partei herrscht allein. Es gibt keine freien Wahlen. Der Staat bestimmt, was Zeitungen und Rundfunk sagen (Zensur). Eine Geheimpolizei überwacht die Menschen.
+
+            Nach diesen Merkmalen fragst du in diesem Kapitel auch bei der DDR. Die DDR war nicht der NS-Staat. Aber auch in der DDR herrschte eine Partei, die man nicht abwählen konnte.
           en: |
-            Can you do this already? I can name the features of a totalitarian dictatorship and show them in the Nazi state. They include a party that rules alone, no free elections, censorship, a secret police and the claim to steer the whole life of the people. This is exactly what you ask about the GDR in this chapter. The GDR was not the Nazi state. But there too a party ruled that could not be voted out.
+            Can you do this already? I can name the features of a **totalitarian dictatorship** and show them in the Nazi state.
+
+            Totalitarian means: the state wants to steer the whole life of the people. One party rules alone. There are no free elections. The state decides what newspapers and radio say (censorship). A secret police watches the people.
+
+            In this chapter you look for these features in the GDR too. The GDR was not the Nazi state. But in the GDR, too, a party ruled that could not be voted out.

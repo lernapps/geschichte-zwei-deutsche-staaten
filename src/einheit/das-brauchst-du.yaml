@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Das brauchst du hier, en: What you need here }
 description:
-  de: "Wiederholung: Die Kubakrise 1962."
+  de: "Wiederholung: die Kubakrise 1962."
   en: "Revision: the Cuban Missile Crisis of 1962."
 recap: geschichte/kuba-krise
 blocks:
@@ -9,6 +9,12 @@ blocks:
     id: einstieg
     title: { de: Wo wir stehen, en: Where we are }
     blocks:
+      - type: text
+        text:
+          de: |
+            Wann spielt dieses Kapitel? Das zeigt der Zeitstrahl.
+          en: |
+            When does this chapter take place? The timeline shows it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -32,6 +38,7 @@ blocks:
               { name: { de: "Einheit", en: "Unity" }, jahr: 1990 },
             ]
           texte:
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
@@ -55,6 +62,10 @@ blocks:
       - type: text
         text:
           de: |
-            Kannst du das schon? Ich kann beschreiben, wie die Kuba-Krise 1962 die Welt an den Rand eines Atomkriegs brachte und wie sie gelöst wurde. Die USA und die Sowjetunion standen sich mit Atomraketen gegenüber. Beide wollten danach vermeiden, dass sich ein solcher Fast-Krieg wiederholt. Das ist der Hintergrund der Entspannungspolitik, um die es in diesem Kapitel zuerst geht.
+            Kannst du das schon? Ich kann beschreiben, wie die Kubakrise 1962 die Welt an den Rand eines Atomkriegs brachte und wie sie gelöst wurde.
+
+            Die USA und die Sowjetunion standen sich damals mit Atomraketen gegenüber. Danach wollten beide verhindern, dass es noch einmal beinahe zum Krieg kommt. Deshalb redeten sie wieder mehr miteinander. Diese **Entspannungspolitik** ist das erste Thema in diesem Kapitel.
           en: |
-            Can you do this already? I can describe how the Cuban Missile Crisis of 1962 brought the world to the brink of a nuclear war and how it was resolved. The USA and the Soviet Union faced each other with nuclear missiles. Afterwards both wanted to avoid a repeat of such a near-war. That is the background of the policy of détente, which this chapter takes up first.
+            Can you do this already? I can describe how the Cuban Missile Crisis of 1962 brought the world to the brink of a nuclear war and how it was resolved.
+
+            Back then the USA and the Soviet Union faced each other with nuclear missiles. Afterwards both wanted to stop war from coming so close again. That is why they talked to each other more again. This policy of **détente** is the first topic of this chapter.

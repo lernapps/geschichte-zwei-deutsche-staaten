@@ -1,8 +1,8 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Die Deutsche Wiedervereinigung, en: German reunification }
 description:
-  de: "Die Schritte zur deutschen Einheit am 3. Oktober 1990 beschreiben, mit dem Zwei-plus-Vier-Vertrag, einem Rückblick und Fragen an Zeitzeugen."
-  en: "Describe the steps to German unity on 3 October 1990, with the Two-Plus-Four Treaty, a look back and questions for eyewitnesses."
+  de: "Die Schritte zur deutschen Einheit am 3. Oktober 1990 beschreiben, den Zwei-plus-Vier-Vertrag kennenlernen, zurückblicken und Fragen an Zeitzeugen stellen."
+  en: "Describe the steps to German unity on 3 October 1990, get to know the Two-Plus-Four Treaty, look back and put questions to eyewitnesses."
 competencies: [wiedervereinigung]
 blocks:
   - type: section
@@ -14,11 +14,17 @@ blocks:
           de: |
             **Leitfrage: Wie kam es von der offenen Grenze im November 1989 zur Einheit am 3. Oktober 1990, und wer musste zustimmen?**
 
-            Am 3. Oktober 1990 treffen sich Katrin und Anke (beide erfunden, beide 40) in Berlin. Sie stehen am Brandenburger Tor. Katrin sagt: „Jetzt sind wir ein Land.“ Anke antwortet: „Und morgen fange ich an zu bewerben, weil mein Betrieb schließt.“
+            Am 3. Oktober 1990 treffen sich Katrin und Anke (beide erfunden, beide 40) in Berlin. Sie stehen am Brandenburger Tor. Katrin sagt: „Jetzt sind wir ein Land.“ Anke freut sich, aber sie hat auch Sorgen: „Und morgen fange ich an, mich zu bewerben, weil mein Betrieb schließt. Er kann mit den Firmen im Westen nicht mithalten.“
           en: |
             **Key question: How did it go from the open border in November 1989 to unity on 3 October 1990, and who had to agree?**
 
-            On 3 October 1990 Katrin and Anke (both invented, both 40) meet in Berlin. They stand at the Brandenburg Gate. Katrin says: "Now we are one country." Anke answers: "And tomorrow I start applying for jobs, because my firm is closing."
+            On 3 October 1990 Katrin and Anke (both invented, both 40) meet in Berlin. They stand at the Brandenburg Gate. Katrin says: "Now we are one country." Anke is glad, but she is also worried: "And tomorrow I start applying for jobs, because my firm is closing. It cannot keep up with firms in the west."
+      - type: text
+        text:
+          de: |
+            Was änderte sich am 3. Oktober 1990 auf der Landkarte? Vergleiche beide Stände.
+          en: |
+            What changed on the map on 3 October 1990? Compare the two stages.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -59,6 +65,12 @@ blocks:
     id: quelle
     title: { de: "Drei Quellen zur Einheit", en: "Three sources on unity" }
     blocks:
+      - type: text
+        text:
+          de: |
+            Was bedeutete die Einheit, und wer musste ihr zustimmen? Schau dir dazu drei Quellen an: einen Satz von Willy Brandt, einen Vertrag und ein Foto. Brandt hielt am 10. November 1989 eine Rede am Rathaus Schöneberg in West-Berlin. Am selben Tag sprach er mit dem Radiosender SFB. Aus diesem Interview stammt der Satz. Zu jeder gehört ein Quellenkärtchen.
+          en: |
+            What did unity mean, and who had to agree to it? Look at three sources: a sentence by Willy Brandt, a treaty and a photo. On 10 November 1989 Brandt gave a speech at the Schöneberg town hall in West Berlin. On the same day he spoke to the radio station SFB. The sentence comes from that interview. Each has a source card.
       - type: quote
         text:
           {
@@ -99,12 +111,12 @@ blocks:
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Für Radiohörer", en: "For radio listeners" }
           - - { de: "Warum?", en: "Why?" }
-            - { de: "Er ordnete den Tag ein", en: "He put the day in context" }
+            - { de: "Er wollte erklären, was der Tag bedeutete", en: "He wanted to explain what the day meant" }
           - - {
                 de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
                 en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
-            - { de: "Überrest aus der Zeit", en: "A relic of its time" }
+            - { de: "Für das Jahr 1989 ein Überrest aus der Zeit", en: "For the year 1989 a relic of its time" }
       - type: quote
         text:
           {
@@ -115,8 +127,8 @@ blocks:
           {
             author:
               {
-                de: "BRD, DDR, Frankreich, Vereinigtes Königreich, UdSSR, USA",
-                en: "FRG, GDR, France, United Kingdom, USSR, USA",
+                de: "Bundesrepublik, DDR, Frankreich, Großbritannien, Sowjetunion, USA",
+                en: "Federal Republic, GDR, France, Britain, Soviet Union, USA",
               },
             work:
               {
@@ -135,8 +147,8 @@ blocks:
         rows:
           - - { de: "Was?", en: "What?" }
             - {
-                de: "Der erste Artikel eines völkerrechtlichen Vertrags",
-                en: "The first article of a treaty under international law",
+                de: "Der erste Artikel eines Vertrags zwischen Staaten",
+                en: "The first article of a treaty between states",
               }
           - - { de: "Wer?", en: "Who?" }
             - {
@@ -152,8 +164,8 @@ blocks:
               }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Er legte die Grenzen des vereinten Deutschland fest",
-                en: "It fixed the borders of united Germany",
+                de: "Die Staaten wollten die Grenzen des vereinten Deutschland festlegen",
+                en: "The states wanted to fix the borders of united Germany",
               }
           - - {
                 de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
@@ -169,8 +181,8 @@ blocks:
           }
         caption:
           {
-            de: "Verabschiedung der westlichen Stadtkommandanten vor Schloss Charlottenburg, 1990, im Zusammenhang mit der Deutschen Einheit (genaues Datum ungeklärt).",
-            en: "Farewell ceremony of the western city commandants in front of Charlottenburg Palace, 1990, in connection with German unity (exact date unclear).",
+            de: "Die Stadtkommandanten befehligten die Truppen der westlichen Siegermächte in Berlin. Mit der Einheit endete ihre Aufgabe, deshalb wurden sie 1990 vor Schloss Charlottenburg verabschiedet (genaues Datum ungeklärt).",
+            en: "The city commandants commanded the troops of the western victorious powers in Berlin. With unity their task ended, so they were given a farewell in front of Charlottenburg Palace in 1990 (exact date unclear).",
           }
         source: { de: "europeana.eu", en: "europeana.eu" }
         author: "Fotograf unbekannt (AlliiertenMuseum, US-Army-Fotoarchiv)"
@@ -214,18 +226,44 @@ blocks:
       - type: text
         text:
           de: |
-            Am 18. März 1990 fand in der DDR die erste freie Wahl zur Volkskammer statt. Am 1. Juli 1990 kam die D-Mark in die DDR. Das war die **Währungsunion**. Am 31. August 1990 schlossen beide Staaten den Einigungsvertrag. Dazu mussten auch die vier Siegermächte zustimmen, denn sie hatten seit 1945 Rechte in Deutschland. Das regelte der **Zwei-plus-Vier-Vertrag** vom 12. September 1990: Die beiden deutschen Staaten verhandelten mit USA, Sowjetunion, Großbritannien und Frankreich. Die Grenzen wurden bestätigt. Die Grenze zu Polen wurde im November 1990 in einem eigenen Vertrag festgeschrieben. Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei.
+            Nach dem Fall der Mauer wollten viele Menschen in der DDR frei leben und so gut wie im Westen. Am 18. März 1990 wählten sie zum ersten Mal frei ihr Parlament, die Volkskammer. Die meisten stimmten für Parteien, die eine schnelle Einheit wollten.
 
-            **Westsicht und Ostsicht:** Im Westen feierten viele die Einheit, sorgten sich aber um Kosten. Im Osten verbanden viele die Einheit mit Freiheit und Reisen, aber auch mit Betriebsschließungen und Arbeitslosigkeit.
+            Noch gingen viele in den Westen. Am 1. Juli 1990 kam deshalb die D-Mark, das Geld der Bundesrepublik, in die DDR. Das war die **Währungsunion**.
+
+            Auch die Bundesregierung wollte die Einheit, denn sie war seit Langem ihr Ziel. Am 31. August 1990 schlossen beide deutschen Staaten den Einigungsvertrag. Er regelte, wie aus zwei Staaten einer werden sollte.
+
+            Die Deutschen konnten das aber nicht allein entscheiden. Die vier Siegermächte des Zweiten Weltkriegs, die USA, die Sowjetunion, Großbritannien und Frankreich, hatten seit 1945 Rechte in Deutschland. Außerdem wollten die Nachbarn sicher sein, dass ein größeres Deutschland keine Grenzen verschiebt. Deshalb verhandelten die beiden deutschen Staaten mit den vier Mächten. Am 12. September 1990 unterschrieben alle sechs den **Zwei-plus-Vier-Vertrag**. Er bestätigte die Grenzen. Für Polen war die gemeinsame Grenze besonders wichtig. Sie wurde im November 1990 in einem eigenen Vertrag festgeschrieben.
+
+            Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei.
+
+            **Westsicht:** Viele feierten die Einheit, sorgten sich aber um die Kosten.
+
+            **Ostsicht:** Viele freuten sich über Freiheit und Reisen. Zugleich konnten viele Betriebe im Wettbewerb mit dem Westen nicht mithalten. Sie schlossen, und viele Menschen verloren ihre Arbeit.
           en: |
-            On 18 March 1990 the first free election of the Volkskammer took place in the GDR. On 1 July 1990 the D-Mark came to the GDR. That was the **currency union**. On 31 August 1990 both states concluded the Unification Treaty. The four victorious powers also had to agree, because they had held rights in Germany since 1945. That was settled by the **Two-Plus-Four Treaty** of 12 September 1990: the two German states negotiated with the USA, the Soviet Union, Britain and France. The borders were confirmed. The border with Poland was fixed in November 1990 in a treaty of its own. On 3 October 1990 the GDR joined the Federal Republic.
+            After the fall of the Wall many people in the GDR wanted to live freely and as well as people in the west. On 18 March 1990 they freely elected their parliament, the Volkskammer, for the first time. Most voted for parties that wanted unity quickly.
 
-            **Western view and eastern view:** In the west many celebrated unity but worried about costs. In the east many linked unity with freedom and travel, but also with closing firms and unemployment.
+            Many were still moving to the west. So on 1 July 1990 the D-Mark, the money of the Federal Republic, came to the GDR. That was the **currency union**.
+
+            The federal government wanted unity too, because it had long been its aim. On 31 August 1990 the two German states concluded the Unification Treaty. It settled how two states were to become one.
+
+            But the Germans could not decide this alone. The four victorious powers of the Second World War, the USA, the Soviet Union, Britain and France, had held rights in Germany since 1945. The neighbours also wanted to be sure that a larger Germany would not move any borders. So the two German states negotiated with the four powers. On 12 September 1990 all six signed the **Two-Plus-Four Treaty**. It confirmed the borders. The shared border was especially important to Poland. It was fixed in November 1990 in a treaty of its own.
+
+            On 3 October 1990 the GDR joined the Federal Republic.
+
+            **Western view:** Many celebrated unity but worried about the costs.
+
+            **Eastern view:** Many were glad about freedom and travel. At the same time many firms could not keep up with competition from the west. They closed, and many people lost their jobs.
       - type: definition
         term: { de: Zwei-plus-Vier-Vertrag, en: Two-Plus-Four Treaty }
         explanation:
           de: "Der Vertrag von 1990, in dem die vier Siegermächte der Einheit zustimmten und die Grenzen des vereinten Deutschland anerkannt wurden."
           en: "The 1990 treaty in which the four victorious powers agreed to unity and the borders of united Germany were recognised."
+      - type: text
+        text:
+          de: |
+            Worin unterschieden sich die beiden Staaten bis 1990? Die Tabelle fasst zusammen, was du in den Kapiteln verglichen hast.
+          en: |
+            How did the two states differ until 1990? The table sums up what you compared in the chapters.
       - type: table
         caption: { de: "Rückblick: Vergleichstabelle Ost – West", en: "Looking back: comparison table east – west" }
         header:
@@ -246,9 +284,6 @@ blocks:
           - - { de: Jugend, en: Youth }
             - { de: "Freie Vereine", en: "Free clubs" }
             - { de: "Pioniere und FDJ", en: "Pioneers and FDJ" }
-          - - { de: Schwäche, en: Weakness }
-            - { de: "Ungleichheit und Arbeitslosigkeit", en: "Inequality and unemployment" }
-            - { de: "Mangel und Zwang", en: "Shortages and pressure" }
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -272,14 +307,14 @@ blocks:
           - { de: "Die DDR tritt der Bundesrepublik bei", en: "The GDR joins the Federal Republic" }
         explanation:
           {
-            de: "18. März, 1. Juli, 31. August, 12. September, 3. Oktober 1990.",
-            en: "18 March, 1 July, 31 August, 12 September, 3 October 1990.",
+            de: "Alles geschah 1990: am 18. März, 1. Juli, 31. August, 12. September und 3. Oktober.",
+            en: "It all happened in 1990: on 18 March, 1 July, 31 August, 12 September and 3 October.",
           }
       - type: single-choice
         id: warum-vier
         text:
-          de: "Der Zwei-plus-Vier-Vertrag hat zwei deutsche Staaten und vier Siegermächte als Vertragspartner. Warum brauchte man die vier Mächte?"
-          en: "The Two-Plus-Four Treaty has two German states and four victorious powers as partners. Why were the four powers needed?"
+          de: "Den Zwei-plus-Vier-Vertrag unterschrieben zwei deutsche Staaten und vier Siegermächte. Warum brauchte man die vier Mächte?"
+          en: "Two German states and four victorious powers signed the Two-Plus-Four Treaty. Why were the four powers needed?"
         options:
           - text:
               {
@@ -289,8 +324,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Ohne ihre Zustimmung wäre die Einheit nicht völkerrechtlich abgesichert gewesen.",
-                en: "Without their consent unity would not have been secure under international law.",
+                de: "Ohne ihr Ja hätten andere Staaten die Einheit nicht anerkennen müssen.",
+                en: "Without their yes, other states would not have had to recognise unity.",
               }
           - text:
               {
@@ -322,49 +357,53 @@ blocks:
       - type: single-choice
         id: brandt-quelle
         text:
-          de: "Der Satz „Jetzt wächst zusammen, was zusammengehört“ wird oft Brandts Rede am Rathaus Schöneberg zugeschrieben. Brandt sagte den Satz in einem Radiointerview am Tag nach dem Mauerfall. Was folgt für deine Quellenarbeit?"
-          en: 'The sentence "Now what belongs together is growing together" is often credited to Brandt''s speech at the Schöneberg town hall. Brandt said the sentence in a radio interview the day after the Wall fell. What follows for your work with sources?'
+          de: "Berühmt ist Brandts kurzer Satz „Jetzt wächst zusammen, was zusammengehört“. Viele glauben, er stamme aus seiner Rede am Rathaus Schöneberg. Belegt ist aber nur das Radiointerview. Dort sagte er wörtlich: „Jetzt sind wir in einer Situation, in der wieder zusammenwächst, was zusammengehört.“ Was lernst du daraus für die Arbeit mit Quellen?"
+          en: 'Brandt''s short sentence "Now what belongs together is growing together" is famous. Many believe it comes from his speech at the Schöneberg town hall. But only the radio interview is documented. There he said word for word (own translation): "Now we are in a situation in which what belongs together is growing together again." What do you learn from this for working with sources?'
         options:
           - text:
               {
                 de: "Du prüfst, in welchem Text der Satz wirklich steht, und nennst den Fundort.",
-                en: "You check in which text the sentence really appears and name that one.",
+                en: "You check in which text the sentence really appears and say where you found it.",
               }
             correct: true
             info:
               {
-                de: "Die Stiftung belegt den Satz im Interview, nicht in der Rede.",
-                en: "The foundation documents the sentence in the interview, not in the speech.",
+                de: "Die Brandt-Stiftung weist den Satz im Interview nach, nicht in der Rede.",
+                en: "The Brandt Foundation shows that the sentence is in the interview, not in the speech.",
               }
           - text:
               {
                 de: "Du nimmst die bekannteste Zuschreibung, denn sie wird oft wiederholt.",
-                en: "You always take the best-known attribution, it is usually right.",
+                en: "You take the best-known version, because it is often repeated.",
               }
             correct: false
             info: { de: "Bekannt heißt nicht belegt.", en: "Well known does not mean documented." }
           - text:
               {
                 de: "Du lässt den Satz weg, weil Zitate aus dem Fernsehen unsicher sind.",
-                en: "You leave the sentence out because quotations are never certain.",
-              }
-            correct: false
-            info: { de: "Mit Belegen sind Zitate sicher nutzbar.", en: "With evidence quotations can be used safely." }
-          - text:
-              {
-                de: "Du schreibst ihn beiden Auftritten zu, weil Brandt ähnlich sprach.",
-                en: "You attribute it to both appearances so nobody objects.",
+                en: "You leave the sentence out, because quotes from radio and TV are uncertain.",
               }
             correct: false
             info:
               {
-                de: "Das wäre unrichtig, wenn er nur in einem steht.",
-                en: "That would be wrong if it appears in only one.",
+                de: "Wenn ein Zitat nachgewiesen ist, kannst du es verwenden.",
+                en: "If a quote is documented, you can use it.",
+              }
+          - text:
+              {
+                de: "Du schreibst ihn beiden Auftritten zu, weil Brandt ähnlich sprach.",
+                en: "You credit it to both occasions, because Brandt spoke in a similar way.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das wäre falsch, wenn er nur an einer Stelle belegt ist.",
+                en: "That would be wrong if it is documented in only one place.",
               }
         explanation:
           {
-            de: "Ein Zitat ist erst dann belegt, wenn du den Text mit dem Wortlaut kennst.",
-            en: "A quotation is documented only once you know the text with the wording.",
+            de: "Ein Zitat ist erst belegt, wenn du den Text kennst, in dem es wörtlich steht.",
+            en: "A quote is only documented once you know the text in which it appears word for word.",
           }
       - type: multiple-choice
         id: sichten
@@ -374,8 +413,8 @@ blocks:
         options:
           - text:
               {
-                de: "Viele im Osten verbanden Freiheit mit der Sorge um den Arbeitsplatz.",
-                en: "Many in the east linked freedom with worry about their jobs.",
+                de: "Viele im Osten freuten sich über die Freiheit und bangten um ihre Arbeit.",
+                en: "Many in the east were glad about freedom and feared for their jobs.",
               }
             correct: true
             info: { de: "Viele Betriebe schlossen.", en: "Many firms closed." }
@@ -389,18 +428,21 @@ blocks:
           - text:
               {
                 de: "Die meisten im Osten wünschten sich die DDR zurück.",
-                en: "Everyone in the east wished for a return to the GDR.",
+                en: "Most people in the east wanted the GDR back.",
               }
             correct: false
             info:
-              { de: "Die Meinungen waren sehr verschieden, viele wollten die Einheit.", en: "Opinions varied greatly." }
-          - text: { de: "Die meisten im Westen lehnten die Einheit ab.", en: "Everyone in the west rejected unity." }
+              {
+                de: "Die Meinungen waren sehr verschieden, und viele hatten die Einheit gewollt.",
+                en: "Opinions differed a lot, and many had wanted unity.",
+              }
+          - text: { de: "Die meisten im Westen lehnten die Einheit ab.", en: "Most people in the west rejected unity." }
             correct: false
-            info: { de: "Viele feierten sie und stimmten zu.", en: "Many celebrated it." }
+            info: { de: "Viele feierten sie und stimmten zu.", en: "Many celebrated it and supported it." }
         explanation:
           {
-            de: "Erfahrungen unterschieden sich auch innerhalb von Ost und West.",
-            en: "Experiences differed within east and west too.",
+            de: "Auch im Osten selbst und im Westen selbst erlebten die Menschen die Einheit verschieden.",
+            en: "Within the east and within the west, too, people experienced unity differently.",
           }
   - type: section
     id: zeitzeugen
@@ -409,9 +451,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**: lebendig, aber persönlich. Eine gute Frage ist offen und gibt die Antwort nicht vor. Veröffentlichte Gespräche findest du im Zeitzeugenportal. Frage vor einem eigenen Gespräch, ob du mitschreiben darfst.
+            **Zeitzeugen** sind Menschen, die ein Ereignis selbst erlebt haben. Ihre Berichte sind **Quellen aus der Erinnerung**. Sie erzählen lebendig, aber aus der Sicht einer einzelnen Person.
+
+            Eine gute Frage ist offen: Sie legt die Antwort nicht in den Mund. Veröffentlichte Gespräche findest du im Zeitzeugenportal. Führst du selbst ein Gespräch, frage vorher, ob du mitschreiben darfst.
           en: |
-            **Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**: vivid, but personal. A good question is open and does not steer the answer. You can find published interviews in the eyewitness portal. Before your own conversation, ask whether you may take notes.
+            **Eyewitnesses** are people who experienced an event themselves. Their accounts are **sources from memory**. They are vivid, but they show one person's view.
+
+            A good question is open: it does not put the answer in the other person's mouth. You can find published interviews in the eyewitness portal. If you hold a conversation yourself, ask first whether you may take notes.
       - type: multiple-choice
         id: fragen
         text:
@@ -426,19 +472,27 @@ blocks:
             correct: true
             info:
               {
-                de: "Eine offene Frage lässt der Person Raum zum Erzählen.",
-                en: "An open question leaves room to tell the story.",
+                de: "Diese offene Frage lässt der Person Raum zum Erzählen.",
+                en: "This open question gives the person room to tell their story.",
               }
           - text: { de: "Das war doch ein Glück für alle, oder?", en: "That was lucky for everyone, wasn't it?" }
             correct: false
-            info: { de: "Eine Suggestivfrage legt die Antwort nahe.", en: "A leading question suggests the answer." }
+            info:
+              {
+                de: "Diese Frage legt die Antwort schon in den Mund.",
+                en: "This question already suggests the answer.",
+              }
           - text:
               {
                 de: "Woran erinnern Sie sich noch genau, und woran nicht mehr?",
                 en: "What do you still remember exactly, and what not any more?",
               }
             correct: true
-            info: { de: "Sie macht die Grenzen der Erinnerung sichtbar.", en: "It makes the limits of memory visible." }
+            info:
+              {
+                de: "So erfährst du, wo die Erinnerung unsicher ist.",
+                en: "This shows you where the memory is uncertain.",
+              }
           - text:
               {
                 de: "Wie viele Menschen standen genau am Grenzübergang?",
@@ -446,7 +500,10 @@ blocks:
               }
             correct: false
             info:
-              { de: "Für genaue Zahlen sind andere Quellen besser.", en: "Other sources are better for exact numbers." }
+              {
+                de: "Eine einzelne Person kann die Menge kaum gezählt haben.",
+                en: "One person can hardly have counted the crowd.",
+              }
           - text:
               {
                 de: "Was bedeutete dieser Tag danach für Ihr eigenes Leben?",
@@ -456,8 +513,8 @@ blocks:
             info: { de: "Sie fragt nach der persönlichen Folge.", en: "It asks for the personal consequence." }
         explanation:
           {
-            de: "Gute Fragen sind offen, erzählend und nicht wertend.",
-            en: "Good questions are open, narrative and not judging.",
+            de: "Gute Fragen sind offen, laden zum Erzählen ein und bewerten nicht.",
+            en: "Good questions are open, invite people to tell and do not judge.",
           }
         links:
           - {
@@ -471,31 +528,31 @@ blocks:
       - type: single-choice
         id: zeitzeugen-quelle
         text:
-          de: "Eine Zeitzeugin erzählt den 9. November 1989 anders, als es in einem Lehrbuch steht. Was machst du?"
-          en: "An eyewitness tells 9 November 1989 differently from how a textbook has it. What do you do?"
+          de: "Eine Zeitzeugin erzählt vom 9. November 1989 etwas anderes, als in einem Lehrbuch steht. Was machst du?"
+          en: "An eyewitness tells you something different about 9 November 1989 from what a textbook says. What do you do?"
         options:
           - text:
               {
                 de: "Ich nehme beides ernst und suche weitere Quellen.",
-                en: "I take both seriously and compare with further sources.",
+                en: "I take both seriously and look for further sources.",
               }
             correct: true
             info:
               {
-                de: "Erinnerung ist persönlich und kann sich irren, das Lehrbuch ist eine Darstellung.",
-                en: "Memory is personal and can err, the textbook is an account.",
+                de: "Die Erinnerung ist eine Quelle und kann sich irren. Das Lehrbuch ist eine Darstellung, also später darüber geschrieben.",
+                en: "Memory is a source and can be wrong. The textbook is an account, written about the events later.",
               }
           - text:
               {
                 de: "Ich glaube der Zeitzeugin, weil sie dabei war, und prüfe nichts weiter.",
-                en: "I believe the eyewitness because she was there, and discard the textbook.",
+                en: "I believe the eyewitness because she was there, and check nothing else.",
               }
             correct: false
             info: { de: "Auch Zeitzeugen sehen nur einen Ausschnitt.", en: "Eyewitnesses too see only a part." }
           - text:
               {
                 de: "Ich glaube dem Lehrbuch, weil es geprüft wurde, und prüfe nichts weiter.",
-                en: "I believe the textbook because it is printed, and discard the story.",
+                en: "I believe the textbook because it was checked, and check nothing else.",
               }
             correct: false
             info:
@@ -506,7 +563,7 @@ blocks:
           - text:
               {
                 de: "Ich lege beides zur Seite, weil sich die Quellen widersprechen.",
-                en: "I ask no further because the sources contradict each other.",
+                en: "I put both aside, because the sources contradict each other.",
               }
             correct: false
             info:
@@ -516,8 +573,8 @@ blocks:
               }
         explanation:
           {
-            de: "Zeitzeugen und Darstellungen ergänzen einander und werden miteinander verglichen.",
-            en: "Eyewitnesses and accounts complement each other and are compared with one another.",
+            de: "Zeitzeugen und Lehrbuch ergänzen einander. Deshalb vergleichst du sie.",
+            en: "Eyewitnesses and textbooks complement each other. That is why you compare them.",
           }
   - type: section
     id: heute
@@ -526,6 +583,56 @@ blocks:
       - type: text
         text:
           de: |
-            Der **3. Oktober** ist der Tag der Deutschen Einheit, ein Feiertag. Die Gedenkstätte Berliner Mauer an der Bernauer Straße erinnert an die Teilung. Betroffene können ihre Stasi-Akten im Stasi-Unterlagen-Archiv einsehen. Das Grundgesetz sichert in Artikel 1 die Würde jedes Menschen und in Artikel 5 die Meinungsfreiheit. In der DDR wurde Kritik an der SED faktisch nicht geduldet.
+            Die Teilung ist vorbei, aber an sie wird weiter erinnert. Der **3. Oktober** ist als Tag der Deutschen Einheit ein Feiertag. Bis 1990 hieß in der Bundesrepublik ein anderer Feiertag ähnlich: Der 17. Juni war der „Tag der deutschen Einheit“. Die Gedenkstätte Berliner Mauer an der Bernauer Straße erinnert an die Teilung. Wen die Stasi überwacht hat, der kann seine Akte im Stasi-Unterlagen-Archiv lesen.
+
+            Heute schützt das Grundgesetz in ganz Deutschland die Würde jedes Menschen (Artikel 1) und die Meinungsfreiheit (Artikel 5). In der DDR dagegen duldete die SED praktisch keine Kritik.
           en: |
-            **3 October** is the Day of German Unity, a public holiday. The Berlin Wall Memorial on Bernauer Straße recalls the division. Those affected can look at their Stasi files in the Stasi Records Archive. The Basic Law secures in Article 1 the dignity of every person and in Article 5 freedom of opinion. In the GDR criticism of the SED was in practice not tolerated.
+            The division is over, but it is still remembered. **3 October** is a public holiday, the Day of German Unity. Until 1990 another holiday in the Federal Republic had a similar name: 17 June was the "Day of German Unity". The Berlin Wall Memorial on Bernauer Straße recalls the division. Anyone the Stasi watched can read their file at the Stasi Records Archive.
+
+            Today the Basic Law protects the dignity of every person (Article 1) and freedom of opinion (Article 5) in the whole of Germany. In the GDR, by contrast, the SED tolerated practically no criticism.
+      - type: open-task
+        id: lage-1989
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage in der DDR im Herbst 1989 war und was die Menschen dazu brachte, auf die Straße zu gehen."
+          en: "Describe in your own words what the situation in the GDR was like in autumn 1989 and what made people take to the streets."
+        points:
+          - text:
+              de: "Die Menschen durften nicht frei reisen und wählen, die Stasi überwachte sie, und oft fehlten Waren."
+              en: "People could not travel or vote freely, the Stasi watched them, and goods were often missing."
+            source: /einheit/friedliche-revolution/#erklaerung
+          - text:
+              de: "Viele verließen das Land. Wer blieb, forderte Reformen, die die SED ablehnte."
+              en: "Many left the country. Those who stayed demanded reforms, which the SED rejected."
+            source: /einheit/friedliche-revolution/#erklaerung
+          - text:
+              de: "Gorbatschows Zusage der Wahlfreiheit machte Hoffnung, dass keine sowjetischen Panzer kommen."
+              en: "Gorbachev's promise of free choice gave hope that no Soviet tanks would come."
+            source: /einheit/umbruch-osteuropa/#erklaerung
+          - text: { de: "Ganze Sätze mit Begründung (weil, deshalb)", en: "Full sentences with reasons (because, so)" }
+            kind: form
+        solution:
+          de: |
+            Im Herbst 1989 waren viele Menschen in der DDR unzufrieden, weil sie nicht frei reisen und wählen durften, die Stasi sie überwachte und oft Waren fehlten. Als Ungarn die Grenze öffnete, gingen Zehntausende fort. Wer blieb, wollte, dass sich im eigenen Land etwas ändert. Die SED lehnte Reformen ab. Weil Gorbatschow Wahlfreiheit versprochen hatte, konnten die Menschen hoffen, dass keine sowjetischen Panzer kommen. Deshalb gingen sie auf die Straße, und als es am 9. Oktober in Leipzig friedlich blieb, trauten sich immer mehr.
+          en: |
+            In autumn 1989 many people in the GDR were unhappy because they could not travel or vote freely, the Stasi watched them and goods were often missing. When Hungary opened the border, tens of thousands left. Those who stayed wanted things to change in their own country. The SED rejected reforms. Because Gorbachev had promised free choice, people could hope that no Soviet tanks would come. So they took to the streets, and when Leipzig stayed peaceful on 9 October, more and more dared to join.
+      - type: open-task
+        id: von-aussen
+        task:
+          de: "Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten?"
+          en: "What would have had to be different outside the GDR for people to act differently?"
+        points:
+          - text:
+              de: "Die Sowjetunion: Hätte sie weiter mit Panzern gedroht, hätten sich wohl weniger Menschen auf die Straße getraut."
+              en: "The Soviet Union: if it had still threatened with tanks, probably fewer people would have dared to protest."
+            source: /einheit/umbruch-osteuropa/#erklaerung
+          - text:
+              de: "Ungarn: Ohne die offene Grenze hätten viel weniger Menschen fliehen können, und der Druck auf die SED wäre kleiner gewesen."
+              en: "Hungary: without the open border far fewer people could have fled, and there would have been less pressure on the SED."
+            source: /einheit/friedliche-revolution/#erklaerung
+          - text: { de: "Ganze Sätze mit Begründung (weil, deshalb)", en: "Full sentences with reasons (because, so)" }
+            kind: form
+        solution:
+          de: |
+            Hätte die Sowjetunion wie 1953 Panzer geschickt oder damit gedroht, wären wohl viele aus Angst zu Hause geblieben. Hätte Ungarn seine Grenze nicht geöffnet, hätten viel weniger Menschen fliehen können. Dann wäre der Druck auf die SED kleiner gewesen. Ob die Menschen dann wirklich geschwiegen hätten, kann niemand sicher sagen, denn ihre Unzufriedenheit wäre geblieben.
+          en: |
+            If the Soviet Union had sent tanks as in 1953 or threatened to, many would probably have stayed at home out of fear. If Hungary had not opened its border, far fewer people could have fled. Then there would have been less pressure on the SED. Nobody can say for sure whether people would really have kept quiet, because their discontent would have remained.

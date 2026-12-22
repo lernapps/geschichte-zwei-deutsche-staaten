@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: { de: Entspannungspolitik und Ostverträge, en: Détente and the Eastern treaties }
 description:
-  de: "Erklären, wie die Entspannungspolitik und die Ostverträge das Verhältnis zwischen Ost und West und zwischen den beiden deutschen Staaten veränderten."
+  de: "Erklären, wie die Entspannungspolitik und die Ostverträge das Verhältnis zwischen Ost und West veränderten, auch zwischen den beiden deutschen Staaten."
   en: "Explain how détente and the Eastern treaties changed relations between east and west and between the two German states."
 competencies: [entspannungspolitik]
 blocks:
@@ -12,13 +12,19 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: Wie veränderten die Ostverträge das Verhältnis der beiden deutschen Staaten, und was blieb gleich?**
+            **Leitfrage: Wie veränderten die Ostverträge und der Grundlagenvertrag das Verhältnis der beiden deutschen Staaten, und was blieb gleich?**
 
-            1973 darf Katrin (erfunden) zum ersten Mal nach Leipzig fahren. Sie braucht ein Visum und muss Westgeld in Ostgeld tauschen. Anke (erfunden) holt sie am Bahnhof ab. Sie haben sich seit 1961 nicht gesehen. Möglich ist die Reise, weil die Regierungen Reisen erleichtert hatten.
+            1973 darf Katrin (erfunden) zum ersten Mal nach Leipzig fahren. Dafür braucht sie ein Visum, also eine Erlaubnis zur Einreise. Außerdem muss sie D-Mark, das Geld der Bundesrepublik, in Geld der DDR tauschen. Die DDR verlangt das, weil sie D-Mark braucht. Anke (erfunden) holt sie am Bahnhof ab. Seit dem Mauerbau 1961 haben sich die beiden nicht gesehen. Jetzt ist die Reise möglich, weil die beiden Regierungen miteinander verhandelt und Besuche erleichtert haben.
           en: |
-            **Key question: How did the Eastern treaties change the relationship between the two German states, and what stayed the same?**
+            **Key question: How did the Eastern treaties and the Basic Treaty change the relationship between the two German states, and what stayed the same?**
 
-            In 1973 Katrin (invented) may travel to Leipzig for the first time. She needs a visa and has to exchange western money into eastern money. Anke (invented) meets her at the station. They have not seen each other since 1961. The trip is possible because the governments had eased travel.
+            In 1973 Katrin (invented) may travel to Leipzig for the first time. For this she needs a visa, which is a permit to enter. She also has to exchange D-Mark, the money of the Federal Republic, for GDR money. The GDR demands this because it needs D-Mark. Anke (invented) meets her at the station. The two have not seen each other since the Wall was built in 1961. Now the trip is possible because the two governments have negotiated and made visits easier.
+      - type: text
+        text:
+          de: |
+            Wie gespannt war das Verhältnis zwischen Ost und West von 1961 bis 1972? Die Kurve zeigt eine Einschätzung, keine Messung.
+          en: |
+            How tense was the relationship between east and west from 1961 to 1972? The curve shows an assessment, not a measurement.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -52,6 +58,12 @@ blocks:
     id: quelle
     title: { de: "Ein Vertragstext und ein Foto", en: "A treaty text and a photo" }
     blocks:
+      - type: text
+        text:
+          de: |
+            Was vereinbarten die beiden deutschen Staaten? Das zeigt der erste Artikel ihres Vertrags. Das Foto zeigt den Mann, dessen Regierung darüber verhandelte: Willy Brandt. Zu beiden Quellen gehört ein Quellenkärtchen.
+          en: |
+            What did the two German states agree on? The first article of their treaty shows it. The photo shows the man whose government negotiated it: Willy Brandt. Each of the two sources has a source card.
       - type: quote
         text:
           {
@@ -95,8 +107,8 @@ blocks:
               }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Er regelte das Verhältnis der beiden Staaten",
-                en: "It settled the relationship of the two states",
+                de: "Er sollte das Verhältnis der beiden Staaten regeln",
+                en: "It was to settle the relationship between the two states",
               }
           - - {
                 de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
@@ -112,8 +124,8 @@ blocks:
           }
         caption:
           {
-            de: "Bundeskanzler Willy Brandt in Paris, 26. Januar 1971. Seine Regierung verhandelte die Ostverträge. Das Foto zeigt ihn nicht in Warschau, wo er im Dezember 1970 niederkniete.",
-            en: "Federal Chancellor Willy Brandt in Paris, 26 January 1971. His government negotiated the Eastern treaties. The photo does not show him in Warsaw, where he knelt in December 1970.",
+            de: "Bundeskanzler Willy Brandt in Paris, 26. Januar 1971. Seine Regierung verhandelte die Ostverträge.",
+            en: "Federal Chancellor Willy Brandt in Paris, 26 January 1971. His government negotiated the Eastern treaties.",
           }
         source: { de: "nationaalarchief.nl", en: "nationaalarchief.nl" }
         author: "Fotograf unbekannt / Anefo (Nationaal Archief)"
@@ -147,22 +159,48 @@ blocks:
       - type: text
         text:
           de: |
-            Nach der Kubakrise wollten die Supermächte USA und Sowjetunion Spannungen mindern. In der Bundesrepublik setzte die Regierung Brandt ab 1969 auf **Entspannungspolitik**: Man sollte mit dem Osten reden, damit sich dort langfristig etwas ändert („Wandel durch Annäherung“, eine Formel von Egon Bahr aus dem Jahr 1963). Die **Ostverträge** gehörten dazu: im August 1970 der Moskauer Vertrag mit der Sowjetunion und im Dezember 1970 der Warschauer Vertrag mit Polen. Die Bundesrepublik verzichtete auf Gewalt und akzeptierte die bestehenden Grenzen in Europa, auch Polens Westgrenze. 1972 folgte der **Grundlagenvertrag** mit der DDR. Beide Staaten behandelten einander als Staaten, aber die Bundesrepublik sah die DDR nicht als Ausland und hielt am Ziel der Einheit fest. 1975 unterschrieben 35 Staaten in Helsinki die Schlussakte der „Konferenz über Sicherheit und Zusammenarbeit in Europa“ (KSZE). Sie betraf Menschenrechte und Grenzen.
+            Nach der Kubakrise wollten die USA und die Sowjetunion die Spannungen verringern. Die beiden mächtigsten Staaten der Welt, die **Supermächte**, fürchteten einen Atomkrieg.
 
-            **Westsicht:** Die CDU/CSU kritisierte, die Verträge bestätigten die Teilung. **Ostsicht:** Die SED wollte Anerkennung und Handel, aber keine Öffnung. Menschen in der DDR beriefen sich später auf die Menschenrechte von Helsinki.
+            In der Bundesrepublik setzte die Regierung von Willy Brandt ab 1969 auf **Entspannungspolitik**. Denn die Mauer trennte viele Familien, und mit Härte hatte sich daran nichts geändert. Die Regierung wollte deshalb mit dem Osten reden. Sie hoffte, dass sich dort mit der Zeit etwas ändert. Egon Bahr, ein Berater Brandts, hatte dafür 1963 die Formel „Wandel durch Annäherung“ geprägt.
 
-            **Merke:** Die Kurve zeigt eine Einschätzung der Lage, keine Messung.
+            Dazu schloss die Bundesrepublik die **Ostverträge**: im August 1970 mit der Sowjetunion den Moskauer Vertrag und im Dezember 1970 mit Polen den Warschauer Vertrag. Verwechsle ihn nicht mit dem „Warschauer Pakt“: Das war das Militärbündnis der Sowjetunion und ihrer Verbündeten. Bei seinem Besuch in Warschau kniete Brandt nieder, um der Opfer der deutschen Verbrechen zu gedenken. Sie versprach, keine Gewalt anzuwenden, und akzeptierte die bestehenden Grenzen in Europa. Dazu gehörte Polens Westgrenze. Der Sowjetunion und Polen war das wichtig, weil sie sichere Grenzen wollten.
+
+            1972 folgte der **Grundlagenvertrag** mit der DDR. Darin behandelten sich beide als Staaten. Trotzdem sah die Bundesrepublik die DDR nicht als Ausland, denn sie wollte weiterhin die Einheit.
+
+            1975 unterschrieben 35 Staaten in Helsinki die Schlussakte, also die gemeinsame Abschlusserklärung, der „Konferenz über Sicherheit und Zusammenarbeit in Europa“ (KSZE). Darin ging es um Grenzen und um Menschenrechte.
+
+            **Westsicht:** Die Parteien CDU und CSU, damals in der Opposition, also nicht in der Regierung, kritisierten die Verträge. Sie fürchteten, die Verträge machten die Teilung endgültig.
+
+            **Ostsicht:** Die SED wollte, dass die DDR als Staat anerkannt wird, und sie wollte Handel mit dem Westen. Die Grenze wollte sie aber nicht öffnen, weil sonst viele Menschen gegangen wären. Später beriefen sich Menschen in der DDR auf die Menschenrechte, die in Helsinki zugesagt worden waren.
+
+            **Merke:** Die Verträge brachten mehr Gespräche und Besuche. Die Teilung und die Mauer blieben.
           en: |
-            After the Cuban Missile Crisis the superpowers wanted to ease tensions. In the Federal Republic the Brandt government relied from 1969 on **détente**: people should talk to the east so that something would change there in the long run ("change through rapprochement", a formula of Egon Bahr, 1963). The **Eastern treaties** were part of this: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. The Federal Republic renounced force and accepted the existing borders in Europe, Poland's western border included. In 1972 the **Basic Treaty** with the GDR followed. Both states treated each other as states, but the Federal Republic did not see the GDR as a foreign country and held on to the aim of unity. In 1975, 35 states signed the Final Act of the "Conference on Security and Co-operation in Europe" (CSCE) in Helsinki. It dealt with human rights and borders.
+            After the Cuban Missile Crisis the USA and the Soviet Union wanted to reduce tension. The two most powerful states in the world, the **superpowers**, feared a nuclear war.
 
-            **Western view:** The CDU/CSU criticised that the treaties confirmed the division. **Eastern view:** The SED wanted recognition and trade, but no opening. Later, people in the GDR referred to the human rights of Helsinki.
+            In the Federal Republic Willy Brandt's government relied on **détente** from 1969. The Wall separated many families, and being tough had changed nothing about that. So the government wanted to talk to the east. It hoped that things there would change over time. Egon Bahr, an adviser to Brandt, had coined the formula "change through rapprochement" for this in 1963.
 
-            **Note:** The curve shows an assessment of the situation, not a measurement.
+            To do this the Federal Republic concluded the **Eastern treaties**: in August 1970 the Treaty of Moscow with the Soviet Union and in December 1970 the Treaty of Warsaw with Poland. Do not confuse this treaty with the "Warsaw Pact": that was the military alliance of the Soviet Union and its allies. During his visit to Warsaw Brandt knelt down to remember the victims of German crimes. It promised not to use force and accepted the existing borders in Europe. These included Poland's western border. This mattered to the Soviet Union and Poland because they wanted secure borders.
+
+            In 1972 the **Basic Treaty** with the GDR followed. In it both treated each other as states. Still, the Federal Republic did not see the GDR as a foreign country, because it still wanted unity.
+
+            In 1975, 35 states signed the Final Act, a joint closing declaration, of the "Conference on Security and Co-operation in Europe" (CSCE) in Helsinki. It dealt with borders and human rights.
+
+            **Western view:** The parties CDU and CSU, then in opposition, that is, not in government, criticised the treaties. They feared the treaties would make the division permanent.
+
+            **Eastern view:** The SED wanted the GDR to be recognised as a state, and it wanted trade with the west. But it did not want to open the border, because many people would then have left. Later, people in the GDR referred to the human rights that had been promised in Helsinki.
+
+            **Note:** The treaties brought more talks and visits. The division and the Wall remained.
       - type: definition
         term: { de: Entspannungspolitik, en: Détente }
         explanation:
-          de: "Die Politik, Spannungen zwischen Ost und West durch Gespräche, Verträge und Handel zu verringern."
+          de: "Eine Politik, die durch Gespräche, Verträge und Handel die Spannungen zwischen Ost und West verringern will."
           en: "The policy of reducing tension between east and west through talks, treaties and trade."
+      - type: text
+        text:
+          de: |
+            Was wollten die beiden deutschen Staaten voneinander, und wie standen sie zur Einheit?
+          en: |
+            What did the two German states want from each other, and what did they think about unity?
       - type: table
         caption:
           {
@@ -188,60 +226,60 @@ blocks:
       - type: multiple-choice
         id: kurve-hoehe
         text:
-          de: "1979 beschloss die NATO, in Westeuropa neue Mittelstreckenraketen aufzustellen, falls Verhandlungen mit Moskau scheitern. Welche Stufen der Kurve sind für diesen Punkt vertretbar? Wähle alle."
-          en: "In 1979 NATO decided to station new medium-range missiles in western Europe if negotiations with Moscow failed. Which levels of the curve are defensible for this point? Choose all."
+          de: "1979 beschloss die NATO, das Verteidigungsbündnis des Westens: Wenn die Verhandlungen mit Moskau scheitern, stellen wir in Westeuropa neue Raketen mittlerer Reichweite auf. Auf welche Stufen der Kurve könntest du diesen Punkt mit guten Gründen setzen? Wähle alle."
+          en: "In 1979 NATO, the defence alliance of the west, decided: if the negotiations with Moscow fail, we will station new medium-range missiles in western Europe. On which levels of the curve could you place this point with good reasons? Choose all."
         options:
           - text: { de: "Entspannung", en: "Détente" }
             correct: false
             info:
               {
-                de: "Die Aufrüstungsdrohung beendete die Entspannung eher.",
-                en: "The threat of arming rather ended détente.",
+                de: "Die Ankündigung neuer Raketen passt nicht zur Entspannung.",
+                en: "Announcing new missiles does not fit with détente.",
               }
           - text: { de: "Annäherung", en: "Rapprochement" }
             correct: false
             info:
               {
-                de: "Die Gespräche liefen weiter, aber der Beschluss kühlte das Klima ab.",
-                en: "Talks continued, but the decision cooled the climate.",
+                de: "Man redete zwar noch, aber der Beschluss entfernte beide Seiten voneinander.",
+                en: "There were still talks, but the decision moved the two sides apart.",
               }
           - text: { de: "Misstrauen", en: "Distrust" }
             correct: true
             info:
               {
-                de: "Beide Seiten rüsteten wieder auf, ohne dass ein Krieg drohte.",
-                en: "Both sides armed again without war looming.",
+                de: "Beide Seiten rüsteten wieder auf, ein Krieg stand aber nicht bevor.",
+                en: "Both sides built up weapons again, but no war was about to start.",
               }
           - text: { de: "Krise", en: "Crisis" }
             correct: true
             info:
               {
-                de: "Man kann das als neue Krise deuten: Raketen standen sich bald wieder gegenüber.",
-                en: "It can be read as a new crisis: missiles soon faced each other again.",
+                de: "Du kannst das als neue Krise deuten, weil sich bald wieder neue Raketen gegenüberstanden.",
+                en: "You can read it as a new crisis, because new missiles soon faced each other again.",
               }
           - text: { de: "Kriegsgefahr", en: "Risk of war" }
             correct: false
             info:
               {
-                de: "Anders als 1962 stand kein unmittelbarer Krieg bevor.",
-                en: "Unlike 1962 no immediate war was at hand.",
+                de: "Anders als 1962 stand kein Krieg unmittelbar bevor.",
+                en: "Unlike in 1962, no war was about to break out.",
               }
         explanation:
           {
-            de: "Es gibt mehrere vertretbare Urteile, wenn du sie begründen kannst.",
-            en: "Several judgements are defensible if you can give reasons.",
+            de: "Hier sind mehrere Urteile richtig, wenn du sie begründen kannst.",
+            en: "Several judgements are right here if you can give reasons for them.",
           }
       - type: matching
         id: vertraege
         text:
-          de: "Ordne jeden Schritt seinem Inhalt zu."
-          en: "Match each step to its content."
+          de: "Was wurde wo vereinbart? Ordne zu."
+          en: "What was agreed where? Match them."
         pairs:
           - left: { de: Moskauer Vertrag, en: Treaty of Moscow }
             right:
               {
-                de: "Gewaltverzicht und Unverletzlichkeit der Grenzen in Europa",
-                en: "Renunciation of force and inviolability of borders in Europe",
+                de: "Verzicht auf Gewalt und Achtung aller Grenzen in Europa",
+                en: "No use of force and respect for all borders in Europe",
               }
           - left: { de: Warschauer Vertrag, en: Treaty of Warsaw }
             right: { de: "Anerkennung der Westgrenze Polens", en: "Recognition of Poland's western border" }
@@ -264,19 +302,19 @@ blocks:
             }
         explanation:
           {
-            de: "Alle vier Schritte senkten Spannungen, jeder auf einem anderen Gebiet.",
-            en: "All four steps lowered tension, each in a different area.",
+            de: "Alle vier Vereinbarungen verringerten die Spannungen, weil die Staaten etwas Festes zugesagt hatten.",
+            en: "All four agreements reduced tension because the states had made firm promises.",
           }
       - type: true-false
         id: einheit-aufgegeben
         text:
-          de: "Der Grundlagenvertrag von 1972 machte die DDR zu einem Staat, den die Bundesrepublik aber nicht als Ausland ansah."
-          en: "The Basic Treaty of 1972 made the GDR a state that the Federal Republic did not regard as a foreign country."
+          de: "Seit dem Grundlagenvertrag von 1972 behandelte die Bundesrepublik die DDR als Staat, aber nicht als Ausland."
+          en: "Since the Basic Treaty of 1972 the Federal Republic treated the GDR as a state, but not as a foreign country."
         answer: true
         explanation:
           {
-            de: "Beide Staaten tauschten Ständige Vertretungen statt Botschaften aus. Die Bundesrepublik hielt an der Einheit als Ziel fest und erklärte das ausdrücklich.",
-            en: "Both states exchanged permanent missions instead of embassies. The Federal Republic held on to unity as an aim and said so explicitly.",
+            de: "Deshalb schickten sich beide Staaten keine Botschafter, sondern richteten „Ständige Vertretungen“ ein. Botschafter schickt ein Staat nämlich ins Ausland. Die Bundesrepublik erklärte ausdrücklich, dass sie weiterhin die Einheit wollte.",
+            en: "That is why the two states did not send each other ambassadors but set up 'permanent missions'. Ambassadors are what a state sends to a foreign country. The Federal Republic said explicitly that it still wanted unity.",
           }
       - type: ordering
         id: vertragsfolge
@@ -288,12 +326,13 @@ blocks:
           - { de: "Der Warschauer Vertrag", en: "The Treaty of Warsaw" }
           - { de: "Der Grundlagenvertrag", en: "The Basic Treaty" }
           - { de: "Die KSZE-Schlussakte von Helsinki", en: "The CSCE Final Act of Helsinki" }
-        explanation: { de: "1970, Dezember 1970, 1972, 1975.", en: "1970, December 1970, 1972, 1975." }
+        explanation:
+          { de: "August 1970, Dezember 1970, 1972 und 1975.", en: "August 1970, December 1970, 1972 and 1975." }
       - type: single-choice
         id: urteil
         text:
-          de: "Die Opposition im Westen sagte 1972, der Grundlagenvertrag bestätige die Teilung. Brandts Regierung sagte, er mache die Teilung erträglicher. Welches Argument stützt die Regierung?"
-          en: "The opposition in the west said in 1972 that the Basic Treaty confirmed the division. Brandt's government said it made the division more bearable. Which argument supports the government?"
+          de: "1972 stritt man im Westen über den Grundlagenvertrag. Die Opposition, also die Parteien, die nicht regierten, sagte: Er bestätigt die Teilung. Brandts Regierung sagte: Er macht die Teilung erträglicher. Was spricht für die Regierung?"
+          en: "In 1972 people in the west argued about the Basic Treaty. The opposition, the parties not in government, said: it confirms the division. Brandt's government said: it makes the division easier to bear. What speaks for the government?"
         options:
           - text:
               {
@@ -303,36 +342,32 @@ blocks:
             correct: true
             info:
               {
-                de: "Mehr Kontakte machten die Teilung für Familien leichter zu ertragen.",
-                en: "More contacts made the division more bearable for families.",
+                de: "Familien konnten sich öfter sehen. Das machte die Teilung für sie erträglicher.",
+                en: "Families could see each other more often. That made the division easier for them to bear.",
               }
           - text:
               {
                 de: "Die DDR erkannte durch den Vertrag das Grundgesetz als ihre Verfassung an.",
-                en: "By the treaty the GDR recognised the Basic Law.",
+                en: "By the treaty the GDR accepted the Basic Law as its constitution.",
               }
             correct: false
             info: { de: "Davon steht nichts im Vertrag.", en: "The treaty says nothing of that." }
           - text:
               {
-                de: "Die Mauer wurde durch den Vertrag für Besuche vollständig geöffnet.",
-                en: "The Wall was opened at once by the treaty.",
+                de: "Durch den Vertrag wurde die Mauer für Besuche in beide Richtungen geöffnet.",
+                en: "By the treaty the Wall was opened for visits in both directions.",
               }
             correct: false
             info: { de: "Die Mauer blieb bis 1989 geschlossen.", en: "The Wall stayed closed until 1989." }
           - text:
               {
                 de: "Die SED musste danach freie Wahlen zulassen.",
-                en: "Afterwards the SED was allowed to ban free elections.",
+                en: "After the treaty the SED had to allow free elections.",
               }
             correct: false
-            info:
-              {
-                de: "Der Vertrag verlangte keine freien Wahlen.",
-                en: "There were no free elections in the GDR before either.",
-              }
+            info: { de: "Der Vertrag verlangte keine freien Wahlen.", en: "The treaty did not require free elections." }
         explanation:
           {
-            de: "Beide Seiten hatten ein Argument. Du urteilst, indem du sie an Folgen prüfst.",
-            en: "Both sides had an argument. You judge by testing them against consequences.",
+            de: "Beide Seiten hatten einen Grund für ihre Meinung. Um zu urteilen, prüfst du, was aus dem Vertrag folgte.",
+            en: "Both sides had a reason for their opinion. To judge, you check what followed from the treaty.",
           }

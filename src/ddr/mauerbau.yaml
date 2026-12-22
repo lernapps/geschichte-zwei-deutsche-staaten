@@ -2,7 +2,7 @@
 title: { de: Der Mauerbau 1961, en: The building of the Wall in 1961 }
 description:
   de: "Erklären, warum die DDR 1961 die Mauer baute und was das für die Menschen bedeutete, mit Karte und vier Quellen."
-  en: "Explain why the GDR built the Wall in 1961 and what it meant for people, with a map and three sources."
+  en: "Explain why the GDR built the Wall in 1961 and what it meant for people, with a map and four sources."
 competencies: [mauerbau-1961]
 blocks:
   - type: section
@@ -14,11 +14,11 @@ blocks:
           de: |
             **Leitfrage: Warum baute die DDR 1961 die Mauer, und was bedeutete sie für die Menschen?**
 
-            Ankes Tante Ruth (erfunden) wohnt in West-Berlin. Am Sonntag, dem 13. August 1961, will Ankes Mutter sie von Ost-Berlin aus besuchen. Am Bahnhof sagt ein Soldat: „Für DDR-Bürger geht es heute nicht mehr nach West-Berlin.“
+            Ankes Tante Ruth (erfunden) wohnt in West-Berlin. Am Sonntag, dem 13. August 1961, will Ankes Mutter sie besuchen. Dazu muss sie von Ost-Berlin nach West-Berlin fahren. Am Bahnhof sagt ein Soldat: „Für DDR-Bürger geht es heute nicht mehr nach West-Berlin.“
           en: |
             **Key question: Why did the GDR build the Wall in 1961, and what did it mean for people?**
 
-            Anke's Aunt Ruth (invented) lives in West Berlin. On Sunday, 13 August 1961, Anke's mother wants to visit her from East Berlin. At the station a soldier says: "GDR citizens cannot go to West Berlin today."
+            Anke's Aunt Ruth (invented) lives in West Berlin. On Sunday, 13 August 1961, Anke's mother wants to visit her. To do so she has to travel from East Berlin to West Berlin. At the station a soldier says: "GDR citizens cannot go to West Berlin today."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -63,6 +63,10 @@ blocks:
     id: quelle
     title: { de: "Vier Quellen, zwei Sichten", en: "Four sources, two views" }
     blocks:
+      - type: text
+        text:
+          de: "Was sagte die Führung der DDR vor dem Mauerbau, was beschloss sie, und wie erlebten andere die Sperrung?"
+          en: "What did the GDR leadership say before the Wall was built, what did it decide, and how did others experience the closing?"
       - type: quote
         text:
           {
@@ -99,8 +103,8 @@ blocks:
             - { de: "Antwort auf die Frage einer Journalistin", en: "Answer to a journalist's question" }
           - - { de: "Wer?", en: "Who?" }
             - {
-                de: "Walter Ulbricht, Staatsratsvorsitzender und Parteichef",
-                en: "Walter Ulbricht, chairman of the Council of State and party leader",
+                de: "Walter Ulbricht, Chef der SED und des Staates (Vorsitzender des Staatsrats)",
+                en: "Walter Ulbricht, head of the SED and of the state (chairman of the Council of State)",
               }
           - - { de: "Wann?", en: "When?" }
             - { de: "15. Juni 1961, zwei Monate vor dem Mauerbau", en: "15 June 1961, two months before the Wall" }
@@ -108,8 +112,8 @@ blocks:
             - { de: "Für Journalisten und die Weltöffentlichkeit", en: "For journalists and the world public" }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Historiker deuten das so: Er wollte Fluchtangst vermeiden und die Pläne verbergen",
-                en: "Historians read it this way: he wanted to avoid fear of escape and hide the plans",
+                de: "Historiker vermuten: Er wollte die Pläne verbergen, damit nicht noch schnell viele fliehen",
+                en: "Historians suppose: he wanted to hide the plans so that many would not flee quickly before it was too late",
               }
           - - {
                 de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
@@ -160,8 +164,8 @@ blocks:
             - { de: "Für die Bevölkerung und die Grenzbehörden", en: "For the population and the border authorities" }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Er begründete die Sperrung als Schutz vor dem Westen",
-                en: "It justified the closing as protection against the west",
+                de: "Er sollte die Sperrung als Schutz vor dem Westen begründen",
+                en: "It was meant to justify the closing as protection against the west",
               }
           - - {
                 de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
@@ -204,8 +208,8 @@ blocks:
             - { de: "August 1961", en: "August 1961" }
           - - { de: "Für wen?", en: "For whom?" }
             - {
-                de: "Als Foto, später im Archiv der Stiftung Berliner Mauer",
-                en: "As a photo, later in the archive of the Berlin Wall Foundation",
+                de: "Nicht bekannt. Heute liegt es im Archiv der Stiftung Berliner Mauer",
+                en: "Not known. Today it is in the archive of the Berlin Wall Foundation",
               }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Es hält den Beginn der Absperrung fest", en: "It records the start of the sealing off" }
@@ -214,6 +218,10 @@ blocks:
                 en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
             - { de: "Überrest aus der Zeit", en: "A relic of its time" }
+      - type: text
+        text:
+          de: "Willy Brandt leitete 1961 die Stadtregierung von West-Berlin. 1989 spricht er über die Mauer und erinnert sich an den Protest von 1961."
+          en: "In 1961 Willy Brandt headed the city government of West Berlin. In 1989 he speaks about the Wall and remembers the protest of 1961."
       - type: quote
         text:
           {
@@ -254,34 +262,56 @@ blocks:
                 en: "Willy Brandt, in 1961 Governing Mayor of West Berlin",
               }
           - - { de: "Wann?", en: "When?" }
-            - { de: "10. November 1989, nach 28 Jahren", en: "10 November 1989, after 28 years" }
+            - { de: "10. November 1989, also 28 Jahre später", en: "10 November 1989, that is 28 years later" }
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Für Radiohörer", en: "For radio listeners" }
           - - { de: "Warum?", en: "Why?" }
-            - { de: "Er erinnerte an die Wut von 1961", en: "He recalled the anger of 1961" }
+            - {
+                de: "Er erinnerte daran, wie zornig und machtlos sich viele 1961 fühlten",
+                en: "He recalled how angry and powerless many felt in 1961",
+              }
           - - {
                 de: "Überrest (unabsichtlich überliefert) oder Tradition (bewusst für andere gestaltet)?",
                 en: "Relic (passed on unintentionally) or tradition (made deliberately for others)?",
               }
-            - { de: "Tradition: spätere Erinnerung an 1961", en: "Tradition: a later memory of 1961" }
+            - {
+                de: "Überrest: ein Zeugnis aus dem Herbst 1989. Für 1961 ist es eine spätere Erinnerung",
+                en: "A relic: evidence from autumn 1989. For 1961 it is a later memory",
+              }
   - type: section
     id: erklaerung
-    title: { de: "Warum die Mauer, und was dann?", en: "Why the Wall, and then what?" }
+    title: { de: "Warum die Mauer, und was folgte daraus?", en: "Why the Wall, and what followed?" }
     blocks:
       - type: text
         text:
           de: |
-            Zwischen 1949 und 1961 verließen nach Schätzungen der Forschung rund 2,7 Millionen Menschen die DDR (je nach Zählung etwa 2,6 bis 2,8 Millionen), die meisten über das offene Berlin. Es fehlten Fachkräfte und Arbeitskräfte. Die SED sah ihre Macht in Gefahr. In der Nacht zum 13. August 1961 sperrte die DDR die Grenze um West-Berlin ab, zuerst mit Stacheldraht, dann mit einer Mauer. Die Sowjetunion und der Warschauer Pakt hatten zugestimmt.
+            **Die Flucht:** Viele Menschen wollten nicht mehr in der DDR leben. Manche litten unter dem Druck der SED, etwa Bauern, die ihren eigenen Hof aufgeben mussten. Andere hofften im Westen auf mehr Freiheit, bessere Löhne und mehr Waren. Die Grenze zwischen Ost- und West-Berlin war noch offen. Deshalb gingen die meisten über Berlin. Zwischen 1949 und 1961 verließen nach Schätzungen der Forschung rund 2,7 Millionen Menschen die DDR (je nach Zählung etwa 2,6 bis 2,8 Millionen).
 
-            **Ostsicht:** Die SED nannte die Mauer „Schutzwall“. Sie behauptete, sie schütze die DDR vor dem Westen. **Westsicht:** Im Westen sprach man von der „Mauer“, die ein Volk einsperrte. Die Menschen im Osten bezahlten mit dem Verlust von Reisefreiheit und Kontakt zu Verwandten. Wer fliehen wollte, riskierte sein Leben: Nach dem Forschungsstand der Stiftung Berliner Mauer (die Zahl wird fortgeschrieben) starben mindestens 140 Menschen im Zusammenhang mit dem Grenzregime an der Berliner Mauer, die meisten beim Fluchtversuch.
+            **Die Sorge der SED:** Unter den Flüchtenden waren viele junge und gut ausgebildete Menschen. Sie fehlten nun in Betrieben und Krankenhäusern. Die SED fürchtete um die Wirtschaft und um ihre Macht. Auch die Sowjetunion wollte nicht, dass die DDR zusammenbricht. Deshalb stimmten sie und der Warschauer Pakt, ihr Militärbündnis, der Sperrung zu.
 
-            **Merke:** Eine Regierung kann öffentlich etwas anderes sagen als das, was sie plant. Das Zitat vom 15. Juni und der Beschluss vom 12. August sind dafür das Beispiel.
+            **Die Sperrung:** In der Nacht zum 13. August 1961 sperrte die DDR die Grenze um West-Berlin ab, zuerst mit Stacheldraht, dann mit einer Mauer. Die Westmächte protestierten, griffen aber nicht ein, weil sie keinen Krieg wollten.
+
+            **Ostsicht:** Die SED nannte die Mauer „Schutzwall“. Sie behauptete, der Schutzwall schütze die DDR vor dem Westen. Im Beschluss oben steht dafür das Wort „Wühltätigkeit“: Gemeint ist, dass Leute aus dem Westen heimlich gegen die DDR arbeiten.
+
+            **Westsicht:** Im Westen hieß es: Die Mauer sperrt die eigene Bevölkerung ein.
+
+            **Die Folgen:** Die Menschen im Osten durften nicht mehr frei reisen. Familien und Freunde wurden getrennt. Wer trotzdem fliehen wollte, riskierte sein Leben. Nach dem Forschungsstand der Stiftung Berliner Mauer starben mindestens 140 Menschen an der Berliner Mauer im Zusammenhang mit der Grenzbewachung, die meisten beim Fluchtversuch. Die Forschung geht weiter, deshalb kann sich die Zahl ändern.
+
+            **Merke:** Die DDR baute die Mauer, weil ihr die Menschen davonliefen. Für die Menschen bedeutete sie Trennung und das Ende der Reisefreiheit.
           en: |
-            Between 1949 and 1961 an estimated 2.7 million people left the GDR according to research (depending on the count about 2.6 to 2.8 million), most of them through open Berlin. Skilled and other workers were missing. The SED saw its power in danger. In the night of 12 to 13 August 1961 the GDR sealed the border around West Berlin, first with barbed wire, then with a wall. The Soviet Union and the Warsaw Pact had agreed.
+            **The flight:** Many people no longer wanted to live in the GDR. Some suffered under pressure from the SED, for example farmers who had to give up their own farms. Others hoped for more freedom, better wages and more goods in the west. The border between East and West Berlin was still open. That is why most people left through Berlin. Between 1949 and 1961, according to research estimates, about 2.7 million people left the GDR (depending on the count about 2.6 to 2.8 million).
 
-            **Eastern view:** The SED called the Wall a "protective wall". It claimed it protected the GDR from the west. **Western view:** In the west people spoke of "the Wall" that locked up a people. People in the east paid with the loss of freedom to travel and contact with relatives. Whoever wanted to flee risked their life: according to the research of the Berlin Wall Foundation (the figure is updated as research goes on) at least 140 people died in connection with the border regime at the Berlin Wall, most of them trying to flee.
+            **The SED's worry:** Many of those who fled were young and well trained. Now firms and hospitals were missing them. The SED feared for the economy and for its power. The Soviet Union, too, did not want the GDR to collapse. So it and the Warsaw Pact, its military alliance, agreed to the closing.
 
-            **Note:** A government can say in public something other than what it plans. The quotation of 15 June and the decision of 12 August are the example.
+            **The closing:** In the night of 12 to 13 August 1961 the GDR sealed the border around West Berlin, first with barbed wire, then with a wall. The western powers protested but did not intervene, because they did not want a war.
+
+            **Eastern view:** The SED called the Wall a "protective wall". It claimed that this wall protected the GDR from the west. The decision above speaks of "subversive activity": this means that people from the west secretly work against the GDR.
+
+            **Western view:** In the west people said: the Wall locks up the GDR's own population.
+
+            **The consequences:** People in the east could no longer travel freely. Families and friends were separated. Whoever still wanted to flee risked their life. According to the research of the Berlin Wall Foundation, at least 140 people died at the Berlin Wall in connection with the guarding of the border, most of them trying to flee. Research is continuing, so the figure may change.
+
+            **Note:** The GDR built the Wall because its people were running away. For people it meant separation and the end of free travel.
       - type: definition
         term: { de: Mauerbau, en: Building of the Wall }
         explanation:
@@ -294,63 +324,63 @@ blocks:
       - type: single-choice
         id: ulbricht-beschluss
         text:
-          de: "Ulbricht sagte am 15. Juni 1961: „Niemand hat die Absicht, eine Mauer zu errichten.“ Der Ministerrat beschloss am 12. August die Grenzsperre. Was zeigt der Vergleich?"
-          en: 'On 15 June 1961 Ulbricht said: "Nobody has the intention of building a wall." On 12 August the Council of Ministers decided to seal the border. What does the comparison show?'
+          de: "Ulbricht sagte am 15. Juni 1961: „Niemand hat die Absicht, eine Mauer zu errichten.“ Am 12. August beschloss der Ministerrat, also die Regierung, die Grenze zu sperren. Was zeigt der Vergleich?"
+          en: 'On 15 June 1961 Ulbricht said: "Nobody has the intention of building a wall." On 12 August the Council of Ministers, that is the government, decided to seal the border. What does the comparison show?'
         options:
           - text:
               {
                 de: "Ulbricht sagte öffentlich etwas, das zwei Monate später nicht mehr galt.",
-                en: "The GDR leadership said in public something other than what happened two months later.",
+                en: "Ulbricht said something in public that no longer held two months later.",
               }
             correct: true
             info:
               {
-                de: "Die Quellen stammen von 15. Juni und 12. August und widersprechen sich.",
-                en: "The sources date from 15 June and 12 August and contradict each other.",
+                de: "Am 15. Juni bestreitet Ulbricht eine Mauer, am 12. August wird die Sperrung beschlossen.",
+                en: "On 15 June Ulbricht denies a wall, on 12 August the closing is decided.",
               }
           - text:
               {
-                de: "Die Führung kündigte im Juni den Plan an, den sie im August umsetzte.",
-                en: "The GDR leadership had announced its plans, not changed them between June and August.",
+                de: "Ulbricht kündigte im Juni den Plan an, der im August umgesetzt wurde.",
+                en: "In June Ulbricht announced the plan that was carried out in August.",
               }
             correct: false
             info:
               {
                 de: "Im Juni bestritt Ulbricht ausdrücklich, dass es einen solchen Plan gebe.",
-                en: "In June Ulbricht explicitly denied the plan.",
+                en: "In June Ulbricht explicitly denied any such plan.",
               }
           - text:
               {
                 de: "Die Bundesregierung hatte eine Grenzsperre verlangt, die DDR setzte sie um.",
-                en: "The federal government had demanded the Wall and the GDR gave in.",
+                en: "The federal government had demanded a closed border, and the GDR carried it out.",
               }
             correct: false
             info:
               {
-                de: "Der Beschluss begründet die Sperre mit angeblichen Angriffen auf die DDR, nicht mit einer Forderung des Westens.",
-                en: "The sources say the opposite: the west had not wanted a wall.",
+                de: "Der Beschluss begründet die Sperrung mit angeblicher „Wühltätigkeit“ aus dem Westen, nicht mit einem Wunsch des Westens.",
+                en: "The decision justifies the closing with alleged subversive activity from the west, not with a wish of the west.",
               }
           - text:
               {
                 de: "Ulbricht sagte im Juni die Wahrheit, die Lage änderte sich erst im Juli.",
-                en: "The decision was an answer to Ulbricht's statement from June.",
+                en: "Ulbricht told the truth in June, the situation only changed in July.",
               }
             correct: false
             info:
               {
-                de: "Der Beschluss zeigt: Der Plan lag im August vor, im Juni hatte Ulbricht ihn bestritten.",
-                en: "Both come from the GDR leadership itself.",
+                de: "Keine Quelle hier zeigt, dass er im Juni die Wahrheit sagte. Historiker vermuten, dass er den Plan verbergen wollte.",
+                en: "No source here shows that he told the truth in June. Historians suppose that he wanted to hide the plan.",
               }
         explanation:
           {
-            de: "Bei SED-Quellen fragst du auch: Was verschweigt die Quelle?",
-            en: "With SED sources you also ask: what does the source leave unsaid?",
+            de: "Frag bei SED-Quellen auch: Was verschweigt die Quelle?",
+            en: "With SED sources, also ask: what does the source leave unsaid?",
           }
       - type: multiple-choice
         id: gruende
         text:
-          de: "Welche Gründe führten zum Mauerbau 1961? Wähle alle richtigen."
-          en: "Which reasons led to the building of the Wall in 1961? Choose all correct ones."
+          de: "Warum baute die DDR 1961 die Mauer? Wähle alle richtigen Gründe."
+          en: "Why did the GDR build the Wall in 1961? Choose all correct reasons."
         options:
           - text:
               {
@@ -365,11 +395,12 @@ blocks:
               }
           - text:
               {
-                de: "Der DDR fehlten Fachkräfte, die in den Westen gingen.",
-                en: "The GDR lacked skilled workers who went west.",
+                de: "Der DDR fehlten Fachkräfte, weil viele in den Westen gingen.",
+                en: "The GDR lacked skilled workers because many went west.",
               }
             correct: true
-            info: { de: "Das schwächte die Wirtschaft.", en: "That weakened the economy." }
+            info:
+              { de: "Ohne sie kam die Wirtschaft schlechter voran.", en: "Without them the economy made less headway." }
           - text:
               {
                 de: "Der Westen zahlte Menschen Geld, damit sie die DDR verließen.",
@@ -378,15 +409,15 @@ blocks:
             correct: false
             info:
               {
-                de: "Das behauptete die SED, belegt ist es nicht.",
-                en: "That is what the SED claimed, it is not documented.",
+                de: "Dafür gibt es keinen Beleg. Die Menschen gingen aus eigenen Gründen.",
+                en: "There is no evidence for this. People left for reasons of their own.",
               }
           - text: { de: "Die SED wollte ihre Macht sichern.", en: "The SED wanted to secure its power." }
             correct: true
             info:
               {
-                de: "Ohne Abwanderung blieb die Partei an der Macht.",
-                en: "Without emigration the party stayed in power.",
+                de: "Liefen noch mehr Menschen davon, geriet die Macht der SED in Gefahr.",
+                en: "If even more people had run away, the power of the SED would have been in danger.",
               }
           - text:
               {
@@ -396,18 +427,18 @@ blocks:
             correct: false
             info:
               {
-                de: "Die Grenze in Berlin war schon vorher offen, nicht erst 1961.",
-                en: "The border in Berlin was open before then, not only in 1961.",
+                de: "Die Grenze in Berlin war schon vorher offen. 1961 wurde sie nicht geöffnet, sondern gesperrt.",
+                en: "The border in Berlin had been open before. In 1961 it was not opened but closed.",
               }
         explanation:
           {
-            de: "Abwanderung, fehlende Fachkräfte und die Sorge um die Macht hingen zusammen.",
-            en: "Emigration, missing skilled workers and concern for power were connected.",
+            de: "Viele gingen weg, deshalb fehlten Fachkräfte, und deshalb fürchtete die SED um ihre Macht.",
+            en: "Many left, so skilled workers were missing, and so the SED feared for its power.",
           }
       - type: number
         id: fluechtlinge-pro-jahr
         text:
-          de: "Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR (eine Schätzung), in etwa zwölf Jahren. Rechne grob: Wie viele waren es im Durchschnitt pro Jahr?"
+          de: "Zwischen 1949 und 1961 verließen rund 2,7 Millionen Menschen die DDR (eine Schätzung), also in etwa zwölf Jahren. Rechne grob: Wie viele waren es im Durchschnitt pro Jahr?"
           en: "Between 1949 and 1961 about 2.7 million people left the GDR, over twelve years. Estimate roughly: how many was that per year on average?"
         answer: 225000
         tolerance: 25000
@@ -444,14 +475,14 @@ blocks:
             right: { de: "Brandt, 1989 zurückblickend", en: "Brandt, looking back in 1989" }
         explanation:
           {
-            de: "Zwei Quellen sind SED-Quellen von 1961, eine ist eine Erinnerung aus dem Westen von 1989.",
-            en: "Two sources are SED sources from 1961, one is a memory from the west of 1989.",
+            de: "Zwei Aussagen stammen von 1961 aus der DDR-Führung. Die dritte ist eine Erinnerung aus dem Westen von 1989.",
+            en: "Two statements come from the GDR leadership in 1961. The third is a memory from the west, from 1989.",
           }
       - type: ordering
         id: ablauf
         text:
-          de: "Bring die Schritte zur Teilung Berlins in die richtige Reihenfolge."
-          en: "Put the steps to the division of Berlin in the right order."
+          de: "Wie kam es zur Mauer? Bring die Schritte in die richtige Reihenfolge."
+          en: "How did the Wall come about? Put the steps in the right order."
         items:
           - {
               de: "Immer mehr Menschen fliehen über Berlin in den Westen",
@@ -459,8 +490,8 @@ blocks:
             }
           - { de: "Ulbricht bestreitet einen Mauerbau", en: "Ulbricht denies any plan to build a wall" }
           - {
-              de: "Der Ministerrat beschließt die Grenzkontrolle",
-              en: "The Council of Ministers decides on border control",
+              de: "Der Ministerrat beschließt, die Grenze zu sperren",
+              en: "The Council of Ministers decides to seal the border",
             }
           - {
               de: "Soldaten ziehen Stacheldraht entlang der Grenze",
@@ -469,6 +500,6 @@ blocks:
           - { de: "Eine Betonmauer ersetzt den Zaun", en: "A concrete wall replaces the fence" }
         explanation:
           {
-            de: "Von der Flucht über die Absperrung zum festen Bauwerk.",
-            en: "From flight via sealing off to a permanent structure.",
+            de: "Weil immer mehr Menschen flohen, sperrte die DDR die Grenze und baute dann die Mauer.",
+            en: "Because more and more people fled, the GDR sealed the border and then built the Wall.",
           }
