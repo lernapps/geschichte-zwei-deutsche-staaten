@@ -1,0 +1,395 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Alltag in der DDR, en: Everyday life in the GDR }
+description:
+  de: "Den Alltag in der DDR beschreiben: Schule, Freizeit, Arbeit und Einkaufen, mit Ost- und Westsicht."
+  en: "Describe daily life in the GDR: school, leisure, work and shopping, with eastern and western views."
+competencies: [alltag-in-der-ddr]
+scope:
+  de: |
+    Leitfrage: Wie sah das Leben von Kindern und Erwachsenen in der DDR aus, und was war dabei nicht frei? Die SED wollte Kinder früh für den Staat gewinnen. Alle gingen zehn Jahre in dieselbe Art von Schule; fast alle waren bei den Pionieren (für Kinder), danach in der FDJ (Freie Deutsche Jugend). Staatsbürgerkunde lehrte die Sicht der SED. Die Jugendweihe war eine Feier des Staates für 14-Jährige, die für viele die Konfirmation ersetzte. Wer nicht mitmachte, musste mit Nachteilen bei Studium und Beruf rechnen; viele Eltern machten mit, um Ärger zu vermeiden. Die Kirchen standen unter Druck. Fast alle hatten Arbeit, auch die meisten Frauen, weil der Staat Arbeitskräfte brauchte; es gab ein Recht und eine Pflicht zu arbeiten, Kinderkrippen und oft Ferienplätze. Mieten und Grundnahrungsmittel waren billig, weil der Staat die Preise festlegte, doch Wohnungen, Autos (auf einen Trabant wartete man viele Jahre) und Alltagsdinge fehlten. Viele sahen Westfernsehen und suchten Orte, wo der Staat wenig mitredete, etwa den Schrebergarten. Die SED lobte soziale Sicherheit und Gemeinschaft, im Westen sah man fehlende Freiheit und Auswahl; viele Menschen erlebten beides. In der Bundesrepublik gab es Vereine, Kirchen, Arbeit für die meisten und viel Auswahl.
+
+    Quelle: ein Werksfoto von 1953/54 mit Menschen vor einem im Werk gebauten Fernseher, wohl für das Foto aufgebaut, ein Überrest, rund zehn Jahre älter als die erfundene Jugendweihe von 1964. Ein Foto belegt nur, was es zeigt, nicht den ganzen Alltag.
+
+    Am Kapitelende geht es noch einmal um den Aufstand vom Juni 1953: Die Arbeiter sollten für denselben Lohn mehr arbeiten, Geld und Waren fehlten; nach der Rücknahme der Normen verlangten viele den Rücktritt der Regierung und freie Wahlen. Mit genug Waren, ohne höhere Normen oder mit freien Wahlen (dafür hätte die Sowjetunion zustimmen müssen) hätten die Menschen wohl anders gehandelt; das sind Vermutungen.
+  en: |
+    Key question: what was life like for children and adults in the GDR, and what was not free about it? The SED wanted to win children over to the state early. All went to the same kind of school for ten years; almost all were in the Pioneers (for children) and then in the FDJ (Free German Youth). Civics taught the SED's view. The Jugendweihe was a ceremony of the state for 14-year-olds that replaced confirmation for many. Those who did not take part had to expect disadvantages at university and work; many parents went along to avoid trouble. The churches were under pressure. Almost everyone had a job, most women too, because the state needed workers; there was a right and a duty to work, nurseries and often holiday places. Rents and basic foods were cheap because the state fixed the prices, but homes, cars (people waited many years for a Trabant) and everyday things were lacking. Many watched western television and looked for places where the state had little say, such as an allotment garden. The SED praised social security and community, in the west people saw the lack of freedom and choice; many people experienced both. In the Federal Republic there were clubs, churches, work for most and a wide choice.
+
+    Source: a works photo of 1953/54 showing people in front of a television built in the factory, probably set up for the photo, a relic, about ten years older than the invented Jugendweihe of 1964. A photo proves only what it shows, not the whole of daily life.
+
+    The chapter ends by returning to the uprising of June 1953: the workers were to work more for the same wage, money and goods were lacking; after the norms were withdrawn many demanded that the government resign and free elections. With enough goods, without higher norms or with free elections (for which the Soviet Union would have had to agree) people would probably have acted differently; these are guesses.
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Ankes Jugendweihe", en: "Anke's Jugendweihe" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie sah das Leben von Kindern und Erwachsenen in der DDR aus, und was war dabei nicht frei?**
+
+            Anke (erfunden) ist 14. Im Frühjahr 1964 nimmt sie an der **Jugendweihe** teil. Das ist eine Feier des Staates, mit der Jugendliche zu den Erwachsenen gezählt werden. In der DDR trat sie für viele an die Stelle der Konfirmation, einer Feier der evangelischen Kirche. Ankes Eltern sind nicht begeistert. Sie machen trotzdem mit, weil sie keinen Ärger wollen.
+
+            Als Kind war Anke bei den Pionieren, der Organisation für Kinder. Jetzt ist sie in der FDJ, der Organisation für Jugendliche. Ihre Eltern arbeiten beide.
+          en: |
+            **Key question: What was life like for children and adults in the GDR, and what was not free about it?**
+
+            Anke (invented) is 14. In spring 1964 she takes part in the **Jugendweihe**. This is a ceremony of the state that marks young people's step towards adulthood. In the GDR it took the place of confirmation, a ceremony of the Protestant church, for many. Anke's parents are not thrilled. They go along all the same, because they want no trouble.
+
+            As a child Anke was in the Pioneers, the organisation for children. Now she is in the FDJ, the organisation for young people. Both her parents work.
+  - type: section
+    id: quelle
+    title: { de: Ein Werksfoto, en: A factory photo }
+    blocks:
+      - type: text
+        text:
+          de: "Was verrät ein Foto aus einem Betrieb über den Alltag? Hier geht es um einen Fernseher."
+          en: "What does a photo from a firm tell us about everyday life? This one is about a television."
+      - type: figure
+        image: images/ddr-fernseher-hf-1954.jpg
+        alt:
+          {
+            de: "Zwei junge Männer, ein Mann und eine Frau sitzen auf Stühlen und schauen auf ein Fernsehgerät in einem Gehäuse.",
+            en: "Two young men, a man and a woman sit on chairs and look at a television in a cabinet.",
+          }
+        caption:
+          {
+            de: "Vier Menschen vor einem Fernseher, den das Werk gebaut hat, DDR 1953/54.",
+            en: "Four people in front of a television built in the factory, GDR 1953/54.",
+          }
+        source: { de: "global.museum-digital.org", en: "global.museum-digital.org" }
+        author: "Fotograf unbekannt (Werk für Fernmeldewesen)"
+        licence: "CC BY-SA (Version ungeklärt)"
+      - type: table
+        caption: { de: "Quellenkärtchen zum Werksfoto", en: "Source card for the factory photo" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Foto von Menschen vor einem DDR-Fernseher",
+                en: "A photo of people in front of a GDR television",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Unbekannter Fotograf des Werks für Fernmeldewesen",
+                en: "Unknown photographer of the telecommunications works",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1953/54", en: "1953/54" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für den Betrieb, um seine Arbeit festzuhalten", en: "For the firm, to record its work" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Es zeigt ein Produkt des Werks", en: "It shows a product of the works" }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Überrest aus der Zeit, aber die Szene wurde wohl für das Foto aufgebaut. Achtung: Es ist rund zehn Jahre älter als Ankes Jugendweihe",
+                en: "A relic of its time, but the scene was probably set up for the photo. Note: it is about ten years older than Anke's Jugendweihe",
+              }
+  - type: section
+    id: erklaerung
+    title: { de: "Schule, Arbeit, Einkaufen", en: "School, work, shopping" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Schule und Jugend:** Die SED wollte Kinder früh für den Staat gewinnen. Alle gingen zehn Jahre lang in dieselbe Art von Schule. Fast alle machten bei den **Pionieren** mit, der Organisation für Kinder. Danach kam die **FDJ** (Freie Deutsche Jugend), die Organisation für Jugendliche. Im Fach Staatsbürgerkunde lernte man die Sicht der SED. Wer nicht mitmachte, bekam vielleicht keinen Studienplatz oder nicht den gewünschten Beruf. Auch die Kirchen standen unter Druck, weil die SED keinen Einfluss neben ihrem eigenen wollte.
+
+            **Arbeit:** Fast alle hatten Arbeit, auch die meisten Frauen. Der Staat brauchte sie als Arbeitskräfte. Deshalb boten viele Betriebe Kinderkrippen an, dazu oft Ferienplätze. Das gab den Familien Sicherheit. In der DDR gab es ein Recht auf Arbeit, aber auch die Pflicht zu arbeiten.
+
+            **Wohnen und Einkaufen:** Mieten und Grundnahrungsmittel wie Brot waren billig, weil der Staat die Preise festlegte. Trotzdem fehlte vieles: Es gab zu wenige Wohnungen, zu wenige Autos und oft auch zu wenige Dinge für jeden Tag. Auf einen Trabant, ein Auto aus der DDR, wartete man viele Jahre.
+
+            **Freizeit:** Wo man Sender aus dem Westen empfangen konnte, schauten viele Westfernsehen. Viele suchten sich auch einen Ort, an dem der Staat wenig mitredete, etwa einen Schrebergarten, einen kleinen gepachteten Garten am Stadtrand. Dort war man unter sich.
+
+            **Ostsicht und Westsicht:** Die SED lobte die soziale Sicherheit und die Gemeinschaft. Im Westen sah man vor allem, dass Freiheit und Auswahl fehlten. Viele Menschen in der DDR erlebten beides.
+
+            **Merke:** Der Alltag in der DDR bot Sicherheit bei Arbeit und Miete. Dafür verlangte der Staat, dass man mitmachte, und vieles fehlte.
+          en: |
+            **School and youth:** The SED wanted to win children over to the state early. All went to the same kind of school for ten years. Almost all joined the **Pioneers**, the organisation for children. After that came the **FDJ** (Free German Youth), the organisation for young people. In the subject civics pupils learned the SED's view. Those who did not take part might not get a university place or the job they wanted. The churches, too, were under pressure, because the SED wanted no influence besides its own.
+
+            **Work:** Almost everyone had a job, most women too. The state needed them as workers. That is why many firms offered nurseries, and often holiday places as well. This gave families security. In the GDR there was a right to work, but also a duty to work.
+
+            **Housing and shopping:** Rents and basic foods such as bread were cheap, because the state fixed the prices. Still, much was lacking: there were too few homes, too few cars and often too few everyday things. For a Trabant, a car made in the GDR, people waited many years.
+
+            **Leisure:** Where western stations could be received, many watched western television. Many also looked for a place where the state had little say, such as an allotment garden, a small rented garden on the edge of town. There they were among themselves.
+
+            **Eastern view and western view:** The SED praised social security and community. In the west people mainly saw that freedom and choice were missing. Many people in the GDR experienced both.
+
+            **Note:** Everyday life in the GDR offered security in work and rent. In return the state expected people to take part, and much was lacking.
+      - type: definition
+        term: { de: Jugendweihe, en: Jugendweihe }
+        explanation:
+          de: "Eine Feier des Staates für 14-Jährige in der DDR, die für viele an die Stelle der Konfirmation trat."
+          en: "A state ceremony for 14-year-olds in the GDR that took the place of confirmation for many."
+      - type: table
+        caption:
+          {
+            de: "Vergleichstabelle Ost – West: Alltag und Jugend",
+            en: "Comparison table east – west: daily life and youth",
+          }
+        header:
+          - { de: Merkmal, en: Feature }
+          - { de: Westen, en: West }
+          - { de: Osten, en: East }
+        rowHeaders: true
+        rows:
+          - - { de: Jugend, en: Youth }
+            - { de: "Vereine, Kirchen, Freizeit", en: "Clubs, churches, leisure" }
+            - { de: "Pioniere und FDJ, Kirchen unter Druck", en: "Pioneers and FDJ, churches under pressure" }
+          - - { de: Arbeit, en: Work }
+            - { de: "Arbeit für die meisten", en: "Work for most" }
+            - { de: "Recht und Pflicht zur Arbeit", en: "Right and duty to work" }
+          - - { de: Konsum, en: Shopping }
+            - { de: "Viel Auswahl", en: "Wide choice" }
+            - { de: "Oft Mangel", en: "Often shortages" }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: matching
+        id: einrichtungen
+        text:
+          de: "Ordne jede Einrichtung der DDR ihrer Aufgabe zu."
+          en: "Match each GDR institution to its task."
+        pairs:
+          - left: { de: Pionierorganisation, en: Pioneer organisation }
+            right:
+              {
+                de: "Organisation für Kinder, eng mit der Schule verbunden",
+                en: "Organisation for children, closely linked to school",
+              }
+          - left: { de: FDJ, en: FDJ }
+            right:
+              {
+                de: "Organisation für Jugendliche ab 14 Jahren",
+                en: "Organisation for young people from the age of 14",
+              }
+          - left: { de: Jugendweihe, en: Jugendweihe }
+            right:
+              {
+                de: "Feier des Staates an Stelle der Konfirmation",
+                en: "Ceremony of the state in place of confirmation",
+              }
+          - left: { de: Staatsbürgerkunde, en: Civics }
+            right: { de: "Unterrichtsfach mit der Sicht der SED", en: "School subject with the SED's view" }
+        distractors:
+          - {
+              de: "Ein Sportverein, in den man nach Leistung aufgenommen wurde",
+              en: "A sports club that admitted people by performance",
+            }
+        explanation:
+          {
+            de: "Alle vier sollten junge Menschen früh an den Staat binden.",
+            en: "All four were meant to tie young people to the state early.",
+          }
+      - type: multiple-choice
+        id: sicherheit-und-mangel
+        text:
+          de: "Was gehörte zum Alltag in der DDR? Wähle alle richtigen."
+          en: "What was part of daily life in the GDR? Choose all correct ones."
+        options:
+          - text:
+              {
+                de: "Fast alle Erwachsenen, auch die meisten Frauen, hatten Arbeit.",
+                en: "Almost all adults, most women too, had work.",
+              }
+            correct: true
+            info: { de: "Die sichere Arbeit vermissten viele später.", en: "Many later missed the secure jobs." }
+          - text:
+              {
+                de: "Ein Auto bekam man im Laden meist nach einer Wartezeit von wenigen Monaten.",
+                en: "A car could usually be bought in a shop after waiting a few months.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auf einen Trabant wartete man viele Jahre, nicht Monate.",
+                en: "People waited many years for a Trabant.",
+              }
+          - text:
+              {
+                de: "Die Schule hielt die Meinung der Partei aus dem Unterricht heraus.",
+                en: "School kept the party's opinion out of lessons.",
+              }
+            correct: false
+            info: { de: "Staatsbürgerkunde lehrte die Sicht der SED.", en: "Civics taught the SED's view." }
+          - text: { de: "Miete und Grundnahrungsmittel waren billig.", en: "Rent and basic foods were cheap." }
+            correct: true
+            info: { de: "Der Staat legte diese Preise fest.", en: "The state fixed these prices." }
+          - text:
+              {
+                de: "Wer die Jugendweihe verweigerte, konnte Nachteile erleben.",
+                en: "Whoever refused the Jugendweihe could face disadvantages.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das zeigt, wie stark der Staat in den Alltag eingriff.",
+                en: "That shows how much the state intervened in daily life.",
+              }
+        explanation:
+          {
+            de: "Der Staat gab Sicherheit und verlangte zugleich, dass man mitmachte.",
+            en: "The state gave security and at the same time expected people to take part.",
+          }
+      - type: ordering
+        id: lebensweg
+        text:
+          de: "Bring Ankes Weg durch die Einrichtungen der DDR in die richtige Reihenfolge."
+          en: "Put Anke's path through the institutions of the GDR in the right order."
+        items:
+          - { de: "Eintritt in die Pionierorganisation", en: "Joining the Pioneer organisation" }
+          - { de: "Jugendweihe", en: "Jugendweihe" }
+          - { de: "Berufsausbildung", en: "Vocational training" }
+          - { de: "Arbeit im Betrieb", en: "Work in a firm" }
+        explanation:
+          {
+            de: "Von der Schule bis zum Betrieb war der Staat immer dabei.",
+            en: "From school to the firm the state was always there.",
+          }
+      - type: single-choice
+        id: werksfoto
+        text:
+          de: "Das Werksfoto zeigt Menschen vor einem DDR-Fernseher. Was kannst du aus dem Foto allein über den Alltag in der DDR schließen?"
+          en: "The factory photo shows people in front of a GDR television. What can you conclude from the photo alone about daily life in the GDR?"
+        options:
+          - text:
+              {
+                de: "Dass jede Familie in der DDR 1954 einen Fernseher besaß",
+                en: "That every family in the GDR owned a television in 1954",
+              }
+            correct: false
+            info:
+              {
+                de: "Ein Foto aus einem Werk sagt nicht, wie viele Familien im ganzen Land einen Fernseher hatten.",
+                en: "A photo from one works does not tell how many families in the whole country had a television.",
+              }
+          - text:
+              {
+                de: "Dass die Menschen in der DDR ihren Alltag frei gestalten konnten",
+                en: "That people in the GDR could shape their daily lives freely",
+              }
+            correct: false
+            info: { de: "Das Foto sagt dazu nichts.", en: "The photo says nothing about that." }
+          - text:
+              {
+                de: "Dass das Werk Fernseher baute und gestellte Fotos dazu machte",
+                en: "That the works built televisions and took staged photos of them",
+              }
+            correct: true
+            info:
+              {
+                de: "Das Werk ließ das Foto für sich machen, und die Szene wurde wohl dafür aufgebaut.",
+                en: "The works had the photo made for itself, and the scene is probably staged.",
+              }
+          - text:
+              {
+                de: "Dass das Fernsehen in der DDR nur aus dem Westen kam",
+                en: "That television in the GDR came only from the west",
+              }
+            correct: false
+            info: { de: "Das Gerät wurde in der DDR gebaut.", en: "The set was built in the GDR." }
+        explanation:
+          {
+            de: "Ein Foto zeigt nur einen Ausschnitt, nicht den ganzen Alltag.",
+            en: "A photo shows only a small part, not the whole of daily life.",
+          }
+      - type: single-choice
+        id: sichten
+        text:
+          de: "Die SED sprach von sozialer Sicherheit, westliche Beobachter vom Mangel an Freiheit. Welche Aussage wird beiden Sichten gerecht?"
+          en: "The SED spoke of social security, western observers of a lack of freedom. Which statement does justice to both views?"
+        options:
+          - text:
+              {
+                de: "Viele erlebten Sicherheit bei Arbeit und Miete und zugleich Druck und Mangel.",
+                en: "Many experienced security in work and rent and at the same time pressure and shortages.",
+              }
+            correct: true
+            info:
+              {
+                de: "Beides gehört zum Alltag und zu den Erinnerungen vieler.",
+                en: "Both belong to daily life and to many memories.",
+              }
+          - text:
+              {
+                de: "Die meisten Menschen in der DDR waren zufrieden, weil der Staat vieles regelte.",
+                en: "Most people in the GDR were content because the state arranged many things.",
+              }
+            correct: false
+            info:
+              {
+                de: "So sah es nur die SED. Der Druck und der Mangel fehlen.",
+                en: "Only the SED saw it like that. The pressure and the shortages are missing.",
+              }
+          - text:
+              {
+                de: "Das Leben war wie im Westen, nur mit anderen Namen für die Einrichtungen.",
+                en: "Life was like in the west, only with other names for the institutions.",
+              }
+            correct: false
+            info:
+              {
+                de: "Im Westen konnte man Vereine frei wählen. In der DDR gab es nur die Organisationen des Staates für die Jugend.",
+                en: "In the west people could choose clubs freely. In the GDR there were only the state's organisations for the young.",
+              }
+          - text:
+              {
+                de: "Die meisten Menschen in der DDR litten ständig unter Hunger und Angst.",
+                en: "Most people in the GDR suffered constantly from hunger and fear.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das sieht nur das Schlechte. Viele erlebten auch Sicherheit.",
+                en: "That sees only the bad side. Many also experienced security.",
+              }
+        explanation:
+          {
+            de: "Ein faires Urteil nennt beides: die Sicherheit und den Zwang.",
+            en: "A fair judgement names both: the security and the pressure.",
+          }
+      - type: open-task
+        id: lage-1953
+        task:
+          de: "Zum Schluss denkst du noch einmal an den Aufstand von 1953. Beschreibe in eigenen Worten, wie die Lage in der DDR im Juni 1953 war und was die Menschen dazu brachte, gegen die Regierung aufzustehen."
+          en: "To finish, think back to the uprising of 1953. Describe in your own words what the situation in the GDR was like in June 1953 and what led people to rise up against the government."
+        points:
+          - text:
+              de: "Die Arbeiter sollten für denselben Lohn mehr arbeiten."
+              en: "The workers were to work more for the same wage."
+            source: /ddr/aufstand-17-juni/#erklaerung
+          - text:
+              de: "Die Unzufriedenheit ging über die Arbeitsnormen hinaus: Viele wollten den Rücktritt der Regierung und freie Wahlen."
+              en: "The discontent went beyond the work norms: many wanted the government to resign and free elections."
+            source: /ddr/aufstand-17-juni/#erklaerung
+          - text:
+              {
+                de: "Ganze Sätze, die zeigen, wie alles zusammenhängt (weil, deshalb).",
+                en: "Full sentences that show how things are connected (because, so).",
+              }
+            kind: form
+        solution:
+          de: "1953 fehlte es in der DDR an Geld und an vielen Waren. Deshalb verlangte die Regierung von den Arbeitern mehr Arbeit für denselben Lohn. Viele waren schon vorher unzufrieden, und nun protestierten sie. Weil auch die Rücknahme der höheren Normen ihnen nicht mehr genügte, forderten sie den Rücktritt der Regierung und freie Wahlen."
+          en: "In 1953 the GDR was short of money and of many goods. So the government demanded more work from the workers for the same wage. Many were already unhappy, and now they protested. Because even the withdrawal of the higher norms was no longer enough for them, they demanded that the government resign and that there be free elections."
+      - type: open-task
+        id: anders-1953
+        task:
+          de: "Was hätte sich von außen ändern müssen, damit die Menschen im Juni 1953 anders gehandelt hätten?"
+          en: "What would have had to change around them for people to act differently in June 1953?"
+        points:
+          - text:
+              de: "Ich nenne eine Änderung bei Arbeit, Lohn oder Versorgung."
+              en: "I name a change in work, pay or supplies."
+            source: /ddr/aufstand-17-juni/#erklaerung
+          - text:
+              de: "Ich nenne eine politische Änderung, zum Beispiel freie Wahlen."
+              en: "I name a political change, for example free elections."
+            source: /ddr/aufstand-17-juni/#erklaerung
+          - text:
+              { de: "Ich begründe jede Änderung mit „weil“.", en: 'I give a reason for each change with "because".' }
+            kind: form
+        solution:
+          de: "Hätte die Regierung nicht mehr Arbeit für denselben Lohn verlangt und hätte es genug Waren gegeben, wäre der Protest wahrscheinlich nicht so ausgebrochen, weil der Anlass gefehlt hätte. Hätte man die SED in freien Wahlen abwählen können, hätten die Menschen ohne Aufstand etwas ändern können. Dafür hätte aber auch die Sowjetunion freie Wahlen zulassen müssen, weil die SED sich auf ihre Macht stützte. Das sind begründete Vermutungen, keine Tatsachen."
+          en: "If the government had not demanded more work for the same wage and if there had been enough goods, the protest would probably not have broken out in this way, because the trigger would have been missing. If people had been able to vote the SED out in free elections, they could have changed things without an uprising. But for that the Soviet Union would also have had to allow free elections, because the SED relied on its power. These are reasoned guesses, not facts."

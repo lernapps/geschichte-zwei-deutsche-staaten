@@ -1,0 +1,475 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: "Marktwirtschaft und Planwirtschaft", en: "Market economy and planned economy" }
+description:
+  de: "Die soziale Marktwirtschaft im Westen mit der Planwirtschaft im Osten vergleichen, mit zwei Quellen und einer Tabelle."
+  en: "Compare the social market economy in the west with the planned economy in the east, using two sources and a table."
+competencies: [marktwirtschaft-und-planwirtschaft]
+scope:
+  de: |
+    Die Seite erklärt, wer in Ost und West entschied, was hergestellt wurde. In der sozialen Marktwirtschaft der Bundesrepublik gehören die meisten Unternehmen Privatleuten, sie entscheiden selbst, Preise entstehen aus Angebot und Nachfrage, und der Staat macht Regeln und hilft Bedürftigen, etwa mit Renten. Die Währungsreform brachte im Juni 1948 die D-Mark in die Westzonen, danach gab es wieder Waren. Erhard nannte die staatliche Lenkung davor abwertend Zwangswirtschaft. In der Planwirtschaft der DDR legte eine Plankommission Mengen fest, große Betriebe waren volkseigen (VEB), viele Preise wie Mieten und Brot setzte der Staat niedrig an, und was nicht im Plan stand, fehlte oft. Die SED hielt privaten Besitz großer Betriebe für ungerecht und wollte alle versorgen. Beispiel für einen Plan ist der Siebenjahrplan 1959 bis 1965. An einem SED-Plakat und einer Rede Erhards wird gefragt, wer eine Quelle wann und wozu gemacht hat und ob sie Überrest (unabsichtlich erhalten) oder Tradition (bewusst für andere gestaltet) ist. Das Plakat belegt Ziele der Partei, nicht den Erfolg. Die erfundenen Cousinen Katrin und Anke zeigen den Unterschied beim Puppenkauf 1959.
+  en: |
+    This page explains who decided in east and west what was made. In the Federal Republic's social market economy most companies belong to private owners, they decide for themselves, prices come from supply and demand, and the state sets rules and helps people in need, for example with pensions. In June 1948 the currency reform brought the D-Mark to the western zones, after which goods were available again. Erhard disparagingly called the earlier state control a controlled economy. In the GDR's planned economy a planning commission fixed quantities, big firms were people-owned (VEB), the state set many prices such as rents and bread low, and what was not in the plan was often missing. The SED thought private ownership of big firms unfair and wanted to provide for everyone. One example of a plan is the Seven-Year Plan from 1959 to 1965. With an SED poster and a speech by Erhard, learners ask who made a source, when and for what, and whether it is a relic (survived unintentionally) or a tradition (made deliberately for others). The poster proves the party's goals, not their success. The invented cousins Katrin and Anke show the difference when a doll is bought in 1959.
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Zwei Puppen, zwei Läden", en: "Two dolls, two shops" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer entschied in Ost und West, was hergestellt und verkauft wurde?**
+
+            Katrin und Anke sind **erfundene** Cousinen. Beide sind 1950 geboren und werden 1959 neun Jahre alt. Katrin sucht sich in Köln im Kaufhaus eine Puppe aus. Dort gibt es viele Modelle. Anke bekommt in Leipzig auch eine Puppe. Ihre Mutter musste dafür aber in mehreren Läden fragen. Am Ende dieser Seite kannst du erklären, woran das lag.
+          en: |
+            **Key question: Who decided in east and west what was made and sold?**
+
+            Katrin and Anke are **invented** cousins. Both were born in 1950 and turn nine in 1959. In Cologne, Katrin picks a doll in the department store. There are many models there. In Leipzig, Anke also gets a doll. But her mother had to ask in several shops. By the end of this page you can explain why.
+  - type: section
+    id: quelle
+    title: { de: Zwei Quellen nebeneinander, en: Two sources side by side }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Was versprach die DDR den Menschen, und wie begründete man im Westen die Marktwirtschaft? Darauf antworten zwei Quellen: ein Plakat aus dem Osten und eine Rede aus dem Westen. Mit dem Plakat wollte die Staatspartei der DDR die Menschen für ihren Plan gewinnen. Mit der Rede verteidigte ein Politiker aus dem Westen seine Wirtschaftspolitik.
+          en: |
+            What did the GDR promise its people, and how did people in the west justify the market economy? Two sources answer this: a poster from the east and a speech from the west. With the poster, the ruling party of the GDR wanted to win people over to its plan. With the speech, a politician from the west defended his economic policy.
+      - type: figure
+        image: images/siebenjahrplan-karte-ddr-1959.jpg
+        alt:
+          {
+            de: "Rot-beige Plakatkarte der DDR mit vielen roten Symbolen für Bauvorhaben, links Balkendiagramme, oben der rote Titel.",
+            en: "Red and beige poster map of the GDR with many red symbols for building projects, bar charts on the left and a red title at the top.",
+          }
+        caption:
+          {
+            de: "Plakatkarte der SED zum Siebenjahrplan 1959: Bauvorhaben, die bis 1965 fertig sein sollten. Die SED war die Staatspartei der DDR.",
+            en: "SED poster map of the Seven-Year Plan, 1959: building projects to be finished by 1965. The SED was the ruling party of the GDR.",
+          }
+        source: { de: "global.museum-digital.org", en: "global.museum-digital.org" }
+        author: "Parteihochschule Karl Marx; Zentralkomitee der SED, Abt. Agitation und Propaganda (Herausgeber)"
+        licence: "CC-BY-4.0"
+      - type: quote
+        text:
+          {
+            de: "Mit der wirtschaftspolitischen Wendung von der Zwangswirtschaft hin zur Marktwirtschaft haben wir mehr getan, als nur im engeren Sinne marktwirtschaftliche Maßnahmen getroffen.",
+            en: '"With the turn in economic policy from a controlled economy to a market economy we did more than take measures of market economy in the narrow sense." (own translation)',
+          }
+        origin:
+          {
+            author:
+              {
+                de: "Ludwig Erhard (1948 Wirtschaftsdirektor der Bizone)",
+                en: "Ludwig Erhard (in 1948 economics director of the Bizone)",
+              },
+            work:
+              {
+                de: "Auszug aus „Wohlstand für alle“ (1957), beruht auf einer Rede von 1948",
+                en: 'Speech 1948, printed in "Prosperity for All" (1957)',
+              },
+          }
+        source: { de: "germanhistorydocs.org", en: "germanhistorydocs.org" }
+        licence: "Zitat (§ 51 UrhG)"
+      - type: text
+        text:
+          de: |
+            Wer hat die beiden Quellen gemacht, und warum? Das zeigen die zwei Quellenkärtchen. Sie fragen auch: Ist die Quelle ein **Überrest** oder eine **Tradition**? Ein Überrest ist unabsichtlich erhalten geblieben, zum Beispiel ein Alltagsgegenstand. Eine Tradition wurde bewusst für andere gestaltet, zum Beispiel ein Plakat oder ein Buch. Denk daran: Das Plakat zeigt, was die SED versprach, nicht, was in den Läden lag.
+          en: |
+            Who made the two sources, and why? The two source cards show this. They also ask: is the source a **relic** or a **tradition**? A relic has survived unintentionally, such as an everyday object. A tradition was made deliberately for others, such as a poster or a book. Remember: the poster shows what the SED promised, not what was in the shops.
+      - type: table
+        caption:
+          { de: "Quellenkärtchen: Plakatkarte der SED (Ostsicht)", en: "Source card: SED poster map (eastern view)" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Plakat mit einer Karte der Bauvorhaben", en: "Poster with a map of building projects" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Abteilung Agitation und Propaganda der SED (so hieß die Werbeabteilung der Partei)",
+                en: "Agitation and Propaganda department of the SED (the party's advertising department)",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1959", en: "1959" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für die Bevölkerung der DDR", en: "For the people of the GDR" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Sie sollte für den Plan werben und Stolz wecken",
+                en: "It was meant to advertise the plan and raise pride",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Tradition: bewusst für die Öffentlichkeit gestaltete Werbung",
+                en: "Tradition: advertising made deliberately for the public",
+              }
+      - type: table
+        caption: { de: "Quellenkärtchen: Rede Erhards (Westsicht)", en: "Source card: Erhard speech (western view)" }
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Auszug aus einer Rede, später gedruckt", en: "Extract from a speech, printed later" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Ludwig Erhard, 1948 Wirtschaftsdirektor der Bizone (amerikanische und britische Besatzungszone), später Wirtschaftsminister",
+                en: "Ludwig Erhard, in 1948 economics director of the Bizone (the American and British occupation zones), later economics minister",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Rede 1948, Buch 1957", en: "speech 1948, book 1957" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für Zuhörer auf einem Parteitag, später für Leser seines Buches",
+                en: "For listeners at a party conference, later for readers of his book",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte die Wende zur Marktwirtschaft verteidigen und kritisierte die frühere Lenkung durch den Staat",
+                en: "He wanted to defend the turn to a market economy and criticised the earlier control by the state",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Relic or tradition?" }
+            - {
+                de: "Tradition: Erhard wählte die Rede 1957 im Rückblick für sein Buch aus",
+                en: "Tradition: looking back in 1957, Erhard chose the speech for his book",
+              }
+  - type: section
+    id: erklaerung
+    title: { de: "Wer entscheidet über die Wirtschaft?", en: "Who decides about the economy?" }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach dem Krieg fehlten viele Waren. Beide deutsche Staaten mussten deshalb entscheiden: Wer bestimmt, was hergestellt wird? Sie gaben darauf verschiedene Antworten.
+
+            **Soziale Marktwirtschaft** (Bundesrepublik): Die meisten Unternehmen gehören Privatleuten. Sie entscheiden selbst, was sie herstellen. Die **Preise** entstehen auf dem Markt: Sie hängen davon ab, wie viel angeboten und wie viel gekauft wird. Der Staat macht dafür Regeln. Er hilft auch Menschen, die Unterstützung brauchen, zum Beispiel mit Renten. Deshalb heißt diese Marktwirtschaft „sozial“.
+
+            Am Anfang stand die **Währungsreform**: Im Juni 1948 bekamen die Westzonen neues Geld, die **D-Mark**. Danach kamen wieder Waren in die Läden. Erhard und andere wollten den Markt, weil sie glaubten: Wenn Unternehmen selbst entscheiden und verdienen können, stellen sie mehr her.
+
+            Die Zeit davor nennt Erhard **Zwangswirtschaft**. Damals teilte der Staat Waren zu und legte Preise fest. Mit dem Wort „Zwang“ zeigt Erhard, dass er das schlecht fand.
+
+            **Planwirtschaft** (DDR): Eine staatliche Plankommission schreibt in Plänen vor, was in welcher Menge hergestellt wird. Die großen Betriebe gehörten dem Staat. Sie hießen „volkseigen“, kurz **VEB** („Volkseigener Betrieb“). Der **Siebenjahrplan** (1959 bis 1965) war so ein Plan. Ein solcher Plan stand lange im Voraus fest.
+
+            Die SED wollte die Planwirtschaft, weil sie den privaten Besitz großer Betriebe für ungerecht hielt. Der Staat sollte alle versorgen. Deshalb legte er auch viele Preise fest. So blieben Mieten und Brot billig. Trotzdem fehlten oft Waren, denn der Plan passte nicht immer zu den Wünschen der Menschen. Was nicht im Plan stand, gab es oft nicht zu kaufen.
+
+            **Merke:** Im Westen entschieden vor allem Unternehmen und der Markt, was hergestellt wurde. Im Osten entschied der staatliche Plan.
+          en: |
+            After the war many goods were missing. So both German states had to decide: who determines what is made? They gave different answers.
+
+            **Social market economy** (Federal Republic): most companies belong to private owners. They decide themselves what to make. **Prices** come about on the market: they depend on how much is offered and how much is bought. The state sets rules for this. It also helps people who need support, for example with pensions. That is why this market economy is called "social".
+
+            It began with the **currency reform**: in June 1948 the western zones got new money, the **D-Mark**. After that goods came back into the shops. Erhard and others wanted the market because they believed: if firms can decide for themselves and earn money, they will make more.
+
+            Erhard calls the time before that the **controlled economy**. In those years the state allocated goods and fixed prices. With this word Erhard shows that he thought it was bad.
+
+            **Planned economy** (GDR): a state planning commission laid down in plans what was made in what quantity. The big firms belonged to the state. They were called "people-owned", in short **VEB** ("Volkseigener Betrieb"). The **Seven-Year Plan** (1959 to 1965) was such a plan. A plan like this was fixed long in advance.
+
+            The SED wanted the planned economy because it thought private ownership of big firms was unfair. The state was to provide for everyone. So it also fixed many prices. That kept rents and bread cheap. Still, goods were often missing, because the plan did not always match what people wanted. What was not in the plan could often not be bought.
+
+            **Note:** in the west, mainly firms and the market decided what was made. In the east, the state plan decided.
+      - type: definition
+        term: { de: Soziale Marktwirtschaft, en: Social market economy }
+        explanation:
+          de: Eine Wirtschaft mit privaten Betrieben und Preisen aus Angebot und Nachfrage. Der Staat macht Regeln und unterstützt Menschen, die Hilfe brauchen.
+          en: An economy with private firms and prices from supply and demand. The state sets rules and supports people who need help.
+      - type: definition
+        term: { de: Planwirtschaft, en: Planned economy }
+        explanation:
+          de: Eine Wirtschaft, in der der Staat in Plänen festlegt, was hergestellt wird, und viele Preise bestimmt.
+          en: An economy in which the state decides in plans what is made, and fixes many prices.
+      - type: definition
+        term: { de: SED, en: SED }
+        explanation:
+          de: Die Sozialistische Einheitspartei Deutschlands, die Staatspartei der DDR.
+          en: The Socialist Unity Party of Germany, the ruling party of the GDR.
+      - type: text
+        text:
+          de: |
+            Wie kamen die Waren und Dienstleistungen zustande, die man kaufen konnte? Die Tabelle vergleicht, wer entschied, wem die Betriebe gehörten und wer die Preise festlegte.
+          en: |
+            How did the goods and services that people could buy come about? The table compares who decided, who owned the firms and who fixed the prices.
+      - type: table
+        caption: { de: "Vergleichstabelle Ost – West: Wirtschaft", en: "Comparison table east – west: economy" }
+        header:
+          - { de: Merkmal, en: Feature }
+          - { de: Westen, en: West }
+          - { de: Osten, en: East }
+        rowHeaders: true
+        rows:
+          - - { de: "Entscheidet", en: "Decides" }
+            - { de: Firmen und Markt, en: Firms and the market }
+            - { de: Staatlicher Plan, en: State plan }
+          - - { de: Betriebe, en: Enterprises }
+            - { de: Meist privat, en: Mostly private }
+            - { de: "Viele große Betriebe: VEB", en: "Many big firms: VEB" }
+          - - { de: Preise, en: Prices }
+            - { de: Meist der Markt, en: Mostly the market }
+            - { de: Viele vom Staat, en: Many by the state }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: plakat-einordnen
+        text:
+          de: "Die Plakatkarte der SED zeigt viele Bauvorhaben des Siebenjahrplans. Was kannst du mit der Karte und ihrem Kärtchen sicher belegen?"
+          en: "The SED poster map shows many building projects of the Seven-Year Plan. What can you prove for certain with the map and its card?"
+        options:
+          - text:
+              {
+                de: "Dass alle gezeigten Bauten bis 1965 wirklich fertig wurden",
+                en: "That all the buildings shown were finished by 1965",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Karte erschien 1959 und zeigt Geplantes, nicht Fertiges.",
+                en: "The map appeared in 1959 and shows plans, not finished work.",
+              }
+          - text:
+              {
+                de: "Dass 1959 die Partei diese Bauten als ihre Ziele zeigte",
+                en: "That in 1959 the party presented these buildings as goals",
+              }
+            correct: true
+            info:
+              {
+                de: "Genau das zeigen Karte und Kärtchen: Ziele der Partei.",
+                en: "The map and its card show exactly that: the party's goals.",
+              }
+          - text:
+              {
+                de: "Dass die Karte beweist, wie gut die Wirtschaft der DDR 1959 funktionierte",
+                en: "That the map proves how well the GDR economy worked in 1959",
+              }
+            correct: false
+            info:
+              {
+                de: "Eine Karte der Partei beweist nicht, dass der Plan gelang.",
+                en: "A map issued by the party does not prove that the plan succeeded.",
+              }
+          - text:
+              {
+                de: "Dass die meisten Menschen in der DDR den Plan 1959 gut fanden",
+                en: "That the people of the GDR agreed with the plan in 1959",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Karte sagt nichts über die Meinung der Menschen.",
+                en: "The map says nothing about people's opinions.",
+              }
+        explanation:
+          {
+            de: "Bei jeder Quelle fragst du: Wer hat sie gemacht, wann und wozu? Danach weißt du, was sie belegt.",
+            en: "With every source you ask: who made it, when and for what? Then you know what it proves.",
+          }
+      - type: multiple-choice
+        id: planwirtschaft-folgen
+        text:
+          de: "Welche Aussagen über die Wirtschaft der DDR stimmen? Wähle alle richtigen."
+          en: "Which statements about the economy of the GDR are correct? Choose all correct ones."
+        options:
+          - text:
+              {
+                de: "Der Staat legte nur die Preise fest, die Mengen bestimmten die Betriebe.",
+                en: "The state fixed only the prices, the firms set the quantities.",
+              }
+            correct: false
+            info:
+              { de: "Auch die Mengen standen im staatlichen Plan.", en: "The quantities too were in the state plan." }
+          - text:
+              {
+                de: "Der Staat bestimmte viele Preise, auch für Brot und Mieten.",
+                en: "The state fixed many prices, including bread and rents.",
+              }
+            correct: true
+            info: { de: "So blieben Grundbedarf und Miete billig.", en: "So basic goods and rents stayed cheap." }
+          - text:
+              {
+                de: "Waren, die nicht im Plan standen, fehlten oft in den Läden.",
+                en: "Goods that were not in the plan were often missing in the shops.",
+              }
+            correct: true
+            info:
+              {
+                de: "Der Plan passte nicht immer zu dem, was die Menschen suchten.",
+                en: "The plan did not always match what people were looking for.",
+              }
+          - text:
+              {
+                de: "Jeder große Betrieb entschied selbst, was er herstellen wollte.",
+                en: "Every big firm decided for itself what it wanted to make.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die großen Betriebe waren volkseigen und folgten dem Plan.",
+                en: "The big firms were people-owned and followed the plan.",
+              }
+          - text:
+              {
+                de: "Die Währungsreform von 1948 führte im Westen die Planwirtschaft ein.",
+                en: "The currency reform of 1948 introduced the planned economy in the west.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Währungsreform brachte im Westen die D-Mark und leitete die Marktwirtschaft ein.",
+                en: "The currency reform brought the D-Mark in the west and opened the way to the market economy.",
+              }
+        explanation:
+          {
+            de: "In der DDR entschied der Staat vorher über Mengen und viele Preise.",
+            en: "In the GDR the state decided beforehand on quantities and many prices.",
+          }
+      - type: single-choice
+        id: weg-des-plans
+        text:
+          de: "Ein Betrieb der DDR stellt mehr Fernseher her, als der Plan vorsieht. Die Kundschaft sucht aber Kühlschränke. Was folgt am wahrscheinlichsten?"
+          en: "A GDR firm makes more televisions than the plan provides for. But customers are looking for fridges. What is most likely to follow?"
+        options:
+          - text:
+              {
+                de: "Der Staat ändert den Plan sofort, und die Läden füllen sich mit Kühlschränken.",
+                en: "The state changes the plan at once, and the shops fill with fridges.",
+              }
+            correct: false
+            info: { de: "Der Plan stand lange im Voraus fest.", en: "The plan was fixed long in advance." }
+          - text:
+              {
+                de: "Der Betrieb darf die Fernseher billiger anbieten, bis sie verkauft sind.",
+                en: "The firm may offer the televisions cheaper until they are sold.",
+              }
+            correct: false
+            info: { de: "Viele Preise legte der Staat fest.", en: "The state fixed many prices." }
+          - text:
+              {
+                de: "Fernseher bleiben liegen, und Kühlschränke fehlen weiter.",
+                en: "Televisions stay unsold, and fridges stay in short supply.",
+              }
+            correct: true
+            info:
+              {
+                de: "Der Plan ändert sich nicht von selbst, wenn die Kundschaft etwas anderes sucht.",
+                en: "The plan does not change by itself when customers are looking for something else.",
+              }
+          - text:
+              {
+                de: "Der Betrieb baut von selbst Kühlschränke, weil er damit mehr verdient.",
+                en: "The firm makes fridges of its own accord, because it earns more that way.",
+              }
+            correct: false
+            info:
+              {
+                de: "So läuft es in der Marktwirtschaft. Im Osten schrieb der Plan vor, was hergestellt wurde.",
+                en: "That is how a market economy works. In the east the plan laid down what was made.",
+              }
+        explanation:
+          {
+            de: "Ein Plan steht lange vorher fest. Deshalb passt das Angebot oft nicht zu dem, was die Menschen kaufen wollen.",
+            en: "A plan is fixed long in advance. So what is on offer often does not match what people want to buy.",
+          }
+      - type: ordering
+        id: wirtschaft-ost-west
+        text:
+          de: "Bring die Ereignisse der Wirtschaftsgeschichte in die richtige Reihenfolge."
+          en: "Put the events of economic history in the right order."
+        items:
+          - { de: "Die Währungsreform in den Westzonen", en: "The currency reform in the western zones" }
+          - { de: "Die Gründung der DDR", en: "The founding of the GDR" }
+          - { de: "Der Siebenjahrplan der DDR beginnt", en: "The GDR's Seven-Year Plan begins" }
+        explanation:
+          {
+            de: "Währungsreform im Juni 1948, DDR im Oktober 1949, Siebenjahrplan 1959.",
+            en: "Currency reform in June 1948, GDR in October 1949, Seven-Year Plan in 1959.",
+          }
+      - type: matching
+        id: begriffe-zuordnen
+        text:
+          de: "Ordne jedem Begriff das passende Beispiel zu."
+          en: "Match each term to the fitting example."
+        pairs:
+          - left: { de: VEB, en: VEB }
+            right:
+              {
+                de: "Eine Bäckerei in Leipzig, die dem Staat gehört",
+                en: "A bakery in Leipzig that belongs to the state",
+              }
+          - left: { de: Währungsreform 1948, en: Currency reform 1948 }
+            right:
+              {
+                de: "Die D-Mark kommt in die Westzonen, danach füllen sich die Regale",
+                en: "The D-Mark comes to the western zones, then the shelves fill up",
+              }
+          - left: { de: Soziale Marktwirtschaft, en: Social market economy }
+            right:
+              {
+                de: "Ein Händler senkt den Preis, weil kaum jemand kauft",
+                en: "A trader cuts the price because hardly anyone buys",
+              }
+          - left: { de: Siebenjahrplan, en: Seven-Year Plan }
+            right:
+              {
+                de: "Die Regierung legt fest, wie viele Wohnungen entstehen sollen",
+                en: "The government sets how many homes are to be built",
+              }
+        explanation:
+          {
+            de: "Jedes Beispiel zeigt den Begriff im Alltag: Eigentum, Geld, Preis oder Plan.",
+            en: "Each example shows the term in daily life: ownership, money, price or plan.",
+          }
+      - type: single-choice
+        id: urteil
+        text:
+          de: "Katrins Mutter wählt 1959 zwischen vielen Puppen, Ankes Mutter fragt in mehreren Läden. Welcher Unterschied der Wirtschaftsordnungen erklärt das am besten?"
+          en: "In 1959 Katrin's mother chooses between many dolls, Anke's mother asks in several shops. Which difference between the economic systems explains this best?"
+        options:
+          - text:
+              {
+                de: "Im Osten legte der Staat die Mengen vorher fest, im Westen richteten sich Händler nach den Kunden.",
+                en: "In the east the state fixed the quantities in advance, in the west traders followed their customers.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig: Im Osten bestimmte der Plan das Angebot, im Westen der Markt.",
+                en: "Right: in the east the plan determined what was on offer, in the west the market did.",
+              }
+          - text:
+              {
+                de: "Im Osten fehlte der Rohstoff für Spielzeug, im Westen wurde er billig aus den USA geliefert.",
+                en: "In the east there was no material for toys, in the west it was supplied cheaply by the USA.",
+              }
+            correct: false
+            info: { de: "Auch im Osten gab es Fabriken und Spielzeug.", en: "The east had factories and toys too." }
+          - text:
+              {
+                de: "Im Westen legte der Staat alle Preise fest, im Osten setzten Händler sie nach den Kunden.",
+                en: "In the west the state fixed all prices, in the east traders set them according to their customers.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist vertauscht: Im Osten bestimmte der Staat viele Preise.",
+                en: "That is reversed: in the east the state fixed many prices.",
+              }
+          - text:
+              {
+                de: "Im Osten durfte Spielzeug nur an Kinder von Parteimitgliedern verkauft werden.",
+                en: "In the east toys could only be sold to the children of party members.",
+              }
+            correct: false
+            info:
+              {
+                de: "So eine Regel gab es nicht. Spielzeug wurde aber nach Plan hergestellt.",
+                en: "There was no such rule. But toys were made according to the plan.",
+              }
+        explanation:
+          {
+            de: "Die Szene der beiden Cousinen ist erfunden und zeigt den Unterschied nur als Beispiel. Belege dafür liefern die Quellen und der Text.",
+            en: "The scene of the two cousins is invented and shows the difference only as an example. The sources and the text provide the evidence.",
+          }

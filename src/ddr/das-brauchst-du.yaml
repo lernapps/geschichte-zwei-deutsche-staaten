@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Das brauchst du hier, en: What you need here }
+description:
+  de: "Wiederholung: Woran erkennt man eine totalitäre Diktatur?"
+  en: "Revision: how do you recognise a totalitarian dictatorship?"
+recap: geschichte/totalitaere-diktatur
+scope:
+  de: |
+    Die Seite wiederholt die Merkmale einer totalitären Diktatur am NS-Staat. Totalitär heißt: Der Staat will das ganze Leben der Menschen lenken. Eine Partei herrscht allein, es gibt keine freien Wahlen, der Staat bestimmt durch Zensur, was Zeitungen und Rundfunk sagen, und eine Geheimpolizei überwacht die Menschen. Nach diesen Merkmalen fragt das Kapitel auch bei der DDR. Die DDR war nicht der NS-Staat, aber auch in ihr herrschte eine Partei, die man nicht abwählen konnte. Ein Zeitstrahl zeigt das Kapitel von 1949 bis 1989: Gründung der DDR 1949, Aufstand 1953, Mauerbau 1961, Mauerfall 1989.
+  en: |
+    The page revises the features of a totalitarian dictatorship using the Nazi state. Totalitarian means that the state wants to steer the whole life of the people. One party rules alone, there are no free elections, the state decides through censorship what newspapers and radio say, and a secret police watches the people. The chapter looks for these features in the GDR too. The GDR was not the Nazi state, but there too a party ruled that could not be voted out. A timeline shows the chapter from 1949 to 1989: founding of the GDR 1949, uprising 1953, building of the Wall 1961, fall of the Wall 1989.
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Wo wir stehen, en: Where we are }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wann spielt dieses Kapitel? Sieh auf den Zeitstrahl.
+          en: |
+            When does this chapter take place? Look at the timeline.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1949, bis: 1989, name: { de: "Kapitel 2: Die DDR", en: "Chapter 2: The GDR" } }
+          frueher:
+            [
+              { name: { de: "NS-Diktatur", en: "Nazi dictatorship" }, jahr: 1933 },
+              { name: { de: "Kriegsende", en: "End of the war" }, jahr: 1945 },
+            ]
+          ereignisse:
+            [
+              { name: { de: "Gründung der DDR", en: "Founding of the GDR" }, jahr: 1949 },
+              { name: { de: "Aufstand", en: "Uprising" }, jahr: 1953 },
+              { name: { de: "Mauerbau", en: "Building of the Wall" }, jahr: 1961 },
+              { name: { de: "Mauerfall", en: "Fall of the Wall" }, jahr: 1989 },
+            ]
+          texte:
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: large timeline" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            satz:
+              {
+                de: "Zeitstrahl: Dieses Kapitel reicht von der Gründung der DDR 1949 bis zum Herbst 1989.",
+                en: "Timeline: this chapter runs from the founding of the GDR in 1949 to the autumn of 1989.",
+              }
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl: Dieses Kapitel reicht von der Gründung der DDR 1949 bis zum Herbst 1989. Eingetragen: 1949 Gründung der DDR; 1953 Aufstand; 1961 Mauerbau; 1989 Mauerfall."
+          en: "Timeline: this chapter runs from the founding of the GDR in 1949 to the autumn of 1989. Marked: 1949 Founding of the GDR; 1953 Uprising; 1961 Building of the Wall; 1989 Fall of the Wall."
+      - type: text
+        text:
+          de: |
+            Kannst du das schon? Ich kann die Merkmale einer **totalitären Diktatur** nennen und am NS-Staat zeigen.
+
+            Totalitär heißt: Der Staat will das ganze Leben der Menschen lenken. Eine Partei herrscht allein. Es gibt keine freien Wahlen. Der Staat bestimmt, was Zeitungen und Rundfunk sagen (Zensur). Eine Geheimpolizei überwacht die Menschen.
+
+            Nach diesen Merkmalen fragst du in diesem Kapitel auch bei der DDR. Die DDR war nicht der NS-Staat. Aber auch in der DDR herrschte eine Partei, die man nicht abwählen konnte.
+          en: |
+            Can you do this already? I can name the features of a **totalitarian dictatorship** and show them in the Nazi state.
+
+            Totalitarian means: the state wants to steer the whole life of the people. One party rules alone. There are no free elections. The state decides what newspapers and radio say (censorship). A secret police watches the people.
+
+            In this chapter you look for these features in the GDR too. The GDR was not the Nazi state. But in the GDR, too, a party ruled that could not be voted out.

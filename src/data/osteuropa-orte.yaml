@@ -1,0 +1,31 @@
+# Orte der Karte Osteuropa.
+- id: warschau
+  name:
+    de: Warschau
+    en: Warsaw
+  x: 627.2
+  y: 225.3
+- id: budapest
+  name:
+    de: Budapest
+    en: Budapest
+  x: 588.8
+  y: 362.5
+- id: prag
+  name:
+    de: Prag
+    en: Prague
+  x: 498.2
+  y: 287.7
+- id: berlin-eu
+  name:
+    de: Berlin
+    en: Berlin
+  x: 478.2
+  y: 216.9
+- id: bukarest
+  name:
+    de: Bukarest
+    en: Bucharest
+  x: 727.2
+  y: 451.5

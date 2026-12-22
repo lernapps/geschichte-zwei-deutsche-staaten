@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: { de: Das brauchst du hier, en: What you need here }
+description:
+  de: "Wiederholung: die Kubakrise 1962."
+  en: "Revision: the Cuban Missile Crisis of 1962."
+recap: geschichte/kuba-krise
+scope:
+  de: |
+    Die Seite wiederholt die Kubakrise von 1962. Die USA und die Sowjetunion standen sich mit Atomraketen gegenüber, die Welt stand am Rand eines Atomkriegs, und die Krise wurde gelöst. Danach wollten beide verhindern, dass es noch einmal beinahe zum Krieg kommt, und redeten wieder mehr miteinander. Das ist der Hintergrund der Entspannungspolitik. Ein Zeitstrahl ordnet das Kapitel ein: Mauerbau 1961, Kubakrise 1962, Ostverträge 1970, Grundlagenvertrag 1972, Fall der Mauer 1989, Einheit 1990.
+  en: |
+    This page revises the Cuban Missile Crisis of 1962. The USA and the Soviet Union faced each other with nuclear missiles, the world was on the brink of a nuclear war, and the crisis was resolved. Afterwards both wanted to stop war from coming so close again and talked to each other more. That is the background of the policy of détente. A timeline places the chapter: building of the Wall 1961, Cuban Missile Crisis 1962, Eastern treaties 1970, Basic Treaty 1972, fall of the Wall 1989, unity 1990.
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Wo wir stehen, en: Where we are }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wann spielt dieses Kapitel? Sieh auf den Zeitstrahl.
+          en: |
+            When does this chapter take place? Look at the timeline.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            {
+              von: 1969,
+              bis: 1990,
+              name: { de: "Kapitel 3: Annäherung und Einheit", en: "Chapter 3: Rapprochement and unity" },
+            }
+          frueher:
+            [
+              { name: { de: "Mauerbau", en: "Building of the Wall" }, jahr: 1961 },
+              { name: { de: "Kubakrise", en: "Cuban Missile Crisis" }, jahr: 1962 },
+            ]
+          ereignisse:
+            [
+              { name: { de: "Ostverträge", en: "Eastern treaties" }, jahr: 1970 },
+              { name: { de: "Grundlagenvertrag", en: "Basic Treaty" }, jahr: 1972 },
+              { name: { de: "Mauerfall", en: "Fall of the Wall" }, jahr: 1989 },
+              { name: { de: "Einheit", en: "Unity" }, jahr: 1990 },
+            ]
+          texte:
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: large timeline" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            satz:
+              {
+                de: "Zeitstrahl: Dieses Kapitel reicht von 1969 bis zur Einheit 1990.",
+                en: "Timeline: this chapter runs from 1969 to unity in 1990.",
+              }
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl: Dieses Kapitel reicht von 1969 bis zur Einheit 1990. Eingetragen: 1970 Ostverträge; 1972 Grundlagenvertrag; 1989 Mauerfall; 1990 Einheit."
+          en: "Timeline: this chapter runs from 1969 to unity in 1990. Marked: 1970 Eastern treaties; 1972 Basic Treaty; 1989 Fall of the Wall; 1990 Unity."
+      - type: text
+        text:
+          de: |
+            Kannst du das schon? Ich kann beschreiben, wie die Kubakrise 1962 die Welt an den Rand eines Atomkriegs brachte und wie sie gelöst wurde.
+
+            Die USA und die Sowjetunion standen sich damals mit Atomraketen gegenüber. Danach wollten beide verhindern, dass es noch einmal beinahe zum Krieg kommt. Deshalb redeten sie wieder mehr miteinander. Diese **Entspannungspolitik** ist das erste Thema in diesem Kapitel.
+          en: |
+            Can you do this already? I can describe how the Cuban Missile Crisis of 1962 brought the world to the brink of a nuclear war and how it was resolved.
+
+            Back then the USA and the Soviet Union faced each other with nuclear missiles. Afterwards both wanted to stop war from coming so close again. That is why they talked to each other more again. This policy of **détente** is the first topic of this chapter.

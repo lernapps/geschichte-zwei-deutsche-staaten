@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/nachkriegszeit
+title:
+  de: Zwei deutsche Staaten und die Einheit
+  en: Two German states and German unity
+intro:
+  de: |
+    Von 1949 bis 1990 gab es zwei deutsche Staaten: die Bundesrepublik im Westen und die DDR im Osten. Zwei **erfundene** Cousinen zeigen dir, wie man dort lebte: **Katrin** wächst im Westen auf, **Anke** im Osten. Ihre Geschichten stützen sich auf Quellen, aber die beiden gab es nicht. Echte Menschen sprechen hier nur mit Worten aus Quellen. Eine Tabelle vergleicht die beiden Staaten und wächst von Kapitel zu Kapitel. Am Ende lernst du, wie man Zeitzeugen befragt.
+  en: |
+    From 1949 to 1990 there were two German states: the Federal Republic in the west and the GDR in the east. Two **invented** cousins show you how people lived there: **Katrin** grows up in the west, **Anke** in the east. Their stories are based on sources, but the two of them never existed. Real people speak here only with words from sources. A table compares the two states and grows from chapter to chapter. At the end you learn how to question eyewitnesses.
+languages: [de, en]
+chapters: [westen, ddr, einheit]
+sources:
+  - title: { de: "Chronik der Mauer", en: "Chronicle of the Wall" }
+    url: https://www.chronik-der-mauer.de/
+  - title: { de: "17. Juni 1953 (bpb, Deutschlandradio, ZZF)", en: "17 June 1953 (bpb, Deutschlandradio, ZZF)" }
+    url: https://www.17juni53.de/
+  - title: { de: "German History in Documents and Images", en: "German History in Documents and Images" }
+    url: https://germanhistorydocs.org/
+  - title: { de: "Bundeskanzler-Willy-Brandt-Stiftung", en: "Federal Chancellor Willy Brandt Foundation" }
+    url: https://www.willy-brandt-biografie.de/
+scope:
+  text:
+    de: |
+      Die App handelt von den zwei deutschen Staaten von 1949 bis 1990 und von der Einheit. Das Kapitel zum Westen behandelt Marktwirtschaft und Planwirtschaft, das Wirtschaftswunder, den Umgang mit der NS-Zeit in Ost und West und die 68er-Bewegung. Das Kapitel zur DDR behandelt die SED-Diktatur, den Aufstand vom 17. Juni 1953, den Mauerbau 1961 und den Alltag in der DDR. Das Kapitel zur Annäherung und Einheit behandelt die Entspannungspolitik und die Ostverträge, den Umbruch in Osteuropa, die Friedliche Revolution und die Wiedervereinigung. Die Lernenden arbeiten mit Quellen, vergleichen Ost und West und bereiten Fragen an Zeitzeugen vor. Katrin und Anke sind erfundene Cousinen.
+    en: |
+      The app is about the two German states from 1949 to 1990 and about unity. The chapter on the west covers market economy and planned economy, the economic miracle, how east and west dealt with the Nazi past and the 1968 movement. The chapter on the GDR covers the SED dictatorship, the uprising of 17 June 1953, the building of the Wall in 1961 and daily life in the GDR. The chapter on rapprochement and unity covers détente and the Eastern treaties, the upheaval in Eastern Europe, the Peaceful Revolution and reunification. Learners work with sources, compare east and west and prepare questions for eyewitnesses. Katrin and Anke are invented cousins.
+  out:
+    - {
+        de: "Nationalsozialismus und Zweiter Weltkrieg selbst",
+        en: "National Socialism and the Second World War themselves",
+      }
+    - {
+        de: "Die Besatzungszeit 1945 bis 1949 und die Gründung der beiden Staaten im Einzelnen",
+        en: "The occupation years 1945 to 1949 and the founding of the two states in detail",
+      }
+    - {
+        de: "Der Kalte Krieg außerhalb Deutschlands und Europas sowie der Verlauf der Kubakrise",
+        en: "The Cold War outside Germany and Europe, and the course of the Cuban Missile Crisis",
+      }
+    - { de: "Die europäische Einigung und die NATO im Einzelnen", en: "European integration and NATO in detail" }
+    - { de: "Deutschland nach der Einheit und heutige Politik", en: "Germany after unity and present-day politics" }
